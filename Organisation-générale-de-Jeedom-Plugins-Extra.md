@@ -7,4 +7,8 @@ Si vous ajoutez un plugin, il faut donner les droits d'écriture au groupe déve
 
 Dans les [issues](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/issues), vous pourrez poster vos idées d'amélioration. Attention à affecter à un projet.
 
+Les différents plugins gérés par l'équipe sont accessible [ici](https://github.com/Jeedom-Plugins-Extra)
+
+L'équipe est actuellement composé de [membres suivants](https://github.com/orgs/Jeedom-Plugins-Extra/people)
+
 Bonne lecture
