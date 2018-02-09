@@ -1,4 +1,4 @@
-# utiliser les icones de base genre les petits symboles play, stop...
+# Utiliser les icones de base genre les petits symboles play, stop...
 
 * Méthode simple
 
@@ -32,4 +32,23 @@ Exemple :
 
 [Liste des types génériques](https://jeedom.github.io/plugin-mobile/fr_FR/#tocAnchor-1-6-1)
 
-# Suite
+# Comment bien créer une commande
+
+`$cmd = $this->getCmd(null, 'la_commande_de_mon_plugin');`
+`if (!is_object($cmd)) {`
+`$cmd = new AndroidRemoteControlCmd();`
+`$cmd->setLogicalId('la_commande_de_mon_plugin');`
+`$cmd->setOrder(34);`
+`$cmd->setIsVisible(1);`
+`$cmd->setName(__('mon_plugin', _FILE_));`
+`$cmd->setDisplay('icon','<img src=plugins/mon_plugin/desktop/images/mon_plugin.png height="15" width="15">');`
+`}`
+`$cmd->setType('action');`
+`$cmd->setSubType('other');`
+`$cmd->save();`
+
+Dans l'exemple précedent, on voit que l'on ne positionne certain paramètre que si la commande n'existe pas déjà.
+
+Celà évite de supprimer les customisations faites par les utilisateurs.
+
+# ...
