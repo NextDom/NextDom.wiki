@@ -10,3 +10,5 @@ Pour l'accès, donner les doits au groupe "Developer".
 
 Une fois terminé, le dépot est basculé et la référence devient celui de la communauté Jeedom-Plugins-Extra
 .
+
+[Plus d'aide sur github]( https://www.grafikart.fr/formations/git/git-flow)
