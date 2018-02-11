@@ -27,4 +27,6 @@ Les différents plugins gérés par l'équipe sont accessible [ici](https://gith
 
 L'équipe est actuellement composé de [membres suivants](https://github.com/orgs/Jeedom-Plugins-Extra/people)
 
+[Retrouvez différent conseil ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki)
+
 Bonne lecture
