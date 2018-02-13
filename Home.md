@@ -24,10 +24,12 @@ Pour l'ensemble des plugins l'idée serait de pouvoir publier en un même nom : 
 
 # Je suis nouveau, que puis-je faire ?
 ### S'inscrire au Chat dédié à la team : https://gitter.im/Jeedom-Plugins-Extra/home
-Se connecter au [chat](https://gitter.im/Jeedom-Plugins-Extra)
+* Se connecter au [chat](https://gitter.im/Jeedom-Plugins-Extra)
 Ou utilisez des applications selon votre plateforme : https://gitter.im/apps
 ### Basculer/Créer vos dépots sur Jeedom-Plugins-Extra
 * Migrer ses dépots personnels : [Rejoindre la communauté](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
+### Compléter la liste de impératifs pour que la team puisse publier le plugin 
+* En suivant ce [Wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/TODO-avant-publication-d'un-plugin-par-la-team)
 
 # Je souhaite participer, que dois-je faire ?
 Tout d'abord, n'importe qui peut participer sans forcément être "membre", les Pull Requests sont ouverts et vous pouvez proposer des améliorations/corrections par ce procédé.
