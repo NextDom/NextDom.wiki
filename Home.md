@@ -13,8 +13,10 @@ L'ensemble des plugins est alors lui aussi sous cette même licence. L'idée est
 * Liberté
 * Partage
 * Entraide
-
+## Plugins payants ?
 Vous allez me dire, oui mais moi mes plugins sont payants ! Le fait de faire payer l'accès au plugin depuis le [Market Jeedom](https://www.jeedom.com/market/index.php?v=d) n'a aucun lien avec la licence GPL. C'est totalement décorrélé ! Le code lui doit et est ouvert et donc disponible à tous. Le paiement via le market est un service que vous payez pour accéder simplement et de manière sécurisée aux plugins publiés par la société [Jeedom SAS](https://www.jeedom.com/site/fr/)
+## Compte market
+Pour l'ensemble des plugins l'idée serait de pouvoir publier en un même nom : Jeedom-Plugins-Extra, seulement cela peut poser un problème par rapport au reversement de la "rémunération" au(x) développeur qui a(ont) travaillé(s) sur le plugin. En effet, nous sommes encore en train de réfléchir à ce point et vos idées/avis/propositions sont les bienvenus !
 # Je suis nouveau, que puis-je faire ?
 ## S'inscrire au Chat dédié à la team
 S'inscrire au [chat](https://nas.slobberbone.net:8443/rocketchat/) avec vos identifiants Github et attendre l'activation du compte ou envoyer un email pour la demander.
