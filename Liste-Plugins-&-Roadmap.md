@@ -54,3 +54,33 @@ Afficher une Ouvrant totalement personnalisable et dynamiquement lié à vos éq
 * Doc : 95%
 
 * Tests : 95%
+
+***
+
+
+## [plugin-Fbbot](https://github.com/Jeedom-Plugins-Extra/plugin_fbbot)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/doc/images/fbbot_icon.png" align="right" height="120" width="100">
+
+Connecter Jeedom à un bot Facebook Messenger afin de gérer les interactions avec Jeedom.
+
+**Auteur(s)** : 
+
+[greenskii](https://github.com/greenskii)
+
+**Contributeur(s) actif(s)** : 
+
+* Vous ?
+
+**Roadmap / Avancement** :
+
+* Doc : 
+** A mettre à la nouvelle norme 
+** A traduire en anglais
+
+* Tests : 
+** Tests a faire avec les files - ne marche apparemment pas toujours
+
+* Futures releases :
+** Mise aux normes Messenger Platform 2.2
+** Gestion des shortcuts buttons
