@@ -8,7 +8,7 @@ Celui-ci est composé, a minima, des sous répertoires et fichiers suivants:
 
 `fr_FR`: c'est ici que vous faites votre documentation dans un fichier `index.md` (format markdown) et dans un fichier `changelog.md`, les notes de versions.
 
-`images` : les images, screenshot que vous voulez ajouter à vos fichiers md (ie index et changelog)
+`images` : les images, screenshot que vous voulez ajouter à vos fichiers markdown (ie index et changelog)
 
 `404.html` : contient la page de redirection en cas d'erreur, gérer par le robot Jeedom,
 
