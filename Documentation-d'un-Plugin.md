@@ -1,6 +1,6 @@
 La documentation d'un plugin doit être dans le repertoire `/docs` du plugin.
 
-Celui-ci est composé des a minima des sous répertoires et fichiers suivants:
+Celui-ci est composé, a minima, des sous répertoires et fichiers suivants:
 
 `_layouts` : layout de la documentation (ie entete,marque page,..) Gerer par la robot Jeedom ??
 
