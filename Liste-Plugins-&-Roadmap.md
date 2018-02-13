@@ -26,7 +26,10 @@ Piloter les terminaux android (TV, Shield, freebox mini 4k, etc..)
 
 * Tests : 80%
 
+**Scrennshot** :
+<img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/plugins/AndroidRemoteControl.png">
 
+***
 ## [plugin-Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/stable/doc/images/Opening_icon.png" align="right" height="120" width="100">
