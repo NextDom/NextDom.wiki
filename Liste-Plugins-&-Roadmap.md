@@ -74,13 +74,13 @@ Connecter Jeedom à un bot Facebook Messenger afin de gérer les interactions av
 
 **Roadmap / Avancement** :
 
-* Doc : 
-**A mettre à la nouvelle norme 
-**A traduire en anglais
+Doc :
+* A mettre à la nouvelle norme 
+* A traduire en anglais
 
-* Tests : 
-**Tests a faire avec les files - ne marche apparemment pas toujours
+Tests :
+* Tests a faire avec les files - ne marche apparemment pas toujours
 
-* Futures releases :
-**Mise aux normes Messenger Platform 2.2
-**Gestion des shortcuts buttons
+Futures releases :
+* Mise aux normes Messenger Platform 2.2
+* Gestion des shortcuts buttons
