@@ -4,7 +4,7 @@ Bienvenue sur le wiki de la team Jeedom-Plugins-Extra !
 Nous sommes un regroupement de développeurs, passionnés, adeptes de la solution Open Source de domotique Jeedom réalisé par une [équipe géniale](https://www.jeedom.com/site/fr/index.html#Une%20%C3%A9quipe%20dynamique%20%C3%A0%20votre%20service) !
 Nous n'avons aucun lien commercial ou autre avec [Jeedom SAS](https://www.jeedom.com/site/fr/), hormis la volonté de faire grandir la solution.
 
-Pour plus de détails le mieux est de jeter un coup d’œil à la page [suivante](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Organisation-g%C3%A9n%C3%A9rale-de-Jeedom-Plugins-Extra)
+Pour plus de détails le mieux est de jeter un coup d’œil à la page [suivante](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Organisation-g%C3%A9n%C3%A9rale-de-Jeedom-Plugins-Extra).
 
 # L'objectif
 L'objectif est simple et clair : Jeedom est un projet open source sous [Licence GPL v2](https://github.com/jeedom/core/blob/beta/LICENSE) de se fait, la licence s'applique à l'ensemble des plugins, widget, script etc ...
