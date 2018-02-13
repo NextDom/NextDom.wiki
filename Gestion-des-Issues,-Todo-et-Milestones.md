@@ -12,6 +12,10 @@ On peut mettre labels sur les issues, l'intéret est de catégoriser les Issues,
 * Bug
 * help wanted
 
+## Polls ou sondages
+Il est possible de créer une enquête sur une issue ou un fichier README en utilisant la syntaxe suivante : 
+`/polls "option1" "option2" "options3"` un bot s'occupera de le traduire en sondage dans les quelques secondes après publication de votre issue ou fichier.
+
 Exemple de création d'Issue avec affectation de label
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Issues/new_issues.png?raw=true)
 
