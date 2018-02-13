@@ -20,6 +20,7 @@ Pour l'ensemble des plugins l'idée serait de pouvoir publier en un même nom : 
 # Je suis nouveau, que puis-je faire ?
 ## S'inscrire au Chat dédié à la team : https://gitter.im/Jeedom-Plugins-Extra/home
 Se connecter au [chat](https://gitter.im/Jeedom-Plugins-Extra)
+Ou utilisez des applications selon votre plateforme : https://gitter.im/apps
 ## Basculer/Créer vos dépots sur Jeedom-Plugins-Extra
 * Migrer ses dépots personnels : [Rejoindre la communauté](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
 # Je souhaite participer, que dois-je faire ?
