@@ -1,18 +1,56 @@
-# Liste Plugins & Roadmap
-
 Vous trouverez ici la liste des plugins développés par la team, leurs auteurs et contributeurs, ainsi qu'une roadmap rapide.
 
 Pour plus d'information sur chaque plugin, pour proposer une issue, une amélioration rendez-vous sur sa propre page linkée à leur titre.
 
 ## [plugin-AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl)
 
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/tree/master/doc/images/AndroidRemoteControl_icon.png" align="right">
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/doc/images/AndroidRemoteControl_icon.png" align="right" height="120" width="100">
 
-**Auteur** : 
+Piloter les terminaux android (TV, Shield, freebox mini 4k, etc..)
+
+**Auteur(s)** : 
+
 [byackee](https://github.com/byackee)
 
-**Contributeurs actifs** : 
-[slobberbone](https://github.com/slobberbone)
+**Contributeur(s) actif(s)** : 
 
-**Roadmap / Avancement**
-80%
+* [slobberbone](https://github.com/slobberbone)
+
+**Roadmap / Avancement** :
+
+* Code : 80%
+
+* Graphisme : 80%
+
+* Doc : 80%
+
+* Tests : 80%
+
+
+## [plugin-Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/stable/doc/images/Opening_icon.png" align="right" height="120" width="100">
+
+Afficher une Ouvrant totalement personnalisable et dynamiquement lié à vos équipements Jeedom.
+
+**Auteur(s)** : 
+
+* [virux](https://github.com/virux54)
+
+* [slobberbone](https://github.com/slobberbone)
+
+* [cyrilphoenix71](https://github.com/cyrilphoenix71)
+
+**Contributeur(s) actif(s)** : 
+
+* 
+
+**Roadmap / Avancement** :
+
+* Code : 95%
+
+* Graphisme : 100%
+
+* Doc : 95%
+
+* Tests : 95%
