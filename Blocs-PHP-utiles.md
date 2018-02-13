@@ -1,4 +1,4 @@
-# **Petits blocs code PHP qui peuvent être utiles**
+Petits blocs code PHP qui peuvent être utiles
 
 ## **Pour récupérer une valeur**
 `$cmd = cmd::byString("#[Maison][Motion Sensor Couloir][Présence]#");`
