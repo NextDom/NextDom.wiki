@@ -22,3 +22,7 @@ Pour l'ensemble des plugins l'idée serait de pouvoir publier en un même nom : 
 S'inscrire au [chat](https://nas.slobberbone.net:8443/rocketchat/) avec vos identifiants Github et attendre l'activation du compte ou envoyer un email pour la demander.
 ## Basculer/Créer vos dépots sur Jeedom-Plugins-Extra
 * Migrer ses dépots personnels : [Rejoindre la communauté](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
+# Je souhaite participer, que dois-je faire ?
+Tout d'abord, n'importe qui peut participer sans forcément être "membre", les Pull Requests sont ouverts et vous pouvez proposer des améliorations/corrections par ce procédé.
+Ensuite, n'importe qui peut devenir membre ! CEux ayants déjà une multitude de plugins à leur actif, ceux qui n'en ont jamais écris un seul, des personnes qui font des widgets ou des personnes qui souhaitent simplement participer au projet en aidant sur la documentation, etc ...
+Pour demander une invitation, envoyez un email à la team : [jeedompluginsextra@gmail.com](mailto:jeedompluginsextra@gmail.com)
