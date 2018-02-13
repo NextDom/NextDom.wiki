@@ -19,7 +19,7 @@ Vous allez me dire, oui mais moi mes plugins sont payants ! Le fait de faire pay
 Pour l'ensemble des plugins l'idée serait de pouvoir publier en un même nom : Jeedom-Plugins-Extra, seulement cela peut poser un problème par rapport au reversement de la "rémunération" au(x) développeur qui a(ont) travaillé(s) sur le plugin. En effet, nous sommes encore en train de réfléchir à ce point et vos idées/avis/propositions sont les bienvenus !
 # Je suis nouveau, que puis-je faire ?
 ## S'inscrire au Chat dédié à la team
-S'inscrire au [chat](https://nas.slobberbone.net:8443/rocketchat/) avec vos identifiants Github et attendre l'activation du compte ou envoyer un email pour la demander.
+Se connecter au [chat](https://gitter.im/Jeedom-Plugins-Extra)
 ## Basculer/Créer vos dépots sur Jeedom-Plugins-Extra
 * Migrer ses dépots personnels : [Rejoindre la communauté](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
 # Je souhaite participer, que dois-je faire ?
