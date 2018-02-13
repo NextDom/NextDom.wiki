@@ -4,7 +4,13 @@ Bienvenue sur le wiki de la team Jeedom-Plugins-Extra !
 Le mieux est de jeter un coup d’œil à la page suivante : [Présentation Générale](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Organisation-g%C3%A9n%C3%A9rale-de-Jeedom-Plugins-Extra)
 
 # L'objectif
-
+L'objectif est simple et clair : Jeedom est un projet open source sous [Licence GPL v2](https://github.com/jeedom/core/blob/beta/LICENSE) de se fait, la licence s'applique à l'ensemble des plugins, widget, script etc ...
+C'est un fait.
+L'ensemble des plugins est alors lui aussi sous cette même licence. L'idée est donc d'avoir un groupe de travail collaboratif s'appuyant dur les principes de l'[Open Source](https://opensource.org/osd). Et partager les valeurs suivantes : 
+* Liberté
+* Partage
+* Entraide 
+Vous allez me dire, oui mais moi mes plugins sont payants ! Le fait de faire payer l'accès au plugin depuis le [Market Jeedom](https://www.jeedom.com/market/index.php?v=d) n'a aucun lien avec la licence GPL. C'est totalement décorrélé ! Le code lui doit et est ouvert et donc disponible à tous. Le paiement via le market est un service que vous payez pour accéder simplement et de manière sécurisée aux plugins publiés par la société [Jeedom SAS](https://www.jeedom.com/site/fr/)
 # Je suis nouveau, que puis-je faire ?
 ## S'inscrire au Chat dédié à la team
 S'inscrire au [chat](https://nas.slobberbone.net:8443/rocketchat/) avec vos identifiants Github et attendre l'activation du compte ou envoyer un email pour la demander.
