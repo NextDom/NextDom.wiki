@@ -16,9 +16,8 @@ Celui-ci est composé, a minima, des sous répertoires et fichiers suivants:
 
 `index.html` : page de redirection,
 
-Pour indiquer à Jeedom le chemin de la documentation, il faut insérer dans le fichier `/plugin_info/info.json` les lignes suivantes:
-`"changelog" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/changelog"`
-
+Pour indiquer à Jeedom le chemin de la documentation, il faut insérer dans le fichier `/plugin_info/info.json` les lignes suivantes:  
+`"changelog" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/changelog"`  
 `"documentation" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/"`
 
 Des repertoires tel que `es_ES`, `en_US`,... seront créer automatiquement lors du passage du robot de traduction.
