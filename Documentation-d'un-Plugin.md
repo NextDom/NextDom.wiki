@@ -21,6 +21,8 @@ Pour indiquer à Jeedom le chemin de la documentation, il faut insérer dans le 
 
 `"documentation" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/"`
 
+Des repertoires tel que es_ES, en_US,... seront créer automatiquement lors du passage du robot de traduction.
+
 En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fichiers de type markdown, et vos images pour la documentation dans le répertoire `/docs/images`.
 
 
