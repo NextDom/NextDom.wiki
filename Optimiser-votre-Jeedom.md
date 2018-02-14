@@ -10,21 +10,27 @@ Pour optimiser Jeedom, pensez donc à :
 
 ## RPI 3
 
-### RAM
+### RAM ET PROC
 
-SI vous utiliser votre raspberry pour Jeedom sans écran connecté, il est recommandé d'effectuer le minimum de RAM à la partie vidéo.
+Si vous utiliser votre Raspberry pour Jeedom sans écran connecté, il est recommandé d'effectuer le minimum de RAM à la partie vidéo.
 
-Il suffit de se connecter en **SSH **et de modifier le fichier config : `sudo nano /boot/config.txt`
+Il suffit de se connecter en **SSH** et de modifier le fichier config : `sudo nano /boot/config.txt`
 
-Ajoutez **et/ou** De-commentez (en supprimant le #) **et/ou** Modifiez la ligne : `gpu_mem=16`
+Ajoutez **et/ou** De-commentez (en supprimant le #) **et/ou** Modifiez les lignes : 
+
+`gpu_mem=16`
+
+`disable_l2cache=0`
+
+`gpu_freq=250`
 
 Quitter en sauvegardant : `CTRL+X` puis `O `puis `ENTREE`
 
 Rebooter votre RPI
 
-### SWAP
+### SWAP version 1 (utilisé mais optimisé)
 
-Connecter vous en **SSH **puis exécuter les lignes suivantes :
+Connecter vous en **SSH** puis exécuter les lignes suivantes :
 
 `sudo nano /etc/dphys-swapfile`
 
@@ -41,6 +47,20 @@ Modifier le fichier : `sudo nano /etc/sysctl.conf`
 Ajouter `vm.vfs_cache_pressure=50`
 
 Quitter en sauvegardant : `CTRL+X` puis `O `puis `ENTREE`
+
+Rebooter votre RPI
+
+### SWAP version 2 (désactiver)
+
+Si vous n'utiliser pas votre Jeedom outrageusement, désactiver le swap peut être mieux.
+
+Connecter vous en **SSH** puis exécuter les lignes suivantes :
+
+`sudo swapoff -a`
+
+`sudo update-rc.d -f dphys-swapfile remove`
+
+`sudo rm /var/swap`
 
 Rebooter votre RPI
 
