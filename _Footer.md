@@ -1,4 +1,4 @@
 <img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Jeedom-Plugins-Extra.png" align="right" height="100" width="95">
 
-## ![CC](https://creativecommons.org/images/deed/cc_icon_white_x2.png =48x48)![attribution](https://creativecommons.org/images/deed/attribution_icon_white_x2.png =48x48)![sa](https://creativecommons.org/images/deed/sa_white_x2.png =48x48) [Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) Team Jeedom-Plugins-Extra 👍 
+## <img alt="CC" src="https://creativecommons.org/images/deed/cc_icon_white_x2.png" height="48px" width="48px">![CC]( =48x48)![attribution](https://creativecommons.org/images/deed/attribution_icon_white_x2.png =48x48)![sa](https://creativecommons.org/images/deed/sa_white_x2.png =48x48) [Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) Team Jeedom-Plugins-Extra 👍 
 ### Retour à l'accueil du [Wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki) ou de la [Team](https://goo.gl/W9pd3p)
