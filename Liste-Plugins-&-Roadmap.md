@@ -2,6 +2,8 @@ Vous trouverez ici la liste des plugins développés par la team, leurs auteurs 
 
 Pour plus d'information sur chaque plugin, pour proposer une issue, une amélioration rendez-vous sur sa propre page linkée à leur titre.
 
+Vous trouverez [ici](https://github.com/issues?q=is%3Aissue+user%3AJeedom-Plugins-Extra+archived%3Afalse+is%3Aopen) toutes les issues en cours.
+
 ## [plugin-AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/doc/images/AndroidRemoteControl_icon.png" align="right" height="120" width="100">
