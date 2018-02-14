@@ -2,7 +2,7 @@
 
 Les plugins doivent respecter PSR-2, ce sont des guidelines communément admises dans le monde PHP. Elles sont une bonne base.
 ### DANS LES GRANDES LIGNES NOUS POUVONS RETENIR :
-L’indentation se fait avec 4 espaces et non des tabulations, de cette manière le rendu est identique sur tous les IDE. Il est possible de configurer son IDE pour l’appui sur la touche Tab produise 4 espaces.
+L’indentation se fait avec 4 espaces et non des tabulations, de cette manière le rendu est identique sur tous les IDE. Il est possible de configurer son IDE pour que l’appui sur la touche Tab produise 4 espaces.
 
 Les classes sont nommées en StudlyCaps n’est à dire que la première lettre est une majuscule. Il n’y a pas de underscore ou tiret bas dans le nom.
 
