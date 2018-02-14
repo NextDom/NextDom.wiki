@@ -16,4 +16,6 @@ Il suffit de se connecter en ssh et de modifier le fichier config : `sudo nano /
 
 Ajoutez **et/ou** De-commentez (en supprimant le #) **et/ou** Modifiez la ligne : `gpu_mem=16`
 
-Rebooter
+Quitter en sauvegardant : `CTRL+X` puis `O `puis `ENTREE`
+
+Rebooter votre RPI
