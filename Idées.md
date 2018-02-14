@@ -2,7 +2,7 @@
 
 ## Plugins
 
-### plugin-optimise
+### plugin-optimise (cyrilphoenix71)
 
 Ce plugin permettrais de choisir une liste d'optimisation de nos jeedom comme :
 
@@ -13,7 +13,7 @@ Ce plugin permettrais de choisir une liste d'optimisation de nos jeedom comme :
 * configurerait les fichiers raspian comme /boot/config.txt suivant le [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Optimiser-votre-Jeedom)
 
 
-### plugin-lumières
+### plugin-lumières (cyrilphoenix71)
 
 Gestion complexes des lumières de la maison :
 
@@ -33,7 +33,7 @@ NB : Gestion de non spécifique au type éclairage : prise pour lampe de chevet
 
 ![](https://snag.gy/qzJT63.jpg)
 
-### plugin-generateur-syntaxique
+### plugin-generateur-syntaxique (cyrilphoenix71)
 
 Plugin pour remplacer mon scenario et le rendre accessible a tous le monde :
 
