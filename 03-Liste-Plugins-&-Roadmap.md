@@ -50,7 +50,6 @@ Afficher une Ouvrant totalement personnalisable et dynamiquement lié à vos éq
 * 95%
 
 ***
-
 ## [plugin-Fbbot](https://github.com/Jeedom-Plugins-Extra/plugin_fbbot)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/doc/images/fbbot_icon.png" align="right" height="120" width="100">
@@ -71,7 +70,6 @@ Connecter Jeedom à un bot Facebook Messenger afin de gérer les interactions av
 * 95%
 
 ***
-
 ## [plugin-SoundLevel](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel)
 
 Plugin permettant de mesurer le niveau sonore d'une pièce avec un simple micro. 
@@ -87,6 +85,7 @@ Plugin permettant de mesurer le niveau sonore d'une pièce avec un simple micro.
 * [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/issues)
 * 20%
 
+***
 ## [plugin-ipx800](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/blob/master/plugin_info/ipx800_icon.png" align="right" height="120" width="100">
@@ -104,6 +103,7 @@ Plugin permettant de piloter une IPX800.
 * [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/issues)
 * 80%
 
+***
 ## [plugin-sony-bravia](https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia/blob/master/plugin_info/sonybravia_icon.png" align="right" height="120" width="100">
@@ -121,6 +121,7 @@ Plugin de communication avec les TV Sony Bravia.
 * [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia/issues)
 * 100%
 
+***
 ## [plugin-teleinfo](https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/blob/master/plugin_info/teleinfo_icon.png" align="right" height="120" width="100">
