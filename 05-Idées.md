@@ -99,6 +99,7 @@ Ce plugin permettrait d'avoir une Haute Disponibilité de Jeedom. L'idée étant
 
 ## plugin-SoundLevel
 **(byackee)**
+Plugin Jeedom permattant de mesurer le niveau sonore d'une pièce avec un simple microphone.
 
 ## plugin-Neuronal
 **(mika-nt28)**
