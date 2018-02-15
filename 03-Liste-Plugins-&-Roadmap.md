@@ -101,3 +101,21 @@ Plugin permettant de mesurer le niveau sonore d'une pièce avec un simple micro.
 
 Futures releases :
 * Utilisation de machine a distance (soit par ssh ou par pulseaudio?)
+
+## [plugin-ipx800](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/tree/master/doc/images/ipx800_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de piloter une IPX800. 
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+[Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/issues)
+
+
