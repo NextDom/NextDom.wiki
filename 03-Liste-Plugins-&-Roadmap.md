@@ -17,7 +17,7 @@ Piloter les terminaux android (TV, Shield, freebox mini 4k, etc..)
 
 **Auteur(s)** : 
 
-[byackee](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee)
+* [byackee](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee)
 
 **Contributeur(s) actif(s)** : 
 
