@@ -57,3 +57,13 @@ Et de choisir le thème de chaque personnalisation comme [ici](https://www.highc
 ![](https://snag.gy/mu8MT3.jpg)
 
 Possiblité de créer un objet pour un design base sur un thème (comme un highcharts)
+
+## plugin-plcopen (Ethal)
+
+Attention idée ENORME de Ethal
+
+Plugin qui permettrait de programmer en ST ou LD (langage automate) avec les equipements Jeedom.
+
+Via une intégration de [plcopen editor](http://www.openplcproject.com/plcopen-editor) 
+
+![](https://static.wixstatic.com/media/757aea_6fe572822a1f49b589879612c2843583~mv2.png/v1/fill/w_890,h_513,al_c,usm_0.66_1.00_0.01/757aea_6fe572822a1f49b589879612c2843583~mv2.png)
