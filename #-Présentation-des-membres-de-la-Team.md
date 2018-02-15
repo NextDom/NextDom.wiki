@@ -17,6 +17,6 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=3055) - [Github](https://github.com/cyrilphoenix71) - [Chat](https://gitter.im/cyrilphoenix71)
 * Remerciements : /polls ":)"
-* [Dons et/ou Bières](paypal.me/cyrilphoenix71)
+* [Dons et/ou Bières](https://paypal.me/cyrilphoenix71)
 
 
