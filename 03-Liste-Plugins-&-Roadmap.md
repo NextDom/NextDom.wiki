@@ -4,10 +4,11 @@ Pour plus d'information sur chaque plugin, pour proposer une issue, une amélior
 
 Vous trouverez [ici](https://github.com/issues?q=is%3Aissue+user%3AJeedom-Plugins-Extra+archived%3Afalse+is%3Aopen) toutes les issues en cours.
 
-| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/plugin_info/AndroidRemoteControl_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/stable/plugin_info/Opening_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-Opening) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/doc/images/fbbot_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin_fbbot) |  [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/blob/dev/plugin_info/SoundLevel_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/blob/master/plugin_info/ipx800_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia/blob/master/plugin_info/sonybravia_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia) |  |  |  |  |
+| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/plugin_info/AndroidRemoteControl_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/stable/plugin_info/Opening_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-Opening) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/doc/images/fbbot_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin_fbbot) |  [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/blob/dev/plugin_info/SoundLevel_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/blob/master/plugin_info/ipx800_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia/blob/master/plugin_info/sonybravia_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/blob/master/plugin_info/teleinfo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo) |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|
 |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |
+
 
 ## [plugin-AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl)
 
@@ -121,3 +122,20 @@ Plugin de communication avec les TV Sony Bravia.
 
 * [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia/issues)
 * 100%
+
+## [plugin-teleinfo](https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/blob/master/plugin_info/teleinfo_icon.png" align="right" height="120" width="100">
+
+Plugin pour utiliser les modems téléinformation USB
+
+**Auteur(s)** : 
+
+[ticed35](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/issues)
+* 0%
