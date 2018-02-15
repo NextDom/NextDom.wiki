@@ -5,5 +5,20 @@ Les plugins doivent respecter [PSR-2](https://www.php-fig.org/psr/psr-2/), ce so
 L’indentation se fait avec 4 espaces et non des tabulations, de cette manière le rendu est identique sur tous les IDE. Il est possible de configurer son IDE pour que l’appui sur la touche Tab produise 4 espaces.
 
 Les classes sont nommées en StudlyCaps n’est à dire que la première lettre est une majuscule. Il n’y a pas de underscore ou tiret bas dans le nom.
+`
+
+<?php
+
+namespace Vendor\Package;
+
+class ClassName
+{
+    public function fooBarBaz($arg1, &$arg2, $arg3 = [])
+    {
+        // method body
+    }
+}
+
+`
 
 Work in progress...
