@@ -1,6 +1,6 @@
 Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour vous simplifier la vie...
 
-| [<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) Atom | [<img src="https://github.com/buunguyen/octotree/raw/master/docs/chrome-github.jpg" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#octotree) Octotree  |   |   |   |
+| [<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) Atom | [<img src="https://github.com/buunguyen/octotree/raw/master/docs/chrome-github.jpg" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#octotree) Octotree  | [<img src="https://winscp-static-746341.c.cdn77.org/assets/images/logos/logo.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#WinSCP) WinSCP  |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
@@ -24,3 +24,15 @@ Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour 
 
 * Liens : [Octotree](https://github.com/buunguyen/octotree)
 ***
+
+# WinSCP
+
+<img src="https://winscp-static-746341.c.cdn77.org/assets/images/logos/logo.png" align="right" width="100" height="100" />
+
+* Catégorie: Explorateur de fichiers via SSH/SFTP
+* Description : Permet d'afficher l'arborescence du système de fichier d'une sitribution GNU/Linux depuis Microsoft Windows
+
+* Liens : [WinSCP](https://winscp.net/)
+***
+
+
