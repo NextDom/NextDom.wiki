@@ -49,7 +49,7 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * Job : **Responsable Produits Industiels Aéronautique**
 * Matos : **Core i7 avec proxmox, NAS Synology DS1812+, shield, Zwave, Xiaomi Aqara, RPI3, Google Home**
 ***
-* En 2 mots : **Geek depuis l'appaition des 486dx2 et passionné maintenant de domotique j'ai un appartement entièrement équipé (+de 60 modules), j'ai également participer au projet SARAH V3/V4**
+* En 2 mots : **Geek depuis l'apparition des 486dx2 et passionné maintenant de domotique j'ai un appartement entièrement équipé (+de 60 modules), j'ai également participer au projet SARAH V3/V4**
 * Citation favorite : **Ayez la volonté et la persévérance,vous ferez des merveilles**
 ***
 * Plugins developpés : **[AndroidRemoteControl](), [SoundLevel]()**
