@@ -22,4 +22,6 @@ class ClassName
 ```
 ## Fichiers de class PHP
 Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule sans .class.php comme extension. Juste .php
+D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes.
+
 Work in progress...
