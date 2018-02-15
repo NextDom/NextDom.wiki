@@ -7,6 +7,7 @@ Les logs utiles lors de recherche de mauvais fonctionnement ou de bugs, sont con
 Pour optimiser Jeedom, pensez donc à :
 * Cocher **AUCUN** dans /Configuration/Logs pour tous les plugins
 * Choisissez **AUCUN** dans l'onglet Général de chaque scénario
+* Cocher **Mode synchrone** dans vos scénario "critiques" (ceux pour lesquels vous voulez avoir de la réactivité). Cela aura pour effet de lancer le scénario en direct et non dans un thread séparé.
 
 ## RPI 3
 
