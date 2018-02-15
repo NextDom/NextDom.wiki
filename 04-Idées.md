@@ -1,9 +1,9 @@
 Liste des idées de la team
 
-| [plugin-optimise](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-optimise) | plugin-lumières | plugin-generateur-syntaxique | [plugin-highcharts](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-highcharts) | plugin-custom |
+| [plugin-optimise](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-optimise) | [plugin-lumières](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-lumières) | [plugin-generateur-syntaxique](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-generateur-syntaxique) | [plugin-highcharts](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-highcharts) | [plugin-custom](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-custom) |
 |---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
+| [plugin-plcopen](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-plcopen) | [plugin-keepalived](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-keepalived) | [plugin-ZiGate](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-ZiGate) | [plugin-mozilla-IOT](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-mozilla-IOT) | [plugin-SoundLevel](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-SoundLevel) |
+| [plugin-Neuronal](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-Neuronal) |  [plugin-fbxHid](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-fbxHid) | [plugin-DirecteEnergie](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-DirecteEnergie) |   |   |  |   |
 
 # Plugins
 
@@ -52,7 +52,6 @@ Plugin pour remplacer mon scenario et le rendre accessible a tous le monde :
 
 Créer un équipement qui afficherait sur le dashboard ou design un objet courbe (1 ou plusieurs courbes).
 
-
 ## plugin-custom
 **(cyrilphoenix71)**
 
@@ -68,7 +67,8 @@ Et de choisir le thème de chaque personnalisation comme [ici](https://www.highc
 
 Possiblité de créer un objet pour un design base sur un thème (comme un highcharts)
 
-## plugin-plcopen (Ethal)
+## plugin-plcopen
+**(Ethal)**
 
 Attention idée ENORME de Ethal
 
@@ -78,7 +78,8 @@ Via une intégration de [plcopen editor](http://www.openplcproject.com/plcopen-e
 
 ![](https://static.wixstatic.com/media/757aea_6fe572822a1f49b589879612c2843583~mv2.png/v1/fill/w_890,h_513,al_c,usm_0.66_1.00_0.01/757aea_6fe572822a1f49b589879612c2843583~mv2.png)
 
-## plugin-keepalived (slobberbone)
+## plugin-keepalived
+**(slobberbone)**
 
 Ce plugin permettrait d'avoir une Haute Disponibilité de Jeedom. L'idée étant de :
 
@@ -86,16 +87,27 @@ Ce plugin permettrait d'avoir une Haute Disponibilité de Jeedom. L'idée étant
 * utiliser keepalived pour la gestion des master/slave avec une seule ip pour l'ensemble
 * coder l'export automatique des configurations des controleurs (zwave etc ...) ou alors gérer la clé zwave via IP avec une passerelle de ce type : https://www.startech.com/fr/Entree-sortie-industrielle/USB-PS2/Serveur-de-peripheriques-USB-sur-IP-Gigabit-10-100-1000-Mbs-1-port~USB1000IP disponible sur Amazon : https://www.amazon.fr/StarTech-com-Serveur-p%C3%A9riph%C3%A9riques-Gigabit-1000/dp/B004ZMYCRG
 
-## plugin-ZiGate (doudz)
+## plugin-ZiGate
+**(doudz)**
+
 * Librairie python : https://blog.mozilla.org/blog/2018/02/06/announcing-project-things-open-framework-connecting-devices-web/
-## plugin-mozilla-IOT (slobberbone)
+
+## plugin-mozilla-IOT
+**(slobberbone)**
 * https://hacks.mozilla.org/2018/02/how-to-build-your-own-private-smart-home-with-a-raspberry-pi-and-mozillas-things-gateway/
 * https://blog.mozilla.org/blog/2018/02/06/announcing-project-things-open-framework-connecting-devices-web/
-## plugin-SoundLevel (byackee)
 
-## plugin-Neuronal (mika-nt28)
+## plugin-SoundLevel
+**(byackee)**
+
+## plugin-Neuronal
+**(mika-nt28)**
 Plugin jeedom pour crée des réseau neuronal
-## plugin-fbxHid (mika-nt28)
+
+## plugin-fbxHid
+**(mika-nt28)**
 Plugin jeedom pour le contrôle de nos Freebox par le protocole HID
-## plugin-DirecteEnergie (mika-nt28)
+
+## plugin-DirecteEnergie
+**(mika-nt28)**
 Plugin jeedom pour envoyé nos auto-relever Directe Energie
