@@ -29,7 +29,7 @@ Les attributs sont nommés en camelCase, c'est à dire que la première lettre e
 ```php
 <?php
 
-$foo->setBar('plouf)->setBaz(1);
+$foo->setBar('plouf')->setBaz(1);
 
 ```
  
