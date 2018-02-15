@@ -55,7 +55,7 @@ Les fichiers sont nommés comme les classes c’est-à-dire avec la première le
 
 >  D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes. 
 ## Fin de fichier php
-Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de html) il ne faut pas mettre de balise fermante PHP ?> . Il y a un risque qu'une entête HTML sont générée pouvant entrainer l’arrêt de l’exécution du code.
+Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de html), il ne faut pas mettre de balise fermante PHP ?> . Il y a un risque qu'une entête HTML sont générée pouvant entrainer l’arrêt de l’exécution du code.
 
 ## Les test unitaires
 Les tests unitaires sont optionnels, cependant si ils existent, ils doivent être créé avec [PhpUnit](https://phpunit.de/) 
