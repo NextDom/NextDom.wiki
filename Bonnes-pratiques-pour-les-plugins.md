@@ -61,7 +61,7 @@ class ClassName
 Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule sans .class.php comme extension. Juste .php .
 
 >  D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes. 
-## Fin de fichier php
+# /!\ Fin de fichier php
 Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de html), il ne faut pas mettre de balise fermante PHP ?> . [Il y a un risque qu'une entête HTML sont générée pouvant entrainer l’arrêt de l’exécution du code.](http://php.net/manual/fr/language.basic-syntax.phptags.php)
 
 ### Extrais de la Doc de PHP
