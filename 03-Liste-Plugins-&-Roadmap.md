@@ -4,6 +4,11 @@ Pour plus d'information sur chaque plugin, pour proposer une issue, une amélior
 
 Vous trouverez [ici](https://github.com/issues?q=is%3Aissue+user%3AJeedom-Plugins-Extra+archived%3Afalse+is%3Aopen) toutes les issues en cours.
 
+| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/plugin_info/AndroidRemoteControl_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/stable/plugin_info/Opening_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-Opening) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/doc/images/fbbot_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin_fbbot) |  [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/blob/dev/plugin_info/SoundLevel_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/blob/master/plugin_info/ipx800_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800) |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |
+
 ## [plugin-AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/doc/images/AndroidRemoteControl_icon.png" align="right" height="120" width="100">
@@ -12,18 +17,16 @@ Piloter les terminaux android (TV, Shield, freebox mini 4k, etc..)
 
 **Auteur(s)** : 
 
-[byackee](https://github.com/byackee)
+[byackee](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee)
 
 **Contributeur(s) actif(s)** : 
 
-* [slobberbone](https://github.com/slobberbone)
+* [slobberbone](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone)
 
 **Roadmap / Avancement** :
 
-* Code : 80%
-* Graphisme : 80%
-* Doc : 80%
-* Tests : 80%
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/issues)
+* 80% 
 
 ***
 ## [plugin-Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)
@@ -34,23 +37,20 @@ Afficher une Ouvrant totalement personnalisable et dynamiquement lié à vos éq
 
 **Auteur(s)** : 
 
-* [virux](https://github.com/virux54)
-* [slobberbone](https://github.com/slobberbone)
-* [cyrilphoenix71](https://github.com/cyrilphoenix71)
+* [virux](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54)
+* [slobberbone](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone)
+* [cyrilphoenix71](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71)
 
 **Contributeur(s) actif(s)** : 
 
-* 
+* /
 
 **Roadmap / Avancement** :
 
-* Code : 95%
-* Graphisme : 100%
-* Doc : 95%
-* Tests : 95%
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-Opening/issues)
+* 95%
 
 ***
-
 
 ## [plugin-Fbbot](https://github.com/Jeedom-Plugins-Extra/plugin_fbbot)
 
@@ -60,7 +60,7 @@ Connecter Jeedom à un bot Facebook Messenger afin de gérer les interactions av
 
 **Auteur(s)** : 
 
-[greenskii](https://github.com/greenskii)
+[greenskii](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#greenskii)
 
 **Contributeur(s) actif(s)** : 
 
@@ -68,39 +68,25 @@ Connecter Jeedom à un bot Facebook Messenger afin de gérer les interactions av
 
 **Roadmap / Avancement** :
 
-Doc :
-* A mettre à la nouvelle norme 
-* A traduire en anglais
-
-Tests :
-* Tests a faire avec les files - ne marche apparemment pas toujours
-
-Futures releases :
-* Mise aux normes Messenger Platform 2.2
-* Gestion des shortcuts buttons
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/issues)
+* 95%
 
 ***
 
 ## [plugin-SoundLevel](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel)
 
-
 Plugin permettant de mesurer le niveau sonore d'une pièce avec un simple micro. 
 
 **Auteur(s)** : 
 
-[byackee](https://github.com/byackee)
+[byackee](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee)
 
 **Contributeur(s) actif(s)** : 
 
 **Roadmap / Avancement** :
 
-* Code : 20%
-* Graphisme : 20%
-* Doc : 0%
-* Tests : 0%
-
-Futures releases :
-* Utilisation de machine a distance (soit par ssh ou par pulseaudio?)
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/issues)
+* 20%
 
 ## [plugin-ipx800](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800)
 
@@ -110,12 +96,12 @@ Plugin permettant de piloter une IPX800.
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/guenneguezt)
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
 **Roadmap / Avancement** :
 
-[Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/issues)
-
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/issues)
+* 80%
 
