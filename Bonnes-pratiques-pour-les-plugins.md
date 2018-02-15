@@ -20,5 +20,6 @@ class ClassName
     }
 }
 ```
-
+## Fichiers de class PHP
+Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule sans .class.php comme extension. Juste .php
 Work in progress...
