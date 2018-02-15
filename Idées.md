@@ -4,7 +4,7 @@ Liste des idées de la team
 
 ## plugin-optimise (cyrilphoenix71)
 
-Ce plugin permettrais de choisir une liste d'optimisation de nos jeedom comme :
+Ce plugin permettrait de choisir une liste d'optimisation de nos jeedom comme :
 
 * désactiver les logs de tous les plugins
 
@@ -67,3 +67,25 @@ Plugin qui permettrait de programmer en ST ou LD (langage automate) avec les equ
 Via une intégration de [plcopen editor](http://www.openplcproject.com/plcopen-editor) 
 
 ![](https://static.wixstatic.com/media/757aea_6fe572822a1f49b589879612c2843583~mv2.png/v1/fill/w_890,h_513,al_c,usm_0.66_1.00_0.01/757aea_6fe572822a1f49b589879612c2843583~mv2.png)
+
+## plugin-keepalived (slobberbone)
+
+Ce plugin permettrait d'avoir une Haute Disponibilité de Jeedom. L'idée étant de :
+
+* utiliser drdb pour la réplication de bloc à cloc des données
+* utiliser keepalived pour la gestion des master/slave avec une seule ip pour l'ensemble
+* coder l'export automatique des configurations des controleurs (zwave etc ...) ou alors gérer la clé zwave via IP avec une passerelle de ce type : https://www.startech.com/fr/Entree-sortie-industrielle/USB-PS2/Serveur-de-peripheriques-USB-sur-IP-Gigabit-10-100-1000-Mbs-1-port~USB1000IP disponible sur Amazon : https://www.amazon.fr/StarTech-com-Serveur-p%C3%A9riph%C3%A9riques-Gigabit-1000/dp/B004ZMYCRG
+
+## plugin-ZiGate (doudz)
+* Librairie python : https://blog.mozilla.org/blog/2018/02/06/announcing-project-things-open-framework-connecting-devices-web/
+## plugin-mozilla-IOT (slobberbone)
+* https://hacks.mozilla.org/2018/02/how-to-build-your-own-private-smart-home-with-a-raspberry-pi-and-mozillas-things-gateway/
+* https://blog.mozilla.org/blog/2018/02/06/announcing-project-things-open-framework-connecting-devices-web/
+## plugin-SoundLevel (byackee)
+
+## plugin-Neuronal (mika-nt28)
+Plugin jeedom pour crée des réseau neuronal
+## plugin-fbxHid (mika-nt28)
+Plugin jeedom pour le contrôle de nos Freebox par le protocole HID
+## plugin-DirecteEnergie (mika-nt28)
+Plugin jeedom pour envoyé nos auto-relever Directe Energie
