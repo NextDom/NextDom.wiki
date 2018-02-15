@@ -1,8 +1,14 @@
 Liste des idées de la team
 
+| [plugin-optimise](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-optimise) | plugin-lumières | plugin-generateur-syntaxique | [plugin-highcharts](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-highcharts) | plugin-custom |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+
 # Plugins
 
-## plugin-optimise (cyrilphoenix71)
+## plugin-optimise
+**(cyrilphoenix71)**
 
 Ce plugin permettrait de choisir une liste d'optimisation de nos jeedom comme :
 
@@ -13,7 +19,8 @@ Ce plugin permettrait de choisir une liste d'optimisation de nos jeedom comme :
 * configurerait les fichiers raspian comme /boot/config.txt suivant le [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Optimiser-votre-Jeedom)
 
 
-## plugin-lumières (cyrilphoenix71)
+## plugin-lumières
+**(cyrilphoenix71)**
 
 Gestion complexes des lumières de la maison :
 
@@ -33,18 +40,21 @@ NB : Gestion de non spécifique au type éclairage : prise pour lampe de chevet
 
 ![](https://snag.gy/qzJT63.jpg)
 
-## plugin-generateur-syntaxique (cyrilphoenix71)
+## plugin-generateur-syntaxique
+**(cyrilphoenix71)**
 
 Plugin pour remplacer mon scenario et le rendre accessible a tous le monde :
 
 ![](https://snag.gy/mLPCDr.jpg)
 
 ## plugin-highcharts
+**(cyrilphoenix71)**
 
 Créer un équipement qui afficherait sur le dashboard ou design un objet courbe (1 ou plusieurs courbes).
 
 
 ## plugin-custom
+**(cyrilphoenix71)**
 
 Plugin qui permettrait d'activer une personnalisation avancée d'element Jeedom :
 
