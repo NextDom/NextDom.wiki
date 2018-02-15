@@ -1,0 +1,26 @@
+Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour vous simplifier la vie...
+
+| [<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) Atom | [<img src="https://github.com/buunguyen/octotree/raw/master/docs/chrome-github.jpg" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) Octotree  |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+# Atom
+
+<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" align="right" width="100" height="100" />
+
+* Catégorie: Editeur de texte
+* Description : Editeur de texte
+
+* Liens : [Atom](https://atom.io/)
+***
+
+# Octotree
+
+<img src="https://github.com/buunguyen/octotree/raw/master/docs/chrome-github.jpg" align="right" width="100" height="100" />
+
+* Catégorie: plugin Github
+* Description : Permet d'afficher l'arborescence du dépot en sidebar
+
+* Liens : [Octotree](https://github.com/buunguyen/octotree)
+***
