@@ -21,11 +21,8 @@ Piloter les terminaux android (TV, Shield, freebox mini 4k, etc..)
 **Roadmap / Avancement** :
 
 * Code : 80%
-
 * Graphisme : 80%
-
 * Doc : 80%
-
 * Tests : 80%
 
 ***
@@ -38,9 +35,7 @@ Afficher une Ouvrant totalement personnalisable et dynamiquement lié à vos éq
 **Auteur(s)** : 
 
 * [virux](https://github.com/virux54)
-
 * [slobberbone](https://github.com/slobberbone)
-
 * [cyrilphoenix71](https://github.com/cyrilphoenix71)
 
 **Contributeur(s) actif(s)** : 
@@ -50,11 +45,8 @@ Afficher une Ouvrant totalement personnalisable et dynamiquement lié à vos éq
 **Roadmap / Avancement** :
 
 * Code : 95%
-
 * Graphisme : 100%
-
 * Doc : 95%
-
 * Tests : 95%
 
 ***
@@ -86,3 +78,26 @@ Tests :
 Futures releases :
 * Mise aux normes Messenger Platform 2.2
 * Gestion des shortcuts buttons
+
+***
+
+## [plugin-SoundLevel](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel)
+
+
+Plugin permettant de mesurer le niveau sonore d'une pièce avec un simple micro. 
+
+**Auteur(s)** : 
+
+[byackee](https://github.com/byackee)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* Code : 20%
+* Graphisme : 20%
+* Doc : 0%
+* Tests : 0%
+
+Futures releases :
+* Utilisation de machine a distance (soit par ssh ou par pulseaudio?)
