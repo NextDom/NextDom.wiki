@@ -39,3 +39,21 @@ Plugin pour remplacer mon scenario et le rendre accessible a tous le monde :
 
 ![](https://snag.gy/mLPCDr.jpg)
 
+### plugin-highcharts
+
+Créer un équipement qui afficherait sur le dashboard ou design un objet courbe (1 ou plusieurs courbes).
+
+
+### plugin-custom
+
+Plugin qui permettrait d'activer une personnalisation avancée d'element Jeedom :
+
+* top menu
+* scrollbar
+* hightcharts
+* polices
+
+Et de choisir le thème de chaque personnalisation comme [ici](https://www.highcharts.com/demo/line-time-series/dark-unica) :
+![](https://snag.gy/mu8MT3.jpg)
+
+Possiblité de créer un objet pour un design base sur un thème (comme un highcharts)
