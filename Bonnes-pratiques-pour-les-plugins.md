@@ -29,6 +29,6 @@ Les fichiers sont nommés comme les classes c’est-à-dire avec la première le
 D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes.
 
 ## Les test unitaires
-Les tests unitaires sont optionnels, cependant si ils existent, il doivent être créé avec [PhpUnit](https://phpunit.de/) 
+Les tests unitaires sont optionnels, cependant si ils existent, ils doivent être créé avec [PhpUnit](https://phpunit.de/) 
 
 Work in progress...
