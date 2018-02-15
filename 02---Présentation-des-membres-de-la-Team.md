@@ -5,6 +5,12 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 
 # cyrilphoenix71
 
+<poll type=regular>
+* 1
+* 2
+* 3
+</poll>
+
 <img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" align="right" width="100" height="100" />
 
 * Prénom : **Cyril** - Age : **36 ans** - Situation : **Pacsé** - Enfants : **Une petite fille** 
