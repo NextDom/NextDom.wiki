@@ -23,6 +23,30 @@ class ClassName
     }
 }
 ```
+### Les attributs d'une class
+Les attributs sont nommés en camelCase, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. Si il existe des getter/setter pour ces attributs, les setters doivent renvoyer $this. 
+
+Exemple:
+```php
+<?php
+
+namespace Vendor\Package;
+
+class ClassName
+{
+    private $foo;
+    
+    private $barBaz;
+
+    public function setFoo($foo)
+    {
+        $this->foo = $foo;
+        return $this;
+    }
+
+}
+```
+
 ## Fichiers de class PHP
 Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule sans .class.php comme extension. Juste .php .
 
