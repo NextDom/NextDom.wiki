@@ -1,6 +1,6 @@
 Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 
-| [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) cyrilphoenix71 | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) guenneguezt | [<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee) byackee  |   |   |
+| [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) cyrilphoenix71 | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) guenneguezt | [<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee) byackee  | [<img src="https://avatars2.githubusercontent.com/u/13416516?s=400&u=a50ff5f3ddd1a0d48a6f31f2a014af98715dbafd&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35) ticed35  |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
@@ -59,3 +59,19 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2067) - [Github](https://github.com/byackee) - [Chat](https://gitter.im/byackee)
 * Dons et/ou Bières
+
+# ticed35
+
+<img src="https://avatars2.githubusercontent.com/u/13416516?s=400&u=a50ff5f3ddd1a0d48a6f31f2a014af98715dbafd&v=4" align="right" width="100" height="100" />
+
+* Prénom : **Cédric** - Age : **29 ans**
+* Localisation : **Montréal**
+* Job : **Ingénieur en informatique dans le domaine de la téléphonie**
+* Matos : **Intel NUC5i3, NAS Synology DS216Play, ZWave (Aeotec Gen5, Stelpro, Fibaro...), Philips Hue, Broadlink RM3, Broadlink MP1, BLEA, .....**
+***
+* En 2 mots : **Passionné de domotique**
+***
+* Plugins developpés : **[Sony Bravia](https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia), [Téléinfo](https://github.com/Jeedom-Plugins-Extra/plugin-téléinfo)**
+* Participations : **Dev de plugins**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=211) - [Github](https://github.com/ticed35)
