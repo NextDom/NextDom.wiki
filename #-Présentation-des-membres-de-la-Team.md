@@ -16,7 +16,7 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * Participations : **Naissance de la team, Icones et graphismes dans divers plugins**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=3055) - [Github](https://github.com/cyrilphoenix71) - [Chat](https://gitter.im/cyrilphoenix71)
-* Remerciements :
+* Remerciements : /polls ":)"
 * [Dons et/ou Bières](paypal.me/cyrilphoenix71)
 
 
