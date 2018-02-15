@@ -58,7 +58,7 @@ class ClassName
 ```
 
 ## Fichiers de class PHP
-Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule avec .class.php comme extension. C'est une entorse au PSR-2 due à la compatibilité avec le Jeedom Core 
+Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule avec .class.php comme extension. C'est une entorse au PSR-2 due à la compatibilité avec le Jeedom Core. 
 
 >  D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes. 
 # /!\ Fin de fichier php
