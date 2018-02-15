@@ -112,7 +112,7 @@ Plugin de communication avec les TV Sony Bravia.
 
 **Auteur(s)** : 
 
-[ticed35](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54)
+[ticed35](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35)
 
 **Contributeur(s) actif(s)** : 
 
@@ -130,11 +130,260 @@ Plugin pour utiliser les modems téléinformation USB
 
 **Auteur(s)** : 
 
-[ticed35](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54)
+[ticed35](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35)
 
 **Contributeur(s) actif(s)** : 
 
 **Roadmap / Avancement** :
 
 * [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/issues)
+* 0%
+
+***
+## [plugin-ipx800v2](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/blob/master/plugin_info/ipx800v2_icon.png" align="right" height="120" width="100">
+
+Plugin permettant la gestion des cartes ipx800v2
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/issues)
+* 100%
+
+***
+## [plugin-ftpd](https://github.com/Jeedom-Plugins-Extra/plugin-ftpd)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/plugin_info/ftpd_icon.png" align="right" height="120" width="100">
+Plugin permettant de collecter les images envoyé par ftpd pour les camera faisant de la notification par ftp de détection de mouvement.
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/issues)
+* 100%
+
+***
+
+## [plugin-ecodevice](https://github.com/Jeedom-Plugins-Extra/plugin-ecodevice)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ecodevice/blob/master/plugin_info/ecodevice_icon.png" align="right" height="120" width="100">
+
+Plugin permettant d'intégrer les données d'un ecodevice dans Jeedom
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ecodevice/issues)
+* 100%
+
+***
+
+## [plugin-husqvarna](https://github.com/Jeedom-Plugins-Extra/plugin-husqvarna)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-husqvarna/blob/master/plugin_info/husqvarna_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de piloter un robot tondeuse husqvarna
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-husqvarna/issues)
+* 100%
+
+***
+
+## [plugin-wes](https://github.com/Jeedom-Plugins-Extra/plugin-wes)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-wes/blob/master/plugin_info/wes_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de piloter les cartes WES
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-wes/issues)
+* 100%
+
+***
+
+## [plugin-qualiteair](https://github.com/Jeedom-Plugins-Extra/plugin-qualiteair)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-qualiteair/blob/master/plugin_info/qualiteair_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de récupérer les indicateurs de qualité de l'air
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-qualiteair/issues)
+* 100%
+
+***
+
+## [plugin-caldav](https://github.com/Jeedom-Plugins-Extra/plugin-caldav)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-caldav/blob/master/plugin_info/caldav_icon.png" align="right" height="120" width="100">
+
+Plugin permettant d'interfacer Jeedom avec un calendrier caldav
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-caldav/issues)
+* 100%
+
+***
+
+## [plugin-publiemeteo](https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo/blob/master/plugin_info/publiemeteo_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de diffuser des informations de météo sur des sites tiers
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo/issues)
+* 100%
+
+***
+
+## [plugin-livebox](https://github.com/Jeedom-Plugins-Extra/plugin-livebox)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-livebox/blob/master/plugin_info/livebox_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de gérer une livebox
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-livebox/issues)
+* 100%
+
+***
+
+## [plugin-bornetenda](https://github.com/Jeedom-Plugins-Extra/plugin-bornetenda)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-bornetenda/blob/master/plugin_info/bornetenda_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de gérer des bornes tenda
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-bornetenda/issues)
+* 100%
+
+***
+
+## [plugin-ozw672](https://github.com/Jeedom-Plugins-Extra/plugin-ozw672)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ozw672/blob/master/plugin_info/ozw672_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de gérer des ozw672 Siemens pour piloter des pompes à chaleur ou des chaudières à fioul
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ozw672/issues)
+* 100%
+
+***
+
+## [plugin-ping](https://github.com/Jeedom-Plugins-Extra/plugin-ping)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ping/blob/master/plugin_info/ping_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de faire du ping, des requêtes arp ou du test de port
+
+**Auteur(s)** : 
+
+[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ping/issues)
+* 100%
+
+***
+***
+
+***
+
+Pour ajouter un plugin, utiliser le masque suivant :
+
+## [plugin-xxx](https://github.com/Jeedom-Plugins-Extra/plugin-xxx)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-xxx/blob/master/plugin_info/xxx_icon.png" align="right" height="120" width="100">
+
+zzzdescription
+
+**Auteur(s)** : 
+
+[yyy](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#yyy)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-xxx/issues)
 * 0%
