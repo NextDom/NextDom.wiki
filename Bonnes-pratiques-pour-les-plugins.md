@@ -58,9 +58,9 @@ class ClassName
 ```
 
 ## Fichiers de class PHP
-Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule avec .class.php comme extension. C'est une entorse au PSR-2 due à la compatibilité avec le Jeedom Core. 
+Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule avec .class.php comme extension*. 
 
->  D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes. 
+>  D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes. C'est un principe de séparation des responsabilités.
 # /!\ Fin de fichier php
 Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de html), il ne faut pas mettre de balise fermante PHP ?> . [Il y a un risque qu'une entête HTML sont générée pouvant entrainer l’arrêt de l’exécution du code.](http://php.net/manual/fr/language.basic-syntax.phptags.php)
 
@@ -69,5 +69,8 @@ Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de htm
 
 ## Les test unitaires
 Les tests unitaires sont optionnels, cependant si ils existent, ils doivent être créé avec [PhpUnit](https://phpunit.de/) 
+
+*C'est une entorse au PSR-2 due à la compatibilité avec le Jeedom Core
+
 
 Work in progress...
