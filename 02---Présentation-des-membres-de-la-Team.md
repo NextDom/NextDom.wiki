@@ -1,6 +1,6 @@
 Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 
-| [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71)  | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) |   |   |   |
+| [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) cyrilphoenix71 | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) guenneguezt |   |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
@@ -17,11 +17,10 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * En 2 mots : **Geek depuis toujours, fan de Xiaomi & OnePlus, passionné de domotique avec Jeedom & Synology, construction de maison en approche**
 * Citation favorite : **Le mieux est l'ennemi du bien**
 ***
-* Plugins developpés : **FlipClock, Opening**
+* Plugins developpés : **[FlipClock](https://github.com/cyrilphoenix71/jeedom_FlipClock), [Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)**
 * Participations : **Naissance de la team, Icones et graphismes dans divers plugins**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=3055) - [Github](https://github.com/cyrilphoenix71) - [Chat](https://gitter.im/cyrilphoenix71)
-* Remerciements : /polls "Merci" "Pas content"
 * [Dons et/ou Bières](https://paypal.me/cyrilphoenix71)
 
 
@@ -41,7 +40,6 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * Participations : **Naissance de la team**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=698) - [Github](https://github.com/guenneguezt) - [Chat](https://gitter.im/guenneguezt)
-* Remerciements : /polls "Merci" "Pas content"
 * [Dons et/ou Bières](https://paypal.me/guenneguezt)
 
 
