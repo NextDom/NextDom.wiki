@@ -1,6 +1,6 @@
 Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 
-| [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) cyrilphoenix71 | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) guenneguezt |   |   |   |
+| [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) cyrilphoenix71 | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) guenneguezt | [<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee) byackee  |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
@@ -42,4 +42,20 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=698) - [Github](https://github.com/guenneguezt) - [Chat](https://gitter.im/guenneguezt)
 * [Dons et/ou Bières](https://paypal.me/guenneguezt)
 
+# byackee
 
+<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" align="right" width="100" height="100" />
+
+* Prénom : **Vincent** - Age : **35 ans** - Situation : **Pacsé** - Enfants : **un garçon** 
+* Localisation : **Paris (75)**
+* Job : **Responsable Produits Industiels Aéronautique**
+* Matos : **Core i7 avec proxmox, NAS Synology DS1812+, shield, Zwave, Xiaomi Aqara, RPI3, Google Home**
+***
+* En 2 mots : **Geek depuis l'appaition des 486dx2 et passionné maintenant de domotique j'ai un appartement entièrement équipé (+de 60 modules), j'ai également participer au projet SARAH V3/V4**
+* Citation favorite : **Ayez la volonté et la persévérance,vous ferez des merveilles**
+***
+* Plugins developpés : **[AndroidRemoteControl](), [SoundLevel]()**
+* Participations : **Naissance de la team**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2067) - [Github](https://github.com/byackee) - [Chat](https://gitter.im/byackee)
+* Dons et/ou Bières
