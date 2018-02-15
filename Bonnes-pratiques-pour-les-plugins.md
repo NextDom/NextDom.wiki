@@ -24,7 +24,14 @@ class ClassName
 }
 ```
 ### Les attributs d'une class
-Les attributs sont nommés en camelCase, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. Si il existe des getter/setter pour ces attributs, les setters doivent renvoyer $this.
+Les attributs sont nommés en camelCase, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. Si il existe des getter/setter pour ces attributs, les setters doivent renvoyer $this. Renvoyer $this permet de chainer les setters.
+### Exemple :
+```php
+<?php
+
+$foo->setBar('plouf)->setBaz(1);
+
+```
  
 ### Les méthodes d'une class
 Les méthodes sont nommés en camelCase, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. 
