@@ -1,6 +1,6 @@
 Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour vous simplifier la vie...
 
-| [<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) Atom | [<img src="https://github.com/buunguyen/octotree/raw/master/docs/chrome-github.jpg" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) Octotree  |   |   |   |
+| [<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) Atom | [<img src="https://github.com/buunguyen/octotree/raw/master/docs/chrome-github.jpg" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#Octotree) Octotree  |   |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
