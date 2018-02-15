@@ -1,10 +1,13 @@
+> Le code doit être compatible avec PHP 5.6 pour fonctionner parfaitement avec Jeedom Core
+ de Jeedom SAS
+
 ## Coding Style Guide
 
 Les plugins doivent respecter [PSR-2](https://www.php-fig.org/psr/psr-2/), ce sont des guidelines communément admises dans le monde PHP. Elles sont une bonne base.
 ### DANS LES GRANDES LIGNES NOUS POUVONS RETENIR :
 L’indentation se fait avec 4 espaces et non des tabulations, de cette manière le rendu est identique sur tous les IDE. Il est possible de configurer son IDE pour que l’appui sur la touche Tab produise 4 espaces.
 
-Les classes sont nommées en StudlyCaps n’est à dire que la première lettre est une majuscule. Il n’y a pas de underscore ou tiret bas dans le nom.
+Les classes sont nommées en StudlyCaps n’est à dire que la première lettre est une majuscule. Il n’y a pas de underscore ou de tiret bas dans le nom.
 
 ### Exemple:
 ```PHP
@@ -24,5 +27,8 @@ class ClassName
 Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule sans .class.php comme extension. Juste .php .
 
 D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes.
+
+## Les test unitaires
+Les tests unitaires sont optionnels, cependant si ils existent, il doivent être créé avec [PhpUnit](https://phpunit.de/) 
 
 Work in progress...
