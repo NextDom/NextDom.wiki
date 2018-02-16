@@ -53,7 +53,9 @@ Installer le logiciel paint.net en utilisant le lien ci-dessus et en choisissant
 * Cliquez-maintenez la et déplacer le texte en bas **centré** et a **ras** le bord bas :
 <img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Tuto-Icone/IconeTemplate11.png" />
 
-* Sauvegardez votre icone en l'appelant xxx_icon.png (xxx remplacé par le nom de votre plugin et choissiez format png)
+* Sauvegardez votre projet en l'appelant xxx_icon.pdn (xxx remplacé par le nom de votre plugin et choissiez format pdn qui garde les calques)
+
+* Sauvegardez ensuite votre icone en l'appelant xxx_icon.png (xxx remplacé par le nom de votre plugin et choissiez format png). Il vous sera demandé "d'aplatir" l'image, repondez oui.
 <img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Tuto-Icone/IconeTemplate12.png" />
 
 ### Si vous avez choisit une image
