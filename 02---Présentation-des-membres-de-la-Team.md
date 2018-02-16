@@ -3,6 +3,8 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 | [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) cyrilphoenix71 | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) guenneguezt | [<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee) byackee  | [<img src="https://avatars2.githubusercontent.com/u/13416516?s=400&u=a50ff5f3ddd1a0d48a6f31f2a014af98715dbafd&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35) ticed35  |   |
 |---|---|---|---|---|
 
+***
+
 # cyrilphoenix71
 
 <img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" align="right" width="100" height="100" />
@@ -21,6 +23,7 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=3055) - [Github](https://github.com/cyrilphoenix71) - [Chat](https://gitter.im/cyrilphoenix71)
 * [Dons et/ou Bières](https://paypal.me/cyrilphoenix71)
 
+***
 
 # guenneguezt
 
@@ -40,6 +43,8 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=698) - [Github](https://github.com/guenneguezt) - [Chat](https://gitter.im/guenneguezt)
 * [Dons et/ou Bières](https://paypal.me/guenneguezt)
 
+***
+
 # byackee
 
 <img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" align="right" width="100" height="100" />
@@ -58,6 +63,8 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2067) - [Github](https://github.com/byackee) - [Chat](https://gitter.im/byackee)
 * Dons et/ou Bières
 
+***
+
 # ticed35
 
 <img src="https://avatars2.githubusercontent.com/u/13416516?s=400&u=a50ff5f3ddd1a0d48a6f31f2a014af98715dbafd&v=4" align="right" width="100" height="100" />
@@ -73,3 +80,26 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * Participations : **Dev de plugins**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=211) - [Github](https://github.com/ticed35)
+
+***
+
+Pour ajouter votre présentation, utiliser le masque suivant (xxx par votre pseudo, yyy par lien de l'image de votre compte github, zzz par nom de vos plugins, $$$ par votre ID forum jeedom) et effacer cette ligne.
+Ajouter aussi le lien dans le tableau au debut de ce document :
+
+# xxx
+
+<img src="yyy" align="right" width="100" height="100" />
+
+* Prénom : **???** - Age : **?? ans** - Situation : **???** - Enfants : **???** 
+* Localisation : **???**
+* Job : **???**
+* Matos : **???**
+***
+* En 2 mots : **???**
+* Citation favorite : **???**
+***
+* Plugins developpés : **[zzz](https://github.com/cyrilphoenix71/plugin_zzz), [zzz](https://github.com/Jeedom-Plugins-Extra/plugin-zzz)**
+* Participations : **???**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=$$$) - [Github](https://github.com/xxx) - [Chat](https://gitter.im/xxx)
+* [Dons et/ou Bières](https://paypal.me/xxx)
