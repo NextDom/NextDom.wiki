@@ -37,13 +37,13 @@ En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fi
 ### Allez tout en bas jusqu’à la section "Pages Github"
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/githubpages.PNG?raw=true)
 
-Ensuite dans source, selectionner `master branch /docs folder`
+Ensuite dans source, sélectionner `master branch /docs folder`
 
 Cliquez sur save
 
 ### Installer les pages dans votre repo
 
-## Si vous mettez a jour votre plugin
+## Si vous mettez à jour votre plugin
 Dans le plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template/docs), récupérez les fichiers suivants dans le répertoire /docs et copiez les dans les repertoires docs de votre repo.
 - index.html
 - config.yml
@@ -53,19 +53,19 @@ Faites de meme pour les repertoires suivants:
 - assets
 - _layouts
 
-Pour finir dans le répertoire fr_FR il doit y avoir le fichier index.md d'origine, il suffit plus qu'a modifier quelques éléments (voir section suivante pour la modification du fichier index.md).
+Pour finir dans le répertoire fr_FR il doit y avoir le fichier index.md d'origine et le fichier changelog.md , il ne suffit plus qu'a modifier quelques éléments (voir section suivante pour la modification du fichier index.md).
 
 
 ## Si vous installez les docs pour la 1ere fois
 
-Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template/docs) dans votre repo et modifier le fichier index dans fr_FR
+Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template) dans votre repo et modifier le fichier index et le fichier changelog du repertoire `/docs/fr_FR`
 
-### modification du fichier index.php
+### modification du fichier index.md
 
 les chapitres doivent être construits de la façon suivantes:
 
 `Description 
-===` > les 3 "égales" permettent de changer de chapitres
+===` > les 3 "égales" permettent de changer de chapitres.
 
 rendu:
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/index.PNG?raw=true)
