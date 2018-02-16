@@ -8,7 +8,7 @@ Vous trouverez [ici](https://github.com/issues?q=is%3Aissue+user%3AJeedom-Plugin
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |[<img src="https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/blob/master/plugin_info/teleinfo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-teleinfo) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/blob/master/plugin_info/ipx800v2_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ipx800v2) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-wes/blob/master/plugin_info/wes_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-wes) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ping/blob/master/plugin_info/ping_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ping) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/plugin_info/ftpd_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ftpd) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-husqvarna/blob/master/plugin_info/husqvarna_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-husqvarna) |
 | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-qualiteair/blob/master/plugin_info/qualiteair_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-qualiteair) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-caldav/blob/master/plugin_info/caldav_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-caldav) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo/blob/master/plugin_info/publiemeteo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-publiemeteo) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-livebox/blob/master/plugin_info/livebox_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-livebox) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-bornetenda/blob/master/plugin_info/bornetenda_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-bornetenda) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ozw672/blob/master/plugin_info/ozw672_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ozw672) |
-| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ethalsurveillance/blob/master/plugin_info/ethalsurveillance_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ethalsurveillance)  |   |
+| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ethalsurveillance/blob/master/plugin_info/ethalsurveillance_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ethalsurveillance)  | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-veolia_eau/blob/dev/doc/images/veolia_eau_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-veolia_eau)  |
 
 ***
 
@@ -386,6 +386,28 @@ Plugin permettant la surveillance d'un equipement;
 **Roadmap / Avancement** :
 
 * [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ethalsurveillance/issues)
+* 100%
+
+***
+
+
+## [plugin-veolia_eau](https://github.com/Jeedom-Plugins-Extra/plugin-veolia_eau)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-veolia_eau/blob/dev/doc/images/veolia_eau_icon.png" align="right" height="120" width="100">
+
+Plugin de télé-relevé Veolia pour Jeedom
+
+**Auteur(s)** : 
+
+* [damien916](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#damien916)
+
+**Contributeur(s) actif(s)** : 
+
+* /
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-veolia_eau/issues)
 * 100%
 
 ***
