@@ -3,7 +3,7 @@ Liste des idées de la team
 |[plugin-optimise](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-optimise)|[plugin-lumières](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-lumières)|[plugin-generateur-syntaxique](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-generateur-syntaxique)|[plugin-highcharts](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-highcharts)|[plugin-custom](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-custom)|
 |:-:|:-:|:-:|:-:|:-:|
 |[plugin-plcopen](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-plcopen)|[plugin-keepalived](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-keepalived)|[plugin-ZiGate](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-ZiGate)|[plugin-mozilla-IOT](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-mozilla-IOT)|[plugin-SoundLevel](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-SoundLevel)|
-|[plugin-Neuronal](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-Neuronal)|[plugin-fbxHid](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-fbxHid)|[plugin-DirecteEnergie](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-DirecteEnergie)| [plugin-CECControl](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/05-Id%C3%A9es#plugin-HDMI CEC)|   |  |  |
+|[plugin-Neuronal](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-Neuronal)|[plugin-fbxHid](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-fbxHid)|[plugin-DirecteEnergie](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-DirecteEnergie)| [plugin-CECControl](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/05-Id%C3%A9es#plugin-HDMICEC)|   |  |  |
 
 # Plugins
 
@@ -116,7 +116,7 @@ Plugin jeedom pour le contrôle de nos Freebox par le protocole HID
 
 Plugin jeedom pour envoyé nos auto-relever Directe Energie
 
-## plugin-HDMI CEC
+## plugin-HDMICEC
 **(byackee)**
 
 Plugin jeedom permettant le control des appareils connectés en HDMI (protocol CEC)
