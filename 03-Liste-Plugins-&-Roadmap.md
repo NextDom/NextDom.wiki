@@ -4,11 +4,11 @@ Pour plus d'information sur chaque plugin, pour proposer une issue, une amélior
 
 Vous trouverez [ici](https://github.com/issues?q=is%3Aissue+user%3AJeedom-Plugins-Extra+archived%3Afalse+is%3Aopen) toutes les issues en cours.
 
-| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/plugin_info/AndroidRemoteControl_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-androidremotecontrol) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/stable/plugin_info/Opening_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-opening) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/doc/images/fbbot_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-fbbot) |  [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/blob/dev/plugin_info/SoundLevel_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-soundlevel) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/blob/master/plugin_info/ipx800_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ipx800) |
-|---|---|---|---|---|
-| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia/blob/master/plugin_info/sonybravia_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-sony-bravia) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/blob/master/plugin_info/teleinfo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-teleinfo) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/blob/master/plugin_info/ipx800v2_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ipx800v2) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-wes/blob/master/plugin_info/wes_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-wes) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ping/blob/master/plugin_info/ping_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ping) |
-| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/plugin_info/ftpd_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ftpd) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-husqvarna/blob/master/plugin_info/husqvarna_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-husqvarna) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-qualiteair/blob/master/plugin_info/qualiteair_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-qualiteair) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-caldav/blob/master/plugin_info/caldav_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-caldav) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo/blob/master/plugin_info/publiemeteo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-publiemeteo) |
-| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-livebox/blob/master/plugin_info/livebox_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-livebox) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-bornetenda/blob/master/plugin_info/bornetenda_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-bornetenda) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ozw672/blob/master/plugin_info/ozw672_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ozw672) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ethalsurveillance/blob/master/plugin_info/ethalsurveillance_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ethalsurveillance)  |   |
+| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/plugin_info/AndroidRemoteControl_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-androidremotecontrol) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/stable/plugin_info/Opening_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-opening) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/doc/images/fbbot_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-fbbot) |  [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/blob/dev/plugin_info/SoundLevel_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-soundlevel) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/blob/master/plugin_info/ipx800_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ipx800) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia/blob/master/plugin_info/sonybravia_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-sony-bravia) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|[<img src="https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/blob/master/plugin_info/teleinfo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-teleinfo) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/blob/master/plugin_info/ipx800v2_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ipx800v2) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-wes/blob/master/plugin_info/wes_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-wes) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ping/blob/master/plugin_info/ping_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ping) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/plugin_info/ftpd_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ftpd) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-husqvarna/blob/master/plugin_info/husqvarna_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-husqvarna) |
+| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-qualiteair/blob/master/plugin_info/qualiteair_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-qualiteair) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-caldav/blob/master/plugin_info/caldav_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-caldav) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo/blob/master/plugin_info/publiemeteo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-publiemeteo) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-livebox/blob/master/plugin_info/livebox_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-livebox) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-bornetenda/blob/master/plugin_info/bornetenda_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-bornetenda) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ozw672/blob/master/plugin_info/ozw672_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ozw672) |
+| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ethalsurveillance/blob/master/plugin_info/ethalsurveillance_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ethalsurveillance)  |   |
 
 ## [plugin-AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl)
 
@@ -60,7 +60,7 @@ Connecter Jeedom à un bot Facebook Messenger afin de gérer les interactions av
 
 **Auteur(s)** : 
 
-[greenskii](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#greenskii)
+* [greenskii](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#greenskii)
 
 **Contributeur(s) actif(s)** : 
 
@@ -78,7 +78,7 @@ Plugin permettant de mesurer le niveau sonore d'une pièce avec un simple micro.
 
 **Auteur(s)** : 
 
-[byackee](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee)
+* [byackee](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee)
 
 **Contributeur(s) actif(s)** : 
 
@@ -96,7 +96,7 @@ Plugin permettant de piloter une IPX800.
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -114,7 +114,7 @@ Plugin de communication avec les TV Sony Bravia.
 
 **Auteur(s)** : 
 
-[ticed35](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35)
+* [ticed35](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35)
 
 **Contributeur(s) actif(s)** : 
 
@@ -124,6 +124,7 @@ Plugin de communication avec les TV Sony Bravia.
 * 100%
 
 ***
+
 ## [plugin-teleinfo](https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/blob/master/plugin_info/teleinfo_icon.png" align="right" height="120" width="100">
@@ -132,7 +133,7 @@ Plugin pour utiliser les modems téléinformation USB
 
 **Auteur(s)** : 
 
-[ticed35](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35)
+* [ticed35](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35)
 
 **Contributeur(s) actif(s)** : 
 
@@ -150,7 +151,7 @@ Plugin permettant la gestion des cartes ipx800v2
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -167,7 +168,7 @@ Plugin permettant de collecter les images envoyé par ftpd pour les camera faisa
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -186,7 +187,7 @@ Plugin permettant d'intégrer les données d'un ecodevice dans Jeedom
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -205,7 +206,7 @@ Plugin permettant de piloter un robot tondeuse husqvarna
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -224,7 +225,7 @@ Plugin permettant de piloter les cartes WES
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -243,7 +244,7 @@ Plugin permettant de récupérer les indicateurs de qualité de l'air
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -262,7 +263,7 @@ Plugin permettant d'interfacer Jeedom avec un calendrier caldav
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -281,7 +282,7 @@ Plugin permettant de diffuser des informations de météo sur des sites tiers
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -300,7 +301,7 @@ Plugin permettant de gérer une livebox
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -319,7 +320,7 @@ Plugin permettant de gérer des bornes tenda
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -338,7 +339,7 @@ Plugin permettant de gérer des ozw672 Siemens pour piloter des pompes à chaleu
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -357,7 +358,7 @@ Plugin permettant de faire du ping, des requêtes arp ou du test de port
 
 **Auteur(s)** : 
 
-[guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
 
 **Contributeur(s) actif(s)** : 
 
@@ -376,7 +377,7 @@ Plugin permettant la surveillance d'un equipement;
 
 **Auteur(s)** : 
 
-[ethal](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ethal)
+* [ethal](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ethal)
 
 **Contributeur(s) actif(s)** : 
 
@@ -387,21 +388,22 @@ Plugin permettant la surveillance d'un equipement;
 
 ***
 
-***
-
-Pour ajouter un plugin, utiliser le masque suivant :
+Pour ajouter un plugin, utiliser le masque suivant (xxx à remplacer par nom du plugin, yyy par pseudo auteur, zzz, par pseudos contributeur) et effacer cette ligne.
+Ajouter aussi le lien dans le tableau au debut de ce document :
 
 ## [plugin-xxx](https://github.com/Jeedom-Plugins-Extra/plugin-xxx)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-xxx/blob/master/plugin_info/xxx_icon.png" align="right" height="120" width="100">
 
-zzzdescription
+Ici mettez la description
 
 **Auteur(s)** : 
 
-[yyy](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#yyy)
+* [yyy](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#yyy)
 
 **Contributeur(s) actif(s)** : 
+
+* [zzz](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#zzz)
 
 **Roadmap / Avancement** :
 
