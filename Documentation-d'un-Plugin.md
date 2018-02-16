@@ -44,7 +44,7 @@ Cliquez sur save
 ### Installer les pages dans votre repo
 
 ## Si vous mettez à jour votre plugin
-Dans le plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template/docs), récupérez les fichiers suivants dans le répertoire /docs et copiez les dans les repertoires docs de votre repo.
+Dans le plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template), récupérez les fichiers suivants dans le répertoire `/docs` et copiez les dans les repertoires docs de votre repo.
 - index.html
 - config.yml
 - 404.html
