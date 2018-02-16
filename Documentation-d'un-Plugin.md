@@ -1,3 +1,5 @@
+# Arborescence du dossier docs
+
 La documentation d'un plugin doit être dans le repertoire `/docs` du plugin.
 
 Celui-ci est composé, a minima, des sous répertoires et fichiers suivants:
@@ -16,6 +18,8 @@ Celui-ci est composé, a minima, des sous répertoires et fichiers suivants:
 
 `index.html` : page de redirection,
 
+# Jeedom 
+
 Pour indiquer à Jeedom le chemin de la documentation, il faut insérer dans le fichier `/plugin_info/info.json` les lignes suivantes:  
 `"changelog" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/changelog"`  
 `"documentation" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/"`
@@ -24,6 +28,7 @@ Des repertoires tel que `es_ES`, `en_US`,... seront créer automatiquement lors 
 
 En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fichiers de type markdown, et vos images pour la documentation dans le répertoire `/docs/images`.
 
+# Création ou modification des docs ves nouveau standard de la team
 
 
 
