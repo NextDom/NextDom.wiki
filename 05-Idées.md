@@ -125,3 +125,4 @@ Plugin jeedom permettant le control des appareils connectés en HDMI (protocol C
 **(byackee)**
 
 Plugin jeedom permettant de réupérer des infos sur les matchs de foot de vos équipes préférées (utilisation de http://api.football-data.org)
+Ajouts de la chaine de diffusion
