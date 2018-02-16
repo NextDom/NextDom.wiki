@@ -43,7 +43,7 @@ Cliquez sur save
 
 ### Installer les pages dans votre repo
 
-* Si vous mettez a jour votre plugin
+Si vous mettez a jour votre plugin
 Dans le plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template/docs), récupérez les fichiers suivants dans le répertoire /docs et copiez les dans les repertoires docs de votre repo.
 - index.html
 - config.yml
@@ -56,7 +56,7 @@ Faites de meme pour les repertoires suivants:
 Pour finir dans le répertoire fr_FR il doit y avoir le fichier index.md d'origine, il suffit plus qu'a modifier quelques éléments (voir section suivante pour la modification du fichier index.md).
 
 
-* Si vous installez les docs pour la 1ere fois
+Si vous installez les docs pour la 1ere fois
 
 ### modification du fichier index.php
 
