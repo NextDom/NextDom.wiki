@@ -36,6 +36,8 @@ Installer le logiciel paint.net en utilisant le lien ci-dessus et en choisissant
 * Déplacer l'icone légèrement en faisant : `CTRL+A` puis `M` puis `4 fois la fleche de droite` et `4 fois le fleche du bas`
 <img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Tuto-Icone/IconeTemplate06.png" />
 
+* Point important pour créer cet effet d'ombre le **calque** "Icone Noire" à une **opacité a 60** (voir ses propriétés par clic-droit)
+
 * Sélectionnez le **calque** "Icone Blanche" et faites `CTRL+A` puis `CTRL+MAJ+I`
 <img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Tuto-Icone/IconeTemplate08.png" />
 
