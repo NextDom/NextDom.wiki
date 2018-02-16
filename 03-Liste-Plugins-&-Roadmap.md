@@ -76,6 +76,8 @@ Connecter Jeedom à un bot Facebook Messenger afin de gérer les interactions av
 ***
 ## [plugin-SoundLevel](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel)
 
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/blob/dev/plugin_info/SoundLevel_icon.png" align="right" height="120" width="100">
+
 Plugin permettant de mesurer le niveau sonore d'une pièce avec un simple micro. 
 
 **Auteur(s)** : 
