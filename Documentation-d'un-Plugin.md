@@ -18,7 +18,7 @@ Celui-ci est composé, a minima, des sous répertoires et fichiers suivants:
 
 `index.html` : page de redirection,
 
-# Jeedom 
+# Intégration Jeedom 
 
 Pour indiquer à Jeedom le chemin de la documentation, il faut insérer dans le fichier `/plugin_info/info.json` les lignes suivantes:  
 `"changelog" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/changelog"`  
