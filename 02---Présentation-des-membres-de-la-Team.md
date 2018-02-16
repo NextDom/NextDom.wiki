@@ -103,6 +103,26 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 
 ***
 
+# damien916
+
+<img src="https://avatars2.githubusercontent.com/u/21956866?s=460&v=4" align="right" width="100" height="100" />
+
+* Prénom : **Damien** - Age : **31 ans** - Situation : **Marié** - Enfants : **2** 
+* Localisation : **Le Mans**
+* Job : **Front-End ReactJS developer**
+* Matos : **RPi3**
+***
+* En 2 mots : **Passionné de nouvelles technos**
+* Citation favorite : **Sire, Sire ! On en a gros !**
+***
+* Plugins developpés : **[Veolia Eau](https://github.com/damien916/jeedom-veolia)**
+* Participations : **Corrections / Dev**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=6289) - [Github](https://github.com/damien916)
+* [Dons et/ou Bières](https://paypal.me/damien916)
+
+***
+
 Pour ajouter votre présentation, utiliser le masque suivant (xxx par votre pseudo, yyy par lien de l'image de votre compte github, zzz par nom de vos plugins, $$$ par votre ID forum jeedom) et effacer cette ligne.
 Ajouter aussi le lien dans le tableau au debut de ce document :
 
