@@ -50,7 +50,7 @@ Installer le logiciel paint.net en utilisant le lien ci-dessus et en choisissant
 * Une petite icône de selection est pourtant visible à la fin de votre texte :
 <img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Tuto-Icone/IconeTemplate10.png" />
 
-* Cliquez-maintenez la et déplacer le texte en bas **centré** et a **ras** le bord bas :
+* Cliquez-maintenez la et déplacer le texte en bas **centré** et a **ras** le **bord bas -1 pixel**:
 <img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Tuto-Icone/IconeTemplate11.png" />
 
 * Sauvegardez votre projet en l'appelant xxx_icon.pdn (xxx remplacé par le nom de votre plugin et choissiez format pdn qui garde les calques)
