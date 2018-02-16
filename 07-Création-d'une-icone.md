@@ -71,3 +71,6 @@ Ensuite suivez le tuto du paragraphe précedent
 L'icône crée sera placer aux emplacement suivant de votre plugin :
 * /docs/images/xxx_icon.png
 * /plugin_info/xxx_icon.png
+
+Le projet de l'icône, afin de pouvoir la modifier sera placer :
+* /docs/images/xxx_icon.pdn
