@@ -108,7 +108,7 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 <img src="https://avatars2.githubusercontent.com/u/21956866?s=460&v=4" align="right" width="100" height="100" />
 
 * Prénom : **Damien** - Age : **31 ans** - Situation : **Marié** - Enfants : **2** 
-* Localisation : **Le Mans**
+* Localisation : **Le Mans :oncoming_automobile: :checkered_flag:**
 * Job : **Front-End ReactJS developer**
 * Matos : **RPi3**
 ***
