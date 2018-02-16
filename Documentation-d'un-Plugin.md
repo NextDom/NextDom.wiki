@@ -64,8 +64,11 @@ Copier tout le repertoire docs du plugin-template de la team [ici](https://githu
 
 les chapitres doivent être construits de la façon suivantes:
 
-`Description `
-`===` > les 3 "égales" permettent de changer de chapitres.
+`Description`
+
+`===`
+
+les 3 "égales" permettent de changer de chapitres.
 
 rendu:
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/index.PNG?raw=true)
