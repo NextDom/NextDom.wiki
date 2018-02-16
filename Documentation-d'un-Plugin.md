@@ -28,7 +28,7 @@ Des repertoires tel que `es_ES`, `en_US`,... seront créer automatiquement lors 
 
 En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fichiers de type markdown, et vos images pour la documentation dans le répertoire `/docs/images`.
 
-# Création ou modification des docs ves nouveau standard de la team
+# Création ou modification des docs vers nouveau standard de la team
 
 ## Activé les pages pour votre repo
 ### Allez dans les settings de votre repo
