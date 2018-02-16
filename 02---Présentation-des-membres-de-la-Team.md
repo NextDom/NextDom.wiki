@@ -29,7 +29,7 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 * Prénom : **Thomas** - Age : **38 ans** - Situation : **Pacsé** - Enfants : **Aucun** 
 * Localisation : **Seine Maritime (76)**
 * Job : **Ingénieur informatique expertise supervision**
-* Matos : **HP Gen8 Jeedom Stretch, NAS Synology RS812, Aeotec Gen5, IPX800, Ecodevice, Wes, Clé BLEA, .....**
+* Matos : **HP Gen8 Jeedom Stretch, NAS Synology RS812, Aeotec Gen5, IPX800, Ecodevice, Wes, Clé BLEA, Clé HUAWEI.....**
 ***
 * En 2 mots : **Geek passionné de domotique avec Jeedom & Synology, construction de maison en approche**
 * Citation favorite : **Si je vais 2 fois quelque chose, alors je dois l'automatiser**
