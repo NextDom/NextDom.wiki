@@ -1,6 +1,6 @@
 Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour vous simplifier la vie...
 
-| [<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) Atom | [<img src="https://github.com/buunguyen/octotree/blob/master/icons/icon128.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#octotree) Octotree  | [<img src="https://winscp-static-746341.c.cdn77.org/assets/images/logos/logo.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#WinSCP) WinSCP  | <img src="https://www.getpaint.net/images/Logo4.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#paint.net) |   |
+| [<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) Atom | [<img src="https://github.com/buunguyen/octotree/blob/master/icons/icon128.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#octotree) Octotree  | [<img src="https://winscp-static-746341.c.cdn77.org/assets/images/logos/logo.png" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#WinSCP) WinSCP  | [<img src="https://cdn.makeuseof.com/wp-content/uploads/2013/04/PaintNET-Plugins-Intro.jpg" width="80" height="80" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Logiciels%2C-Plugins-et-outils-indispensables#paint.net) |   |
 |---|---|---|---|---|
 
 # Atom
@@ -34,7 +34,7 @@ Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour 
 ***
 # paint.net
 
-<img src="https://www.getpaint.net/images/Logo4.png" align="right" width="100" height="100" />
+<img src="https://cdn.makeuseof.com/wp-content/uploads/2013/04/PaintNET-Plugins-Intro.jpg" align="right" width="100" height="100" />
 
 * Catégorie: Editeur d'image
 * Description : Permet de faire beaucoup de chose de façon très simple
