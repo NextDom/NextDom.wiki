@@ -414,6 +414,117 @@ Plugin de télé-relevé Veolia pour Jeedom
 
 ***
 
+## [plugin-pulseaudio](https://github.com/Jeedom-Plugins-Extra/plugin-pulseaudio)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-pulseaudio/blob/master/plugin_info/pulseaudio_icon.png" align="right" height="120" width="100">
+
+Plugin Jeedom de gestion PulseAudio. Permet l'intégration d'enceintes Bluetooth et la gestion de toute entrées PulseAudio (diffusion en réseau)
+
+**Auteur(s)** : 
+
+* [slobberbone](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone)
+
+**Contributeur(s) actif(s)** : 
+
+* 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-pulseaudio/issues)
+* 100%
+
+***
+
+## [plugin-RTSP](https://github.com/Jeedom-Plugins-Extra/plugin-RTSP)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-RTSP/blob/master/plugin_info/RTSP_icon.png" align="right" height="120" width="100">
+
+Plugin Jeedom de gestion de flux RTSP. Permet de générer des captures pour le plugin Camera depuis un flux vidéo RTSP/MPEG
+
+**Auteur(s)** : 
+
+* [slobberbone](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone)
+
+**Contributeur(s) actif(s)** : 
+
+* 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-RTSP/issues)
+* 100%
+
+***
+
+
+## [plugin-SNMP](https://github.com/Jeedom-Plugins-Extra/plugin-SNMP)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SNMP/blob/master/plugin_info/SNMP_icon.png" align="right" height="120" width="100">
+
+Plugin Jeedom permettant la gestion de trame SNMP. Le plugin permet l'import de configuration depuis le market.
+
+**Auteur(s)** : 
+
+* [slobberbone](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone)
+
+**Contributeur(s) actif(s)** : 
+
+* 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-SNMP/issues)
+* 60%
+
+***
+
+
+## [plugin-yamahaavr](https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr/blob/master/plugin_info/yamahaavr_icon.png" align="right" height="120" width="100">
+
+Plugin Jeedom permettant la gestion d'amplificateur Yamaha.
+
+**Auteur(s)** : 
+
+* [slobberbone](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone)
+
+**Contributeur(s) actif(s)** : 
+
+* 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr/issues)
+* 50%
+
+***
+
+
+## [plugin-xplanet](https://github.com/Jeedom-Plugins-Extra/plugin-xplanet)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-xplanet/blob/master/plugin_info/xplanet_icon.png" align="right" height="120" width="100">
+
+Plugin Jeedom permettant la génération dynamique d'une image de la planète Terre en prenant en compte le placement de la lune ainsi que le déplacement des nuages sur la planète.
+
+**Auteur(s)** : 
+
+* [slobberbone](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone)
+
+**Contributeur(s) actif(s)** : 
+
+* 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-xplanet/issues)
+* 70%
+
+***
+
+
+***
+
 Pour ajouter un plugin, utiliser le masque suivant (xxx à remplacer par nom du plugin, yyy par pseudo auteur, zzz, par pseudos contributeur) et effacer cette ligne.
 Ajouter aussi le lien dans le tableau au debut de ce document :
 
