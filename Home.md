@@ -13,7 +13,7 @@ Voici les membres la team : https://github.com/orgs/Jeedom-Plugins-Extra/teams/j
 # L'objectif ?
 L'objectif est simple et clair : Jeedom est un projet open source sous [Licence GPL v2](https://github.com/jeedom/core/blob/beta/LICENSE) de se fait, la licence s'applique à l'ensemble des plugins, widget, script etc ...
 C'est un fait.
-L'ensemble des plugins est alors lui aussi sous cette même licence. L'idée est donc d'avoir un groupe de travail collaboratif s'appuyant dur les principes de l'[Open Source](https://opensource.org/osd). Et partager les valeurs suivantes : 
+L'ensemble des plugins est alors lui aussi sous cette même licence. L'idée est donc d'avoir un groupe de travail collaboratif s'appuyant sur les principes de l'[Open Source](https://opensource.org/osd). Et partager les valeurs suivantes : 
 * Liberté
 * Partage
 * Entraide
