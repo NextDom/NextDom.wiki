@@ -74,3 +74,8 @@ L'icône crée sera placer aux emplacement suivant de votre plugin :
 
 Le projet de l'icône, afin de pouvoir la modifier sera placer :
 * /docs/images/xxx_icon.pdn
+
+### FAQ
+
+## Couleur de la team ?
+<img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Tuto-Icone/IconeTemplate13.png" />
