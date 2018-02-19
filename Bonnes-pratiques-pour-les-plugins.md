@@ -66,7 +66,7 @@ $data =  new \DateTime();
 ```
 ## Les comparaisons à null ou à un booléen
 Toues les comparaisons à null ou à un booléen **doivent** être comparées strictement. La comparaison stricte optimise l'exécution du code.
-> Avec les booléens et null, seule la comparaison stricte (avec === opérateur) devrait être utilisée pour réduire les risques de bugs et améliorer les performances.
+> Avec les booléens et null, seule la comparaison stricte (avec === ) devrait être utilisée pour réduire les risques de bugs et améliorer les performances.
 
 ## Fichiers de class PHP
 Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule avec .class.php comme extension*. 
