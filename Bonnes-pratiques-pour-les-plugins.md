@@ -1,13 +1,13 @@
-> Le code doit être compatible avec PHP 5.6 pour fonctionner parfaitement avec Jeedom Core
+> Le code doit être compatible avec **PHP 5.6** pour fonctionner parfaitement avec Jeedom Core
  de Jeedom SAS
 
 ## Coding Style Guide
 
 Les plugins doivent respecter [PSR-2](https://www.php-fig.org/psr/psr-2/), ce sont des guidelines communément admises dans le monde PHP. Elles sont une bonne base.
 ### DANS LES GRANDES LIGNES NOUS POUVONS RETENIR :
-L’indentation se fait avec 4 espaces et non des tabulations, de cette manière le rendu est identique sur tous les IDE. Il est possible de configurer son IDE pour que l’appui sur la touche Tab produise 4 espaces.
+L’indentation se fait avec **4 espaces** et non des tabulations, de cette manière le rendu est identique sur tous les IDE. Il est possible de configurer son IDE pour que l’appui sur la touche Tab produise 4 espaces.
 
-Les classes sont nommées en StudlyCaps n’est à dire que la première lettre est une majuscule. Il n’y a pas de underscore ou de tiret bas dans le nom.
+Les classes sont nommées en **StudlyCaps** n’est à dire que la première lettre est une majuscule. Il n’y a pas de underscore ou de tiret bas dans le nom.
 
 ### Exemple:
 ```PHP
@@ -24,7 +24,7 @@ class ClassName
 }
 ```
 ### Les attributs d'une class
-Les attributs sont nommés en camelCase, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. Si il existe des getter/setter pour ces attributs, les setters doivent renvoyer $this. Renvoyer $this permet de chainer les setters.
+Les attributs sont nommés en **camelCase**, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. Si il existe des getter/setter pour ces attributs, les setters doivent renvoyer $this. R**envoyer $this** permet de chainer les setters.
 ### Exemple :
 ```php
 <?php
@@ -34,7 +34,7 @@ $foo->setBar('plouf')->setBaz(1);
 ```
  
 ### Les méthodes d'une class
-Les méthodes sont nommés en camelCase, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. 
+Les méthodes sont nommés en **camelCase**, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. 
 
 Exemple:
 ```php
@@ -57,7 +57,7 @@ class ClassName
 }
 ```
 ## Usage des namespaces
-Actuellement (01/2018), seul le namespace global (le slash \) est utilisé par je projet Jeedom. Comme le but est aussi de se préparer pour l'avenir, chaque fois qu'une classe native de PHP est utilisé, il faut précéder son nom de \ .
+Actuellement (01/2018), seul le **namespace global** (le slash \) est utilisé par je projet Jeedom. Comme le but est aussi de se préparer pour l'avenir, chaque fois qu'une classe native de PHP est utilisé, il faut précéder son nom de \ .
 ### Exemple :
 ```php
 <?php
