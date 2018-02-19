@@ -64,12 +64,15 @@ Actuellement (01/2018), seul le namespace global (le slash \) est utilisé par j
 
 $data =  new \DateTime();
 ```
+## Les comparaisons à null ou à un booléen
+Toues les comparaisons à null ou à un booléen **doivent** être comparées strictement. La comparaison stricte optimise l'exécution du code.
+> Avec les booléens et null, seule la comparaison stricte (avec === opérateur) devrait être utilisée pour réduire les risques de bugs et améliorer les performances.
 
 ## Fichiers de class PHP
 Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule avec .class.php comme extension*. 
 
 >  D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes. C'est un principe de séparation des responsabilités.
-# /!\ Fin de fichier php
+# **/!\ Fin de fichier php**
 Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de html), il ne faut pas mettre de balise fermante PHP ?> . [Il y a un risque qu'une entête HTML sont générée pouvant entrainer l’arrêt de l’exécution du code.](http://php.net/manual/fr/language.basic-syntax.phptags.php).
 
 ### Extrais de la Doc de PHP
