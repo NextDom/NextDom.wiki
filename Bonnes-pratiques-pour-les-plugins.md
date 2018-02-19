@@ -56,6 +56,14 @@ class ClassName
 
 }
 ```
+## Usage des namespaces
+Actuellement (01/2018), seul le namespace global (le slash \) est utilisé par je projet Jeedom. Comme le but est aussi de se préparer pour l'avenir, chaque fois qu'une classe native de PHP est utilisé, il faut précéder son nom de \
+### Exemple 👍 
+```php
+<?php
+
+$data =  new \DateTime();
+```
 
 ## Fichiers de class PHP
 Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule avec .class.php comme extension*. 
