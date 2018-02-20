@@ -86,7 +86,7 @@ Ce plugin permettrait d'avoir une Haute Disponibilité de Jeedom. L'idée étant
 * utiliser drdb pour la réplication de bloc à cloc des données
 * utiliser keepalived pour la gestion des master/slave avec une seule ip pour l'ensemble
 * coder l'export automatique des configurations des controleurs (zwave etc ...) 
---ou alors gérer la clé zwave via IP avec une passerelle de ce type : https://www.startech.com/fr/Entree-sortie-industrielle/USB-PS2/Serveur-de-peripheriques-USB-sur-IP-Gigabit-10-100-1000-Mbs-1-port~USB1000IP disponible sur Amazon : https://www.amazon.fr/StarTech-com-Serveur-p%C3%A9riph%C3%A9riques-Gigabit-1000/dp/B004ZMYCRG --
+* [non fonctionnel]ou alors gérer la clé zwave via IP avec une passerelle de ce type : https://www.startech.com/fr/Entree-sortie-industrielle/USB-PS2/Serveur-de-peripheriques-USB-sur-IP-Gigabit-10-100-1000-Mbs-1-port~USB1000IP disponible sur Amazon : https://www.amazon.fr/StarTech-com-Serveur-p%C3%A9riph%C3%A9riques-Gigabit-1000/dp/B004ZMYCRG [/non fonctionnel]
 * Utiliser le plugin-USBIP pour permettre un accès via TCP aux controleurs USB.
 
 ## plugin-USBIP
