@@ -2,7 +2,7 @@ Liste des idées de la team
 
 |[plugin-optimise](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-optimise)|[plugin-lumières](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-lumières)|[plugin-generateur-syntaxique](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-generateur-syntaxique)|[plugin-highcharts](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-highcharts)|[plugin-custom](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-custom)|
 |:-:|:-:|:-:|:-:|:-:|
-|[plugin-plcopen](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-plcopen)|[plugin-keepalived](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-keepalived)|[plugin-ZiGate](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-ZiGate)|[plugin-mozilla-IOT](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-mozilla-IOT)|[plugin-SoundLevel](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-SoundLevel)|
+|[plugin-plcopen](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-plcopen)|[plugin-keepalived](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-keepalived)| [Plugin-USBIP](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/05-Id%C3%A9es#plugin-usbip)|[plugin-ZiGate](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-ZiGate)|[plugin-mozilla-IOT](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-mozilla-IOT)|[plugin-SoundLevel](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-SoundLevel)|
 |[plugin-Neuronal](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-Neuronal)|[plugin-fbxHid](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-fbxHid)|[plugin-DirecteEnergie](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Idées#plugin-DirecteEnergie)| [plugin-HDMI CEC](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/05-Id%C3%A9es#plugin-hdmicec)| [Plugin-Resultats football](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/05-Id%C3%A9es#plugin-resultats-football)  |  |  |
 
 # Plugins
@@ -85,7 +85,17 @@ Ce plugin permettrait d'avoir une Haute Disponibilité de Jeedom. L'idée étant
 
 * utiliser drdb pour la réplication de bloc à cloc des données
 * utiliser keepalived pour la gestion des master/slave avec une seule ip pour l'ensemble
-* coder l'export automatique des configurations des controleurs (zwave etc ...) ou alors gérer la clé zwave via IP avec une passerelle de ce type : https://www.startech.com/fr/Entree-sortie-industrielle/USB-PS2/Serveur-de-peripheriques-USB-sur-IP-Gigabit-10-100-1000-Mbs-1-port~USB1000IP disponible sur Amazon : https://www.amazon.fr/StarTech-com-Serveur-p%C3%A9riph%C3%A9riques-Gigabit-1000/dp/B004ZMYCRG
+* coder l'export automatique des configurations des controleurs (zwave etc ...) 
+--ou alors gérer la clé zwave via IP avec une passerelle de ce type : https://www.startech.com/fr/Entree-sortie-industrielle/USB-PS2/Serveur-de-peripheriques-USB-sur-IP-Gigabit-10-100-1000-Mbs-1-port~USB1000IP disponible sur Amazon : https://www.amazon.fr/StarTech-com-Serveur-p%C3%A9riph%C3%A9riques-Gigabit-1000/dp/B004ZMYCRG --
+* Utiliser le plugin-USBIP pour permettre un accès via TCP aux controleurs USB.
+
+## plugin-USBIP
+**(slobberbone)**
+
+Ce plugin serait un complément du plugin plugin-keepalived L'idée étant de :
+
+* permettre d'utiliser un périphérique USB depuis un raspberry pi ou n'importe quelle autre machine sous GNU/Linux
+* Installation d'esclave depuis Jeedom via ssh
 
 ## plugin-ZiGate
 **(doudz)**
