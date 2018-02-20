@@ -19,6 +19,7 @@ Vous trouverez ici une liste des choses impérative à vérifier / modifier dans
 ## Images
 * Faire une nouvelle icone (ex: cyrilphoenix71) en respectant la charte de la team
 * Mettre cette icone dans /docs/images et /plugin_info
+* Mettre la source en .pdn dans /docs/images
 * Ajouter l'icone Jeedom-Plugins-Extra.png du plugin template dans votre dossier /docs/images
 * Ajouter des scheenshotX.png dans /docs/images et les utilisés dans la doc
 
