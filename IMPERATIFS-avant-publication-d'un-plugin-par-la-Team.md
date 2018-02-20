@@ -1,8 +1,17 @@
 Vous trouverez ici une liste des choses impérative à vérifier / modifier dans vos plugins apres les avoir transferés sous le Github de la Team
 
+## Présentations
+* Avoir fait sa propre [présentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team)
+* Avoir présenté son [plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap)
+
+## Template
+* Avoir utiliser au maximum le plugin [Template](https://github.com/Jeedom-Plugins-Extra/plugin-template) crée par la Team avec toutes les standardisation nécessaires.
+* Avoir suivi les bonnes [pratiques](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Bonnes-pratiques-pour-les-plugins)
+* Avoir généré la [documentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
+
 ## Reglages du Repo
 * Activer les issues dans les settings de votre repo
-* Modifier les droits (ex: Slobberbone)
+* Modifier les [droits](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
 
 ## Info
 * Modifier l'info.json en respectant les regles de la team disponible dans le wiki
