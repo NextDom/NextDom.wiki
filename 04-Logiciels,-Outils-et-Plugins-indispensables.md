@@ -19,7 +19,7 @@ Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour 
         Pour installer le plugin : 
         File → Settings → Install → Rechercher editorconfig
         ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/atom_editorconfig.png)
-        Pour installer le plugin sur un mac(Fr_FR):  
+        Pour installer le plugin sur un mac(fr_FR):  
         Atom → Preferences → Install → Rechercher editorconfig
 
         Le fichier de configuration est présent sur le plugin [template](https://github.com/Jeedom-Plugins-Extra/plugin-template/blob/master/.editorconfig)
