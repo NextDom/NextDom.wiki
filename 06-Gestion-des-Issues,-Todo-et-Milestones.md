@@ -5,6 +5,7 @@ Cette page a pour but d'expliquer comment nous allons gérer les demandes d'amé
 Les Issues sont utiles pour faire remonter des informations aux developpeurs et également ne pas perdre ou oublier l'information, voici comme un exemple d'Issues.
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Issues/liste_issue.png?raw=true)
 
+Comment retrouver les issues qui me sont attribuées ? C'est [ici](https://github.com/issues/assigned)
 
 ## Labels
 On peut mettre labels sur les issues, l'intéret est de catégoriser les Issues, On utilise principalement celles-ci:
