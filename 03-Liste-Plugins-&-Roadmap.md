@@ -7,7 +7,7 @@ Vous trouverez [ici](https://github.com/issues?q=is%3Aissue+user%3AJeedom-Plugin
 | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/plugin_info/AndroidRemoteControl_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-androidremotecontrol) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/master/plugin_info/Opening_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-opening) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/plugin_info/fbbot_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-fbbot) |  [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/blob/master/plugin_info/SoundLevel_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-soundlevel) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/blob/master/plugin_info/IPX800_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ipx800) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-sonybravia/blob/master/plugin_info/sonybravia_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-sonybravia) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |[<img src="https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo/blob/master/plugin_info/teleinfo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-teleinfo) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2/blob/master/plugin_info/IPX800V2_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ipx800v2) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-wes/blob/master/plugin_info/wes_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-wes) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ping/blob/master/plugin_info/ping_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ping) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/plugin_info/ftpd_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ftpd) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-husqvarna/blob/master/plugin_info/husqvarna_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-husqvarna) |
-| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-qualiteair/blob/master/plugin_info/qualiteair_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-qualiteair) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-caldav/blob/master/plugin_info/caldav_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-caldav) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo/blob/master/plugin_info/publiemeteo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-publiemeteo) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-livebox/blob/master/plugin_info/livebox_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-livebox) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-bornetenda/blob/master/plugin_info/bornetenda.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-bornetenda) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ozw672/blob/master/plugin_info/ozw672_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ozw672) |
+| [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-qualiteair/blob/master/plugin_info/qualiteair_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-qualiteair) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-caldav/blob/master/plugin_info/caldav_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-caldav) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo/blob/master/plugin_info/publiemeteo_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-publiemeteo) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-livebox/blob/master/plugin_info/livebox_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-livebox) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-bornetenda/blob/master/plugin_info/bornetenda_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-bornetenda) | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ozw672/blob/master/plugin_info/ozw672_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ozw672) |
 | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ethalsurveillance/blob/master/plugin_info/ethalsurveillance_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-ethalsurveillance)  | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-veolia_eau/blob/master/plugin_info/veolia_eau.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-veolia_eau)  | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-pulseaudio/blob/master/plugin_info/pulseaudio_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-pulseaudio)  | [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-RTSP/blob/master/plugin_info/RTSP_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-RTSP)  |  [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SNMP/blob/master/plugin_info/SNMP_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-SNMP)  |    [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr/blob/master/plugin_info/yamahaavr_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-yamahaavr)  |
 |    [<img src="https://github.com/Jeedom-Plugins-Extra/plugin-xplanet/blob/master/plugin_info/xplanet_icon.png" width="80" height="85" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap#plugin-xplanet)  | 
 
@@ -35,7 +35,7 @@ Piloter les terminaux android (TV, Shield, freebox mini 4k, etc..)
 ***
 ## [plugin-Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)
 
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/stable/doc/images/Opening_icon.png" align="right" height="120" width="100">
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-Opening/blob/master/plugin_info/Opening_icon.png" align="right" height="120" width="100">
 
 Afficher une Ouvrant totalement personnalisable et dynamiquement lié à vos équipements Jeedom.
 
@@ -57,7 +57,7 @@ Afficher une Ouvrant totalement personnalisable et dynamiquement lié à vos éq
 ***
 ## [plugin-Fbbot](https://github.com/Jeedom-Plugins-Extra/plugin_fbbot)
 
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/doc/images/fbbot_icon.png" align="right" height="120" width="100">
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin_fbbot/blob/master/plugin_info/fbbot_icon.png" align="right" height="120" width="100">
 
 Connecter Jeedom à un bot Facebook Messenger afin de gérer les interactions avec Jeedom.
 
@@ -77,7 +77,7 @@ Connecter Jeedom à un bot Facebook Messenger afin de gérer les interactions av
 ***
 ## [plugin-SoundLevel](https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel)
 
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/blob/dev/plugin_info/SoundLevel_icon.png" align="right" height="120" width="100">
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-SoundLevel/blob/master/plugin_info/SoundLevel_icon.png" align="right" height="120" width="100">
 
 Plugin permettant de mesurer le niveau sonore d'une pièce avec un simple micro. 
 
@@ -396,7 +396,7 @@ Plugin permettant la surveillance d'un equipement;
 
 ## [plugin-veolia_eau](https://github.com/Jeedom-Plugins-Extra/plugin-veolia_eau)
 
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-veolia_eau/blob/dev/doc/images/veolia_eau.png" align="right" height="120" width="100">
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-veolia_eau/blob/master/plugin_info/veolia_eau_icon.png" align="right" height="120" width="100">
 
 Plugin de télé-relevé Veolia pour Jeedom
 
@@ -482,7 +482,7 @@ Plugin Jeedom permettant la gestion de trame SNMP. Le plugin permet l'import de 
 
 ## [plugin-yamahaavr](https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr)
 
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr/blob/master/doc/images/yamahaavr_icon.png" align="right" height="120" width="100">
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr/blob/master/plugin_info/yamahaavr_icon.png" align="right" height="120" width="100">
 
 Plugin Jeedom permettant la gestion d'amplificateur Yamaha.
 
@@ -504,7 +504,7 @@ Plugin Jeedom permettant la gestion d'amplificateur Yamaha.
 
 ## [plugin-xplanet](https://github.com/Jeedom-Plugins-Extra/plugin-xplanet)
 
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-xplanet/blob/master/doc/images/xplanet_icon.png" align="right" height="120" width="100">
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-xplanet/blob/master/plugin_info/xplanet_icon.png" align="right" height="120" width="100">
 
 Plugin Jeedom permettant la génération dynamique d'une image de la planète Terre en prenant en compte le placement de la lune ainsi que le déplacement des nuages sur la planète.
 
