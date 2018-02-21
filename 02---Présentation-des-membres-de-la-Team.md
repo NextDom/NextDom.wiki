@@ -78,7 +78,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 ***
 * En 2 mots : **Passionné de domotique**
 ***
-* Plugins developpés : **[Sony Bravia](https://github.com/Jeedom-Plugins-Extra/plugin-sony-bravia), [Téléinfo](https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo)**
+* Plugins developpés : **[Sony Bravia](https://github.com/Jeedom-Plugins-Extra/plugin-sonybravia), [Téléinfo](https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo)**
 * Participations : **Dev de plugins**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=211) - [Github](https://github.com/ticed35)
