@@ -60,8 +60,9 @@ Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour 
 
 * Catégorie: Interface de gestion de sources Github
 * Description : Permet de gérer les dépôt Github de notre organisation
-* Extensions: 
-** Git-Flow : https://support.gitkraken.com/git-workflows-and-extensions/git-flow
+* Extensions Git-Flow 
+1. Tutorial : https://support.gitkraken.com/git-workflows-and-extensions/git-flow
+2. Démo : 
 [![Tuto Git-Flow](https://img.youtube.com/vi/eTOgjQ9o4vQ/0.jpg)](https://www.youtube.com/watch?v=eTOgjQ9o4vQ)
 
 
