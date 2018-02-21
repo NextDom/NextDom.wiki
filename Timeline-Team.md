@@ -1,6 +1,8 @@
 ## Voici une feuille de route de la Team :
+
+Une fois tous les points traités, la Team pourra naître officiellement.
  
-### 1 - Présentation des membres complétée
+### 1 - Présentation des membres
 
 * [ ] Wifsimster
 * [ ] redbug26
@@ -28,7 +30,7 @@
 * [X] DanoneKiD
 * [X] damien916
 
-### 2 - Présentation des plugins complétée
+### 2 - Présentation des plugins
 
 * [X] fbbot 
 * [X] pulseaudio
@@ -66,7 +68,7 @@
 * [X] ozw672
 * [X] SoundLevel
 
-### 3 - Site de la Team finalisé
+### 3 - Site de la Team
 
 * [X] Site en place et aux couleurs Team
 * [ ] Onglet Accueil finalisé
@@ -74,23 +76,42 @@
 * [ ] Onglet Plugins finalisé
 * [ ] Onglet Chat finalisé
 * [ ] Onglet Developpeurs finalisé
+* [ ] Issues traités
 
-[_] - Wiki de la Team finalisé
+### 4 - Wiki de la Team finalisé
 
-[_] - Standard doc finalisé (readme, doc, presentation, images)
+* [ ] Présentations
+* [ ] Logiciels
+* [ ] Guides
+* [ ] Regles
 
-[_] - Standard code finalisé (.editorconfig, branches, etc)
+### 5 - Standard doc et wiki associé
 
-[_] - plugin template finalisé
+* [ ] Readme
+* [ ] Docs
+* [ ] Images (screenshots, configs, icones ...)
+* [ ] Plugin_info (json ...)
 
-[_] - Version 1 stable de AndroidRC
+### 6 - Standard code finalisé 
 
-[_] - Version 1 stable de Opening
+* [ ] .editorconfig
+* [ ] Branches Git
+* [ ] Regles de nommages
 
-[_] - Communication offcielle sur le forum Jeedom
+### 7 - plugin template finalisé
 
-[_] - Communication officielle sur le blog Jeedom
+### 8 - Tête de pont
 
-[_] - Migration de plugins 1 a 1 au standard et couleur de la Team avec Communicationà chaque fois
+* [ ] Version 1 stable de AndroidRC
+* [ ] Version 1 stable de Opening
 
-[_] - Version 2 stable de AndroidRC avec le Toaster
+### 9 - Naissance
+
+* [ ] Communication officielle sur le forum Jeedom avec demmande d'article sur le Blog
+* [ ] Publication AndroidRC
+* [ ] Publication Opening
+
+### 10 - Adolescence
+
+* [ ] - Migration de plugins 1 a 1 au standard et couleur de la Team avec Communicationà chaque fois
+* [ ] - Version 2 stable de AndroidRC avec le Toaster
