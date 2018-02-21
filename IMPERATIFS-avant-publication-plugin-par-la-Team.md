@@ -12,7 +12,7 @@ Vous trouverez ici une liste des choses impérative à vérifier / modifier dans
 ## Reglages du Repo
 * Activer les issues dans les settings de votre repo
 * Modifier les [droits](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
-* Utiliser 3 branches en respectant la norme Git-Flow (cf GitKraken): https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Logiciels%2C-Outils-et-Plugins-indispensables#gitkraken
+* Utiliser 3 branches en respectant la norme [Git-Flow (cf GitKraken)](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Logiciels%2C-Outils-et-Plugins-indispensables#gitkraken)
 
 ## Info
 * Modifier l'info.json en respectant les regles de la team disponible dans le wiki
