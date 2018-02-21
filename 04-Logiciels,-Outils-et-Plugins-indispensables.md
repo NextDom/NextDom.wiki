@@ -74,3 +74,8 @@ Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour 
 * Liens : [GIMP](https://www.gimp.org/fr/)
 ***
 
+# Pour faire du Markdown :
+
+* Plugin Chrome Mardown Viewer : <https://github.com/simov/markdown-viewer>
+* Markdown cheatsheet : <https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet>
+***
