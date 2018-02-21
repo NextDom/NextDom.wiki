@@ -113,5 +113,5 @@ Une fois tous les points traités, la Team pourra naître officiellement.
 
 ### 10 - Adolescence
 
-* [ ] - Migration de plugins 1 a 1 au standard et couleur de la Team avec Communicationà chaque fois
-* [ ] - Version 2 stable de AndroidRC avec le Toaster
+* [ ] Migration de plugins 1 a 1 au standard et couleur de la Team avec Communicationà chaque fois
+* [ ] Version 2 stable de AndroidRC avec le Toaster
