@@ -1,18 +1,18 @@
-Voici une feuille de route de la Team
-
+## Voici une feuille de route de la Team :
+ 
 [_] - Présentation des membres complétée
 
 [_] - Présentation des plugins complétée
-
-[X] - Création plugin template
 
 [_] - Site de la Team finalisé
 
 [_] - Wiki de la Team finalisé
 
-[_] - Standard doc finalisé (readme, doc, presentation)
+[_] - Standard doc finalisé (readme, doc, presentation, images)
 
 [_] - Standard code finalisé (.editorconfig, branches, etc)
+
+[_] - plugin template finalisé
 
 [_] - Version 1 stable de AndroidRC
 
