@@ -71,12 +71,12 @@ Une fois tous les points traités, la Team pourra naître officiellement.
 ### 3 - Site de la Team
 
 * [X] Site en place et aux couleurs Team
-* [ ] Onglet Accueil finalisé
-* [ ] Onglet Wiki finalisé
-* [ ] Onglet Plugins finalisé
-* [ ] Onglet Chat finalisé
-* [ ] Onglet Developpeurs finalisé
-* [ ] Issues traités
+* [X] Onglet Accueil finalisé
+* [X] Onglet Wiki finalisé
+* [X] Onglet Plugins finalisé
+* [X] Onglet Chat finalisé
+* [X] Onglet Developpeurs finalisé
+* [X] Issues traités
 
 ### 4 - Wiki de la Team finalisé
 
