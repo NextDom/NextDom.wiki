@@ -15,7 +15,7 @@ Vous trouverez [ici](https://github.com/issues?q=is%3Aissue+user%3AJeedom-Plugin
 
 ## [plugin-AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl)
 
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/doc/images/AndroidRemoteControl_icon.png" align="right" height="120" width="100">
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl/blob/master/plugin_info/AndroidRemoteControl_icon.png" align="right" height="120" width="100">
 
 Piloter les terminaux android (TV, Shield, freebox mini 4k, etc..)
 
