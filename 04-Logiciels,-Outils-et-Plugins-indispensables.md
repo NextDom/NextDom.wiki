@@ -13,16 +13,19 @@ Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour 
 * Description : Editeur de texte
 
 * Liens : [Atom](https://atom.io/)
-* Plugins : 
+* Plugins à installer : 
     * [EditorConfig](http://editorconfig.org/)
 
         Pour installer le plugin : 
-        File → Settings → Install → Rechercher editorconfig
+        > (Windows) File → Settings → Install → Rechercher editorconfig
+        >
+        > (Mac) Atom → Preferences → Install → Rechercher editorconfig
+
         ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/atom_editorconfig.png)
-        Pour installer le plugin sur un mac(fr_FR):  
-        Atom → Preferences → Install → Rechercher editorconfig
 
         Le fichier de configuration est présent sur le plugin [template](https://github.com/Jeedom-Plugins-Extra/plugin-template/blob/master/.editorconfig)
+
+        Il doit être présent à la racine de votre projet.
 
 ***
 # Octotree
