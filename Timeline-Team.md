@@ -162,6 +162,36 @@ Standardisation
 
 **Titre**
 
+Présentation plugin
+
+**1er commentaire**
+
+1 - Présentation du plugin en respectant la trame : 
+https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap
+
+**Labels**
+
+Standardisation
+
+***
+
+**Titre**
+
+Présentation auteur
+
+**1er commentaire**
+
+1 - Présentation de l'auteur du plugin en respectant la trame : 
+https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team
+
+**Labels**
+
+Standardisation
+
+***
+
+**Titre**
+
 ???
 
 **1er commentaire**
