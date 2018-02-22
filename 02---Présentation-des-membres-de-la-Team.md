@@ -2,7 +2,7 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 
 | [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) cyrilphoenix71 | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) guenneguezt | [<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee) byackee  | [<img src="https://avatars2.githubusercontent.com/u/13416516?s=400&u=a50ff5f3ddd1a0d48a6f31f2a014af98715dbafd&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35) ticed35  | [<img src="https://avatars3.githubusercontent.com/u/522809?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#danonekid) DanoneKiD | [<img src="https://avatars2.githubusercontent.com/u/21956866?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#damien916) damien916 |
 |---|---|---|---|---|---|
-| [<img src="https://avatars2.githubusercontent.com/u/12999602?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54) virux54 |  |  |  |  |  |
+| [<img src="https://avatars2.githubusercontent.com/u/12999602?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54) virux54 | [<img src="https://avatars1.githubusercontent.com/u/3833875?s=40&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone) slobberbone |  |  |  |  |
 
 Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap)
 
@@ -143,6 +143,24 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=195) - [Github](https://github.com/virux54) - [Chat](https://gitter.im/virux54)
 * [Dons et/ou Bières](https://paypal.me/virux)
+
+***# slobberbone
+
+<img src="https://avatars3.githubusercontent.com/u/3833875?s=40&v=4" align="right" width="100" height="100" />
+
+* Prénom : **Alexandre** - Age : **32 ans** - Situation : **marié** - Enfants : **1** 
+* Localisation : **Ouest, Au sud de Caen**
+* Job : **Inégénieur R&D**
+* Matos : **Jeedom debian sur RPI, HP Gen8 sous OpenMediaVault, KNX, ZWave, Bluetooth, ...**
+***
+* En 2 mots : **Geek passionné de tout ce qui touche à l'open source : logiciel, matériel, impression 3D, etc .., une construction neuve (again...) à (re)domotiser**
+* Citation favorite : **Il y a toujours pire et on finira par y arriver. - Moi**
+***
+* Plugins developpés : **[SNMP](https://github.com/Jeedom-Plugins-Extra/plugin-SNMP),[SNMP](https://github.com/Jeedom-Plugins-Extra/plugin-SNMP),[RTSP](https://github.com/Jeedom-Plugins-Extra/plugin-RTSP),[Pulseaudio](https://github.com/Jeedom-Plugins-Extra/plugin-pulseaudio),[xPlanet](https://github.com/Jeedom-Plugins-Extra/plugin-xplanet),[YamahaAVR](https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr,[AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl))** 
+* Participations : **Initiateur du projet Jeedom-Plugins-Extra, [Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=73) - [Github](https://github.com/slobberbone) - [Chat](https://gitter.im/slobberbone)
+* [Dons et/ou Bières](https://paypal.me/slobberbone)
 
 ***
 
