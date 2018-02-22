@@ -192,6 +192,46 @@ Standardisation
 
 **Titre**
 
+Nom du plugin
+
+**1er commentaire**
+
+Le nom du plugin doit respecter la norme XyyyyXyyyy
+
+ex :
+
+AndroidRemoteControl
+
+veolia_eau doit devenir VeoliaEau
+
+**Labels**
+
+Standardisation
+
+***
+
+**Titre**
+
+Noms des variables et des fonctions
+
+**1er commentaire**
+
+Le nom de toutes les variables et fonctions du plugin doivent respecter la norme yyyyyXyyyy
+
+ex :
+
+envoiInfo
+
+paramTemperature
+
+**Labels**
+
+Standardisation
+
+***
+
+**Titre**
+
 ???
 
 **1er commentaire**
