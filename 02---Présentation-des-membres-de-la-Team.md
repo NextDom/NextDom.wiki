@@ -2,7 +2,7 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 
 | [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) cyrilphoenix71 | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) guenneguezt | [<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee) byackee  | [<img src="https://avatars2.githubusercontent.com/u/13416516?s=400&u=a50ff5f3ddd1a0d48a6f31f2a014af98715dbafd&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35) ticed35  | [<img src="https://avatars3.githubusercontent.com/u/522809?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#danonekid) DanoneKiD | [<img src="https://avatars2.githubusercontent.com/u/21956866?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#damien916) damien916 |
 |---|---|---|---|---|---|
-|  |  |  |  |  |  |
+| [<img src="https://avatars2.githubusercontent.com/u/12999602?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54) virux54 |  |  |  |  |  |
 
 Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap)
 
@@ -123,6 +123,26 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=6289) - [Github](https://github.com/damien916)
 * [Dons et/ou Bières](https://paypal.me/damien916)
+
+***
+# virux54
+
+<img src="https://avatars3.githubusercontent.com/u/12999602?s=75&v=4" align="right" width="100" height="100" />
+
+* Prénom : **Virgile** - Age : **39 ans** - Situation : **marié** - Enfants : **2** 
+* Localisation : **Nord-Est, a la frontière Belgo-Luxembourgeoise**
+* Job : **Analyste développeur**
+* Matos : **Jeedom debian sur ESXI,Synology DS509+ & DS416Play, ZWave, RFXCom,...**
+***
+* En 2 mots : **Geek passionné de domotique avec Jeedom & Synology, une construction neuve domotisé, un peu touche a tout, brasseur amateur et 2 jumeaux pour m'occuper**
+* Citation favorite : **On ne remarque jamais ce qui a été fait ; On peut seulement voir ce qui reste à faire. -
+ M.Curie**
+***
+* Plugins developpés : **[worxLandroid](https://github.com/Jeedom-Plugins-Extra/plugin-worxLandroid), [Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)**
+* Participations : **Dev de plugins (quand j'ai du temps) et quelques fois sur le chat pour dire des bêtises surtout**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=195) - [Github](https://github.com/virux54) - [Chat](https://gitter.im/virux54)
+* [Dons et/ou Bières](https://paypal.me/virux)
 
 ***
 
