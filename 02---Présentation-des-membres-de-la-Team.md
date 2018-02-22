@@ -144,7 +144,8 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=195) - [Github](https://github.com/virux54) - [Chat](https://gitter.im/virux54)
 * [Dons et/ou Bières](https://paypal.me/virux)
 
-***# slobberbone
+***
+# slobberbone
 
 <img src="https://avatars3.githubusercontent.com/u/3833875?s=40&v=4" align="right" width="100" height="100" />
 
