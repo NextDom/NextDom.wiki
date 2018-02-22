@@ -119,15 +119,15 @@ Une fois tous les points traités, la Team pourra naître officiellement.
 
 ## Issues à créer
 
-**Titre : **
+**Titre**
 
 Docs au nouveau standard de la team (github pages)
 
-**1er commentaire : **
+**1er commentaire**
 
 Utilisation de Github pages, template disponible dans le repo plugin-template de la team
 Aller voir le wiki: https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin
 
-**Labels : **
+**Labels**
 
 Standardisation
