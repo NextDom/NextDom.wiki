@@ -121,108 +121,13 @@ Une fois tous les points traités, la Team pourra naître officiellement.
 
 **Titre**
 
-Docs au nouveau standard de la team (github pages)
+Configs diverses
 
 **1er commentaire**
 
-Utilisation de Github pages, template disponible dans le repo plugin-template de la team
-Aller voir le wiki: https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin
+1 - Mettre à la racine du repo le .editorconfig du plugin template
 
-**Labels**
-
-Standardisation
-
-***
-
-**Titre**
-
-Icone au standard Team
-
-**1er commentaire**
-
-1 - Avoir une icone au format de la Team 
-Voir avec cyrilphoenix71 ou https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/07-Cr%C3%A9ation-d'une-icone-plugin
-
-2 - L'icone doit s'appeler NOMDUPLUGIN_icon.xxx (respecter majuscules/minuscules c'est très important)
-
-3 - Ranger le .png et le .pdn dans /plugin_info
-
-4 - Ranger le .png dans /docs/images
-
-5 - Vérifier / modifier le lien de l'image dans :
-https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap (x2)
-
-6 - Tout ça dans la branche develop ET master
-
-**Labels**
-
-Standardisation
-
-***
-
-**Titre**
-
-Présentation plugin
-
-**1er commentaire**
-
-1 - Présentation du plugin en respectant la trame : 
-https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap
-
-**Labels**
-
-Standardisation
-
-***
-
-**Titre**
-
-Présentation auteur
-
-**1er commentaire**
-
-1 - Présentation de l'auteur du plugin en respectant la trame : 
-https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team
-
-**Labels**
-
-Standardisation
-
-***
-
-**Titre**
-
-Nom du plugin
-
-**1er commentaire**
-
-Le nom du plugin doit respecter la norme XyyyyXyyyy
-
-ex :
-
-AndroidRemoteControl
-
-veolia_eau doit devenir VeoliaEau
-
-**Labels**
-
-Standardisation
-
-***
-
-**Titre**
-
-Noms des variables et des fonctions
-
-**1er commentaire**
-
-Le nom de toutes les variables et fonctions du plugin doivent respecter la norme yyyyyXyyyy
-
-ex :
-
-envoiInfo
-
-paramTemperature
+2 - Mettre à la racine du repo le ISSUE_TEMPLATE.md du plugin template
 
 **Labels**
 
