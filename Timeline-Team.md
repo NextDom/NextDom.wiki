@@ -131,3 +131,41 @@ Aller voir le wiki: https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra
 **Labels**
 
 Standardisation
+
+***
+
+**Titre**
+
+Icone au standard Team
+
+**1er commentaire**
+
+1 - Avoir une icone au format de la Team 
+Voir avec cyrilphoenix71 ou https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/07-Cr%C3%A9ation-d'une-icone-plugin
+
+2 - L'icone doit s'appeler NOMDUPLUGIN_icon.xxx (respecter majuscules/minuscules c'est très important)
+
+3 - Ranger le .png et le .pdn dans /plugin_info
+
+4 - Ranger le .png dans /docs/images
+
+5 - Vérifier / modifier le lien de l'image dans :
+https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap (x2)
+
+**Labels**
+
+Standardisation
+
+***
+
+**Titre**
+
+???
+
+**1er commentaire**
+
+descriptif, wikis ...
+
+**Labels**
+
+Standardisation
