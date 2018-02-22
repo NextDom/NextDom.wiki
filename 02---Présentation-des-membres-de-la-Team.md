@@ -157,7 +157,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **Geek passionné de tout ce qui touche à l'open source : logiciel, matériel, impression 3D, etc .., une construction neuve (again...) à (re)domotiser**
 * Citation favorite : **Il y a toujours pire et on finira par y arriver. - Moi**
 ***
-* Plugins developpés : **[SNMP](https://github.com/Jeedom-Plugins-Extra/plugin-SNMP),[SNMP](https://github.com/Jeedom-Plugins-Extra/plugin-SNMP),[RTSP](https://github.com/Jeedom-Plugins-Extra/plugin-RTSP),[Pulseaudio](https://github.com/Jeedom-Plugins-Extra/plugin-pulseaudio),[xPlanet](https://github.com/Jeedom-Plugins-Extra/plugin-xplanet),[YamahaAVR](https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr,[AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl))** 
+* Plugins developpés : **[SNMP](https://github.com/Jeedom-Plugins-Extra/plugin-SNMP),[RTSP](https://github.com/Jeedom-Plugins-Extra/plugin-RTSP),[Pulseaudio](https://github.com/Jeedom-Plugins-Extra/plugin-pulseaudio),[xPlanet](https://github.com/Jeedom-Plugins-Extra/plugin-xplanet),[YamahaAVR](https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr),[AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl)** 
 * Participations : **Initiateur du projet Jeedom-Plugins-Extra, [Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=73) - [Github](https://github.com/slobberbone) - [Chat](https://gitter.im/slobberbone)
