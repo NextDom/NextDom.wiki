@@ -152,6 +152,8 @@ Voir avec cyrilphoenix71 ou https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugi
 5 - Vérifier / modifier le lien de l'image dans :
 https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap (x2)
 
+6 - Tout ça dans la branche develop ET master
+
 **Labels**
 
 Standardisation
