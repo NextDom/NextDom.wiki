@@ -115,3 +115,13 @@ Une fois tous les points traités, la Team pourra naître officiellement.
 
 * [ ] Migration de plugins 1 a 1 au standard et couleur de la Team avec Communicationà chaque fois
 * [ ] Version 2 stable de AndroidRC avec le Toaster
+
+
+## Issues à créer
+**Titre : **
+Docs au nouveau standard de la team (github pages)
+**1er commentaire : **
+Utilisation de Github pages, template disponible dans le repo plugin-template de la team
+Aller voir le wiki: https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin
+**Labels : **
+Standardisation
