@@ -119,20 +119,6 @@ Une fois tous les points traités, la Team pourra naître officiellement.
 
 ## Issues à créer (1 / plugin soit 36 dont template) à regrouper dans 1 project avec le même texte
 
-**Titre**
-
-Configs diverses
-
-**1er commentaire**
-
-1 - Mettre à la racine du repo le .editorconfig du plugin template
-
-2 - Mettre à la racine du repo le ISSUE_TEMPLATE.md du plugin template
-
-**Labels**
-
-Standardisation
-
 ***
 
 **Titre**
