@@ -117,7 +117,7 @@ Une fois tous les points traités, la Team pourra naître officiellement.
 * [ ] Version 2 stable de AndroidRC avec le Toaster
 
 
-## Issues à créer
+## Issues à créer (1 / plugin soit 36 dont template) à regrouper dans 1 project avec le même texte
 
 **Titre**
 
