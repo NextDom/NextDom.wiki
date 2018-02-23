@@ -37,7 +37,3 @@ Ou utilisez des applications selon votre plateforme : https://gitter.im/apps
 Tout d'abord, n'importe qui peut participer sans forcément être "membre", les Pull Requests sont ouverts et vous pouvez proposer des améliorations/corrections par ce procédé.
 Ensuite, n'importe qui peut devenir membre ! CEux ayants déjà une multitude de plugins à leur actif, ceux qui n'en ont jamais écris un seul, des personnes qui font des widgets ou des personnes qui souhaitent simplement participer au projet en aidant sur la documentation, etc ...
 Pour demander une invitation, envoyez un email à la team : [jeedompluginsextra@gmail.com](mailto:jeedompluginsextra@gmail.com)
-
-# Intégrations
-
-[![Waffle.io - Columns and their card count](https://badge.waffle.io/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra.github.io.svg?columns=all)](https://waffle.io/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra.github.io)
