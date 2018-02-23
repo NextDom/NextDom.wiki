@@ -96,6 +96,9 @@ Ce plugin serait un complément du plugin plugin-keepalived L'idée étant de :
 
 * permettre d'utiliser un périphérique USB depuis un raspberry pi ou n'importe quelle autre machine sous GNU/Linux
 * Installation d'esclave depuis Jeedom via ssh
+* https://www.baptiste-donaux.fr/raspberry-pi-gerer-lalimentation-des-ports-usb/
+* http://usbip.sourceforge.net/
+* http://www.seraphiccorp.com/2014/08/usbip-raspberry-pi-kinect-et-sarah/
 
 ## plugin-ZiGate
 **(doudz)**
