@@ -7,5 +7,7 @@ Dans ce modèle, un référentiel a deux branches principales:
 
 Outre ces deux branches primaires, il existe d'autres branches dans le workflow:
 * Feature - Celle-ci dérive de la branche "develop" et est utilisé pour développer de nouvelles fonctionnalités ou de projet de refonte.
-* Realase - Celle-ci dérive également de la branche "develop" mais est utilisé pendant les versions.
-* Fix - Celle-ci dérive de la branche "master" ou "develop" et est utilisé pour corriger un bug dans la branche définie;
+* Release - Celle-ci dérive également de la branche "develop" mais est utilisé pendant les versions.
+* Fix - Celle-ci dérive de la branche "master" ou "develop" et est utilisé pour corriger un bug dans la branche définie.
+
+![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/git_flow.png)
