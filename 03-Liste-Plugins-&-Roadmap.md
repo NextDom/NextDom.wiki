@@ -523,6 +523,26 @@ Plugin Jeedom permettant la génération dynamique d'une image de la planète Te
 
 ***
 
+## [plugin-jeerss](https://github.com/Jeedom-Plugins-Extra/plugin-jeerss)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-jeerss/blob/master/plugin_info/JeeRss_icon.png" align="right" height="120" width="100">
+
+Ce plugin permet de lire les flux RSS et de les afficher sur le dashboard de Jeedom.
+
+**Auteur(s)** : 
+
+* [totoff974](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#totoff974)
+
+**Contributeur(s) actif(s)** : 
+
+* [totoff974](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#totoff974)
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-jeerss/issues)
+* 95%
+
+***
 
 ***
 
