@@ -41,9 +41,9 @@ Une fois tous les points traités, la Team pourra naître officiellement.
 * [X] SNMP
 * [X] sony-bravia
 * [ ] fbxHid
-* [ ] ecodevice
+* [X] ecodevice
 * [ ] jeebike
-* [ ] worxlandroid
+* [X] worxlandroid
 * [X] RTSP
 * [X] WES
 * [ ] Neuronal
