@@ -183,6 +183,25 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * [Dons et/ou Fanta](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7BBF45ZDD9Y8L)
 
 ***
+# JMZ84
+
+<img src="https://avatars2.githubusercontent.com/u/26468734?s=400&u=15df2f4964c9e1cfebbd10e18c70313bf3a815de&v=4" align="right" width="100" height="100" />
+
+* Prénom : **Jérôme** - Age : **35 ans** - Situation : **Marié** - Enfants : **Un petit monstre** 
+* Localisation : **Vaucluse (84) **
+* Job : **Ingénieur avant-vente dans une SSII**
+* Matos : **???**
+***
+* En 2 mots : **RPI 3, NAS Synology, Xiaomi Gateway, RecalBox, ...**
+* Citation favorite : **Dans le doute, reboot. Si tu te tates, formates.**
+***
+* Plugins developpés : **[zzz](https://github.com/Jeedom-Plugins-Extra/plugin-jpi)**
+* Participations : **Newbie**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2199) - [Github](https://github.com/jmz84)
+* [Dons et/ou Bières](https://paypal.me/jmz84)
+
+***
 Pour ajouter votre présentation, utiliser le masque suivant (xxx par votre pseudo, yyy par lien de l'image de votre compte github, zzz par nom de vos plugins, $$$ par votre ID forum jeedom) et effacer cette ligne.
 Ajouter aussi le lien dans le tableau au debut de ce document :
 
