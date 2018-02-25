@@ -188,7 +188,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 <img src="https://avatars2.githubusercontent.com/u/26468734?s=400&u=15df2f4964c9e1cfebbd10e18c70313bf3a815de&v=4" align="right" width="100" height="100" />
 
 * Prénom : **Jérôme** - Age : **35 ans** - Situation : **Marié** - Enfants : **Un petit monstre** 
-* Localisation : **Vaucluse (84) **
+* Localisation : **Vaucluse (84)**
 * Job : **Ingénieur avant-vente dans une SSII**
 * Matos : **???**
 ***
