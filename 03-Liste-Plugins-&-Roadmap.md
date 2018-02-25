@@ -569,7 +569,7 @@ Ce plugin permet de gérer les tondeuses compatibles de la marque worxLandroid.
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-jpi/blob/Master/plugin_info/JPI_icon.png" align="right" height="120" width="100">
 
-Ici mettez la description
+Ce plugin permet de piloter l'application Android **JPI**.
 
 **Auteur(s)** : 
 
@@ -580,7 +580,7 @@ Ici mettez la description
 **Roadmap / Avancement** :
 
 * [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-jpi/issues)
-* 100%
+* 99% (avec djul le plugin ne sera jamais terminé ;))
 
 ***
 
