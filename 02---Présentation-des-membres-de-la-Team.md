@@ -2,7 +2,7 @@ Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
 
 | [<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71) cyrilphoenix71 | [<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt) guenneguezt | [<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee) byackee  | [<img src="https://avatars2.githubusercontent.com/u/13416516?s=400&u=a50ff5f3ddd1a0d48a6f31f2a014af98715dbafd&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35) ticed35  | [<img src="https://avatars3.githubusercontent.com/u/522809?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#danonekid) DanoneKiD | [<img src="https://avatars2.githubusercontent.com/u/21956866?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#damien916) damien916 |
 |---|---|---|---|---|---|
-| [<img src="https://avatars2.githubusercontent.com/u/12999602?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54) virux54 | [<img src="https://avatars1.githubusercontent.com/u/3833875?s=40&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone) slobberbone | [<img src="https://avatars1.githubusercontent.com/u/24492813?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#totoff974) totoff974 |  |  |  |
+| [<img src="https://avatars2.githubusercontent.com/u/12999602?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54) virux54 | [<img src="https://avatars1.githubusercontent.com/u/3833875?s=40&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone) slobberbone | [<img src="https://avatars1.githubusercontent.com/u/24492813?s=460&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#totoff974) totoff974 | [<img src="https://avatars2.githubusercontent.com/u/26468734?s=400&u=15df2f4964c9e1cfebbd10e18c70313bf3a815de&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#jmz84) jmz84 |  |  |
 
 Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap)
 
@@ -183,7 +183,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * [Dons et/ou Fanta](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7BBF45ZDD9Y8L)
 
 ***
-# JMZ84
+# jmz84
 
 <img src="https://avatars2.githubusercontent.com/u/26468734?s=400&u=15df2f4964c9e1cfebbd10e18c70313bf3a815de&v=4" align="right" width="100" height="100" />
 
@@ -195,7 +195,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **RPI 3, NAS Synology, Xiaomi Gateway, RecalBox, ...**
 * Citation favorite : **Dans le doute, reboot. Si tu te tates, formates.**
 ***
-* Plugins developpés : **[zzz](https://github.com/Jeedom-Plugins-Extra/plugin-jpi)**
+* Plugins développés : **[jpi](https://github.com/Jeedom-Plugins-Extra/plugin-jpi)**
 * Participations : **Newbie**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2199) - [Github](https://github.com/jmz84)
