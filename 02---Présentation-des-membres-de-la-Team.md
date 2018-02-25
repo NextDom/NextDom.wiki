@@ -190,9 +190,9 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * Prénom : **Jérôme** - Age : **35 ans** - Situation : **Marié** - Enfants : **Un petit monstre** 
 * Localisation : **Vaucluse (84)**
 * Job : **Ingénieur avant-vente dans une SSII**
-* Matos : **???**
+* Matos : **RPI 3, NAS Synology, Xiaomi Gateway, RecalBox, ...**
 ***
-* En 2 mots : **RPI 3, NAS Synology, Xiaomi Gateway, RecalBox, ...**
+* En 2 mots : **Geek ?!**
 * Citation favorite : **Dans le doute, reboot. Si tu te tates, formates.**
 ***
 * Plugins développés : **[jpi](https://github.com/Jeedom-Plugins-Extra/plugin-jpi)**
