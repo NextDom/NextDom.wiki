@@ -13,10 +13,12 @@ Normalement à la création / migration de votre plugin, une série d'issues (**
 * **ST03** : Avoir transféré son plugin à la [Team](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
 
 ## Normes
-* **ST04** : Avoir mis le **nom** du plugin à la norme XyyyyXyyyy (minuscule tout attaché avec majuscule à chaque mot) (ex : AndroidRemoteControl, veolia_eau doit devenir VeoliaEau).
 * **ST05** : Avoir mis le nom de toutes les **variables** et **fonctions** du plugin à la norme yyyyyXyyyy (minuscule tout attaché avec majuscule au mot sauf le premier) (ex : envoiTemperature ou paramTemperature).
 * **ST08** : Passer le repo au standard GitFlow [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Gestion-de-sources---Git-&-Co)
 * **ST09** : Passer le repo au standard [PSR-2](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Bonnes-pratiques-pour-les-plugins)
+
+En attente de définition de la façon de mettre en oeuvre :
+* **ST04** : Avoir mis le **nom** du plugin à la norme XyyyyXyyyy (minuscule tout attaché avec majuscule à chaque mot) (ex : AndroidRemoteControl, veolia_eau doit devenir VeoliaEau).
 
 ## Reglages du Repo
 * **ST13** : Settings
