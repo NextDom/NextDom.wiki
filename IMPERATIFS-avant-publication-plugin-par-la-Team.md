@@ -32,14 +32,14 @@ Normalement à la création / migration de votre plugin, une série d'issues (**
 2. Avoir nommé cette icone NOMDUPLUGIN_icon.xxx (respecter majuscules/minuscules c'est très important)
 3. Avoir rangé l'icone en .png et le .pdn dans /plugin_info
 4. Avoir rangé l'icone en .png dans /docs/images
-5. Avoir Vérifier / modifier le lien de l'image dans [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap (x2))
+5. Avoir Vérifié / modifié le lien de l'image dans [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap (x2))
 6. Icones dans les branches develop ET master dès le début (pour wiki et site)
 7. Ajouter l'icone Jeedom-Plugins-Extra.png du plugin template dans votre dossier /docs/images
 * Ajouter des scheenshotX.png dans /docs/images et les utilisés dans la doc
 
 ## Doc
 * **ST10** : Passer la doc au nouveau standard Jeedom + Team (github pages), [Wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
-* **ST11** : Creer un Readme.me en utilisant le plugin template de la team
+* **ST11** : Créer un Readme.me en utilisant le plugin template de la team
 
 ## Divers
 * **ST07** : 
