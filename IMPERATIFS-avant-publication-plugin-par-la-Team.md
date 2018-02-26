@@ -27,7 +27,7 @@ Normalement à la création / migration de votre plugin, une série d'issues (**
 ## Info
 * **ST12** : Modifier l'info.json en respectant les regles de la team disponible dans le wiki
 
-## Images
+## Images / Design
 * **ST06** : Icone
 1. Avoir une icone au format de la Team Voir avec cyrilphoenix71 ou [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/07-Cr%C3%A9ation-d'une-icone-plugin)
 2. Avoir nommé cette icone NOMDUPLUGIN_icon.xxx (respecter majuscules/minuscules c'est très important)
@@ -37,6 +37,7 @@ Normalement à la création / migration de votre plugin, une série d'issues (**
 6. Icones dans les branches develop ET master dès le début (pour wiki et site)
 7. Ajouter l'icone Jeedom-Plugins-Extra.png du plugin template dans votre dossier /docs/images
 * **ST14** : Ajouter des scheenshotX.png dans /docs/images et les utilisés dans la doc
+* **ST15** : Reprendre le design du plugin template de la team pour les pages config du plugin et config équipements
 
 ## Doc
 * **ST10** : Passer la doc au nouveau standard Jeedom + Team (github pages), [Wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
