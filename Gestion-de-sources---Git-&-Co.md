@@ -11,3 +11,19 @@ Outre ces deux branches primaires, il existe d'autres branches dans le workflow:
 * Fix : Celle-ci dérive de la branche "master" ou "develop" et est utilisé pour corriger un bug. A la clôture le fix devra être tagué d'un numéro de version et sera publié dans la branche Master et Develop.
 
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/git_flow.png)
+
+## Utilisation de SemVer pour la déclaration des versions
+
+Étant donné le numéro de version MAJOR.MINOR.PATCH, incrémentez le:
+
+    * Version MAJOR lorsque vous effectuez des modifications de l'API incompatibles avec la version précédente,
+    * Version MINOR lorsque vous ajoutez des fonctionnalités de manière rétrocompatible,
+    * Version PATCH lorsque vous effectuez des corrections de bogues rétrocompatibles.
+### Exemple
+* Soit un numéro de type -> 1.0.0
+* plus tard je fais une correction -> 1.0.1
+* une autre correction -> 1.0.2
+* j'ajoute une fonctionnalité 1.1.0
+* je fait des changements qui rend incompatible mon code avec les version précédentes donc 2.0.0
+
+
