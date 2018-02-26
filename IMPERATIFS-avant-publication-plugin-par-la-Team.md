@@ -3,7 +3,7 @@ Vous trouverez ici une liste des choses impérative à vérifier / modifier dans
 Normalement à la création / migration de votre plugin, une série d'issues (**STXX**) sera assigné au plugin reprenant les éléments de cette liste.
 
 ## Présentations
-* **ST01** : Avoir fait sa propre [présentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team) en respactant la trame proposée.
+* **ST01** : Avoir fait sa propre [présentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team) en respectant la trame proposée.
 * **ST02** : Avoir présenté son [plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap) en respectant la trame proposée.
 
 ## Transfert
