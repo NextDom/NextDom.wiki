@@ -30,7 +30,7 @@ En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fi
 
 # Création ou modification des docs vers nouveau standard de la team
 
-## Activé les pages pour votre repo
+## Activer les pages pour votre repo
 ### Allez dans les settings de votre repo
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/setting.PNG?raw=true)
 
