@@ -12,13 +12,13 @@ Outre ces deux branches primaires, il existe d'autres branches dans le workflow:
 
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/git_flow.png)
 
-## Utilisation de SemVer pour la déclaration des versions
+## Utilisation de [SemVer](https://semver.org/) pour la déclaration des versions
 
-Étant donné le numéro de version MAJOR.MINOR.PATCH, incrémentez le:
+Étant donné le numéro de version MAJOR.MINOR.PATCH, incrémentez le :
 
-    * Version MAJOR lorsque vous effectuez des modifications de l'API incompatibles avec la version précédente,
-    * Version MINOR lorsque vous ajoutez des fonctionnalités de manière rétrocompatible,
-    * Version PATCH lorsque vous effectuez des corrections de bogues rétrocompatibles.
+* Version MAJOR lorsque vous effectuez des modifications de l'API incompatibles avec la version précédente,
+* Version MINOR lorsque vous ajoutez des fonctionnalités de manière rétrocompatible,
+* Version PATCH lorsque vous effectuez des corrections de bogues rétrocompatibles.
 ### Exemple
 * Soit un numéro de type -> 1.0.0
 * plus tard je fais une correction -> 1.0.1
