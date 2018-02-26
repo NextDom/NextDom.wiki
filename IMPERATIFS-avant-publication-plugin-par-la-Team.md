@@ -1,8 +1,15 @@
-Vous trouverez ici une liste des choses impérative à vérifier / modifier dans vos plugins apres les avoir transferés sous le Github de la Team
+Vous trouverez ici une liste des choses impérative à vérifier / modifier dans vos plugins apres les avoir transferés sous le Github de la Team.
+Normalement à la création / migration de votre plugin, une série d'issues (**STXX**) sera assigné au plugin reprenant les éléments quantifiables de cette liste.
 
 ## Présentations
-* Avoir fait sa propre [présentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team)
-* Avoir présenté son [plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap)
+* **ST01** : Avoir fait sa propre [présentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team) en respactant la trame.
+* **ST02** : Avoir présenté son [plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap) en respactant la trame.
+
+## Normes
+* **ST03** : Avoir mis le nom du plugin à la norme XyyyyXyyyy (majuscule à chaque mot) (ex : AndroidRemoteControl, veolia_eau doit devenir VeoliaEau)
+* **ST04** : Avoir mis le nom de toutes les variables et fonctions du plugin à la norme yyyyyXyyyy (majuscule au mot sauf le premier) (ex : envoiTemperature ou paramTemperature)
+
+ex : envoiTemperature ou paramTemperature
 
 ## Template
 * Avoir utiliser au maximum le plugin [Template](https://github.com/Jeedom-Plugins-Extra/plugin-template) crée par la Team avec toutes les standardisation nécessaires.
@@ -18,10 +25,13 @@ Vous trouverez ici une liste des choses impérative à vérifier / modifier dans
 * Modifier l'info.json en respectant les regles de la team disponible dans le wiki
 
 ## Images
-* Faire une nouvelle icone (ex: cyrilphoenix71) en respectant la charte de la team
-* Mettre cette icone dans /docs/images et /plugin_info
-* Mettre la source en .pdn dans /docs/images
-* Ajouter l'icone Jeedom-Plugins-Extra.png du plugin template dans votre dossier /docs/images
+* **ST05** : Avoir une icone au format de la Team Voir avec cyrilphoenix71 ou [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/07-Cr%C3%A9ation-d'une-icone-plugin)
+* **ST05** : Avoir nommé cette icone NOMDUPLUGIN_icon.xxx (respecter majuscules/minuscules c'est très important)
+* **ST05** : Avoir rangé l'icone en .png et le .pdn dans /plugin_info
+* **ST05** : Avoir rangé l'icone en .png dans /docs/images
+* **ST05** : Avoir Vérifier / modifier le lien de l'image dans [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap (x2))
+* **ST05** : Icones dans les branches develop ET master dès le début (pour wiki et site)
+* **ST05** : Ajouter l'icone Jeedom-Plugins-Extra.png du plugin template dans votre dossier /docs/images
 * Ajouter des scheenshotX.png dans /docs/images et les utilisés dans la doc
 
 ## Doc
