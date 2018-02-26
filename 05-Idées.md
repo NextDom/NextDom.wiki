@@ -18,6 +18,8 @@ Ce plugin permettrait de choisir une liste d'optimisation de nos jeedom comme :
 
 * configurerait les fichiers raspian comme /boot/config.txt suivant le [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Optimiser-votre-Jeedom)
 
+* configuer l'overclock
+
 
 ## plugin-lumières
 **(cyrilphoenix71)**
