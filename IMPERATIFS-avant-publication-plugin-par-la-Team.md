@@ -2,14 +2,12 @@ Vous trouverez ici une liste des choses impérative à vérifier / modifier dans
 Normalement à la création / migration de votre plugin, une série d'issues (**STXX**) sera assigné au plugin reprenant les éléments quantifiables de cette liste.
 
 ## Présentations
-* **ST01** : Avoir fait sa propre [présentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team) en respactant la trame.
-* **ST02** : Avoir présenté son [plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap) en respactant la trame.
+* **ST01** : Avoir fait sa propre [présentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team) en respactant la trame proposée.
+* **ST02** : Avoir présenté son [plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap) en respectant la trame proposée.
 
 ## Normes
-* **ST03** : Avoir mis le nom du plugin à la norme XyyyyXyyyy (majuscule à chaque mot) (ex : AndroidRemoteControl, veolia_eau doit devenir VeoliaEau)
-* **ST04** : Avoir mis le nom de toutes les variables et fonctions du plugin à la norme yyyyyXyyyy (majuscule au mot sauf le premier) (ex : envoiTemperature ou paramTemperature)
-
-ex : envoiTemperature ou paramTemperature
+* **ST03** : Avoir mis le **nom** du plugin à la norme XyyyyXyyyy (majuscule à chaque mot) (ex : AndroidRemoteControl, veolia_eau doit devenir VeoliaEau).
+* **ST04** : Avoir mis le nom de toutes les **variables** et **fonctions** du plugin à la norme yyyyyXyyyy (majuscule au mot sauf le premier) (ex : envoiTemperature ou paramTemperature).
 
 ## Template
 * Avoir utiliser au maximum le plugin [Template](https://github.com/Jeedom-Plugins-Extra/plugin-template) crée par la Team avec toutes les standardisation nécessaires.
