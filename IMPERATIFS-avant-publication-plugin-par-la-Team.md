@@ -6,9 +6,14 @@ Normalement à la création / migration de votre plugin, une série d'issues (**
 * **ST01** : Avoir fait sa propre [présentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team) en respactant la trame proposée.
 * **ST02** : Avoir présenté son [plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap) en respectant la trame proposée.
 
+## Transfert
+* **ST03** : Avoir transféré son plugin à la [Team](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
+
 ## Normes
-* **ST03** : Avoir mis le **nom** du plugin à la norme XyyyyXyyyy (majuscule à chaque mot) (ex : AndroidRemoteControl, veolia_eau doit devenir VeoliaEau).
-* **ST04** : Avoir mis le nom de toutes les **variables** et **fonctions** du plugin à la norme yyyyyXyyyy (majuscule au mot sauf le premier) (ex : envoiTemperature ou paramTemperature).
+* **ST04** : Avoir mis le **nom** du plugin à la norme XyyyyXyyyy (minuscule tout attaché avec majuscule à chaque mot) (ex : AndroidRemoteControl, veolia_eau doit devenir VeoliaEau).
+* **ST05** : Avoir mis le nom de toutes les **variables** et **fonctions** du plugin à la norme yyyyyXyyyy (minuscule tout attaché avec majuscule au mot sauf le premier) (ex : envoiTemperature ou paramTemperature).
+* **ST08** : Passer le repo au standard GitFlow [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Gestion-de-sources---Git-&-Co)
+* **ST09** : Passer le repo au standard [PSR-2](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Bonnes-pratiques-pour-les-plugins)
 
 ## Template
 * Avoir utiliser au maximum le plugin [Template](https://github.com/Jeedom-Plugins-Extra/plugin-template) crée par la Team avec toutes les standardisation nécessaires.
@@ -24,15 +29,21 @@ Normalement à la création / migration de votre plugin, une série d'issues (**
 * Modifier l'info.json en respectant les regles de la team disponible dans le wiki
 
 ## Images
-* **ST05** : Avoir une icone au format de la Team Voir avec cyrilphoenix71 ou [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/07-Cr%C3%A9ation-d'une-icone-plugin)
-* **ST05** : Avoir nommé cette icone NOMDUPLUGIN_icon.xxx (respecter majuscules/minuscules c'est très important)
-* **ST05** : Avoir rangé l'icone en .png et le .pdn dans /plugin_info
-* **ST05** : Avoir rangé l'icone en .png dans /docs/images
-* **ST05** : Avoir Vérifier / modifier le lien de l'image dans [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap (x2))
-* **ST05** : Icones dans les branches develop ET master dès le début (pour wiki et site)
-* **ST05** : Ajouter l'icone Jeedom-Plugins-Extra.png du plugin template dans votre dossier /docs/images
+* **ST06** : 
+1. Avoir une icone au format de la Team Voir avec cyrilphoenix71 ou [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/07-Cr%C3%A9ation-d'une-icone-plugin)
+2. Avoir nommé cette icone NOMDUPLUGIN_icon.xxx (respecter majuscules/minuscules c'est très important)
+3. Avoir rangé l'icone en .png et le .pdn dans /plugin_info
+4. Avoir rangé l'icone en .png dans /docs/images
+5. Avoir Vérifier / modifier le lien de l'image dans [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap (x2))
+6. Icones dans les branches develop ET master dès le début (pour wiki et site)
+7. Ajouter l'icone Jeedom-Plugins-Extra.png du plugin template dans votre dossier /docs/images
 * Ajouter des scheenshotX.png dans /docs/images et les utilisés dans la doc
 
 ## Doc
-* Mettre à jour la doc en utilisant le plugin template de la team
-* Creer un Readme.me en utilisant le plugin template de la team
+* **ST10** : Passer la doc au nouveau standard Jeedom + Team (github pages), [Wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
+* **ST11** : Creer un Readme.me en utilisant le plugin template de la team
+
+## Divers
+* **ST07** : 
+1. Mettre à la racine du repo le .editorconfig du plugin template
+2. Mettre à la racine du repo le ISSUE_TEMPLATE.md du plugin template
