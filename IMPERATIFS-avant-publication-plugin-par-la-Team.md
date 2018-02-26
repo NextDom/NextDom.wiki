@@ -2,6 +2,9 @@ Vous trouverez ici une liste des choses impérative à vérifier / modifier dans
 
 Normalement à la création / migration de votre plugin, une série d'issues (**STXX**) sera assigné au plugin reprenant les éléments de cette liste.
 
+## Globalement 
+* Avoir utiliser au maximum le plugin [Template](https://github.com/Jeedom-Plugins-Extra/plugin-template) crée par la Team avec toutes les standardisation nécessaires.
+
 ## Présentations
 * **ST01** : Avoir fait sa propre [présentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team) en respectant la trame proposée.
 * **ST02** : Avoir présenté son [plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap) en respectant la trame proposée.
@@ -15,18 +18,13 @@ Normalement à la création / migration de votre plugin, une série d'issues (**
 * **ST08** : Passer le repo au standard GitFlow [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Gestion-de-sources---Git-&-Co)
 * **ST09** : Passer le repo au standard [PSR-2](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Bonnes-pratiques-pour-les-plugins)
 
-## Template
-* Avoir utilisé au maximum le plugin [Template](https://github.com/Jeedom-Plugins-Extra/plugin-template) crée par la Team avec toutes les standardisation nécessaires.
-* Avoir suivi les bonnes [pratiques](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Bonnes-pratiques-pour-les-plugins)
-* Avoir généré la [documentation](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
-
 ## Reglages du Repo
-* Activer les issues dans les settings de votre repo
-* Modifier les [droits](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
-* Utiliser 3 branches en respectant la norme [Git-Flow (cf GitKraken)](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Logiciels%2C-Outils-et-Plugins-indispensables#gitkraken)
+* **ST13** :
+1. Activer les issues dans les settings de votre repo
+2. Modifier les [droits](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
 
 ## Info
-* Modifier l'info.json en respectant les regles de la team disponible dans le wiki
+* **ST12** : Modifier l'info.json en respectant les regles de la team disponible dans le wiki
 
 ## Images
 * **ST06** : 
@@ -37,7 +35,7 @@ Normalement à la création / migration de votre plugin, une série d'issues (**
 5. Avoir Vérifier / modifier le lien de l'image dans [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap (x2))
 6. Icones dans les branches develop ET master dès le début (pour wiki et site)
 7. Ajouter l'icone Jeedom-Plugins-Extra.png du plugin template dans votre dossier /docs/images
-* Ajouter des scheenshotX.png dans /docs/images et les utilisés dans la doc.
+* Ajouter des scheenshotX.png dans /docs/images et les utilisés dans la doc
 
 ## Doc
 * **ST10** : Passer la doc au nouveau standard Jeedom + Team (github pages), [Wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
