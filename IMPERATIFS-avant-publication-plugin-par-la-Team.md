@@ -22,6 +22,7 @@ Normalement à la création / migration de votre plugin, une série d'issues (**
 * **ST13** :
 1. Activer les issues dans les settings de votre repo
 2. Modifier les [droits](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
+3. Activer les [pages](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin#activer-les-pages-pour-votre-repo)
 
 ## Info
 * **ST12** : Modifier l'info.json en respectant les regles de la team disponible dans le wiki
