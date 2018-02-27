@@ -31,6 +31,7 @@ En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fi
 # Pour convertir des doc du format asciido à markdown
 
 `asciidoc -b docbook index.asciidoc`
+
 `pandoc -f docbook -t markdown_strict index.xml -o index.md`
 
 # Création ou modification des docs vers nouveau standard de la team
