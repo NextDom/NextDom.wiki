@@ -64,7 +64,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * Participations : **Naissance de la team**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2067) - [Github](https://github.com/byackee) - [Chat](https://gitter.im/byackee)
-* Dons et/ou Bières
+* [Dons et/ou Bières](https://paypal.me/byackee)
 
 ***
 
