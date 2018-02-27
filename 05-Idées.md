@@ -90,6 +90,7 @@ Ce plugin permettrait d'avoir une Haute Disponibilité de Jeedom. L'idée étant
 * coder l'export automatique des configurations des controleurs (zwave etc ...) 
 * [non fonctionnel]ou alors gérer la clé zwave via IP avec une passerelle de ce type : https://www.startech.com/fr/Entree-sortie-industrielle/USB-PS2/Serveur-de-peripheriques-USB-sur-IP-Gigabit-10-100-1000-Mbs-1-port~USB1000IP disponible sur Amazon : https://www.amazon.fr/StarTech-com-Serveur-p%C3%A9riph%C3%A9riques-Gigabit-1000/dp/B004ZMYCRG [/non fonctionnel]
 * Utiliser le plugin-USBIP pour permettre un accès via TCP aux controleurs USB.
+* DRDB : https://www.foulquier.info/tutoriaux/haute-disponibilite-ha-mise-en-place-de-drbd-et-apache-sur-linux-debian-7
 
 ## plugin-USBIP
 **(slobberbone)**
