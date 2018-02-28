@@ -23,7 +23,7 @@ Outre ces deux branches primaires, il existe d'autres branches dans le workflow:
 * Soit un numéro de type -> 1.0.0
 * plus tard je fais une correction -> 1.0.1
 * une autre correction -> 1.0.2
-* j'ajoute une fonctionnalité 1.1.0
-* je fait des changements qui rend incompatible mon code avec les versions précédentes donc 2.0.0
+* j'ajoute une fonctionnalité -> 1.1.0
+* je fait des changements qui rend incompatible mon code avec les versions précédentes donc -> 2.0.0
 
 
