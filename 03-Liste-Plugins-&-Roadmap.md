@@ -95,7 +95,7 @@ Plugin permettant de mesurer le niveau sonore d'une pièce avec un simple micro.
 ***
 ## [plugin-ipx800](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800)
 
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/blob/master/plugin_info/IPX800_icon.png" align="right" height="120" width="100">
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/plugin_info/IPX800_icon.png" align="right" height="120" width="100">
 
 Plugin permettant de piloter une IPX800. 
 
