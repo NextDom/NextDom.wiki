@@ -583,7 +583,7 @@ Ce plugin permet de piloter l'application Android **JPI**.
 
 ***
 
-## [plugin-jpi](https://github.com/Jeedom-Plugins-Extra/plugin-MiFlora)
+## [plugin-MiFlora](https://github.com/Jeedom-Plugins-Extra/plugin-MiFlora)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-MiFlora/blob/master/plugin_info/MiFlora_icon.png" align="right" height="120" width="100">
 
