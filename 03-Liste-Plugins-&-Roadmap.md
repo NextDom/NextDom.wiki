@@ -584,6 +584,28 @@ Ce plugin permet de piloter l'application Android **JPI**.
 
 ***
 
+## [plugin-jpi](https://github.com/Jeedom-Plugins-Extra/plugin-MiFlora)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-MiFlora/blob/master/plugin_info/MiFlora_icon.png" align="right" height="120" width="100">
+
+Plugin permettant de récupérer les informations des Xiaomi Plants ou MiFlora.
+
+Les Xiaomi Plants sont des sticks Bluetooth de la marque Xiaomi permettant de mesurer l’hygrométrie, la température, la lumière, l’engrais d’une plante. Nul besoin d’autre chose qu’une connexion Bluetooth, y compris via un appareil déporté.
+
+
+**Auteur(s)** : 
+
+* [rjullien](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#rjullien)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-MiFlora/issues)
+* 100%
+
+***
+
 Pour ajouter un plugin, utiliser le masque suivant (xxx à remplacer par nom du plugin, yyy par pseudo auteur, zzz, par pseudos contributeur) et effacer cette ligne.
 Ajouter aussi le lien dans le tableau au debut de ce document :
 
