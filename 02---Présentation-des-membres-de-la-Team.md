@@ -219,6 +219,24 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * [Dons et/ou Bières](https://www.paypal.me/rjullien)
 
 ***
+# Rocket13011
+
+<img src="https://avatars0.githubusercontent.com/u/1051575?s=460&v=4" align="right" width="100" height="100" />
+
+* Prénom : **Alexandre** - Age : **28 ans** - Situation : **Marié** - Enfants : **0.5** 
+* Localisation : **Lyon**
+* Job : **Dev chez Jeedom**
+* Matos : **Jeedom Pro V2, Jeedom Smart, Jeedom Mini+**
+***
+* En 2 mots : **mot mot**
+* Citation favorite : **c'est dans la prochaine beta ;)**
+***
+* Plugins developpés : **Mobile**
+* Participations : **Accompagnement de l'équipe Jeedom**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=510) - [Github](https://github.com/Rocket13011) - [Chat](https://gitter.im/Rocket13011)
+
+***
 Pour ajouter votre présentation, utiliser le masque suivant (xxx par votre pseudo, yyy par lien de l'image de votre compte github, zzz par nom de vos plugins, $$$ par votre ID forum jeedom) et effacer cette ligne.
 Ajouter aussi le lien dans le tableau au debut de ce document :
 
