@@ -61,23 +61,19 @@ Dans le plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra
 Faites de meme pour les repertoires suivants:
 - assets
 - _layouts
+- images
 
-Pour finir dans le répertoire fr_FR il doit y avoir le fichier index.md d'origine et le fichier changelog.md , il ne suffit plus qu'a modifier quelques éléments (voir section suivante pour la modification du fichier index.md).
-
+Pour finir dans le répertoire fr_FR il doit y avoir les fichiers suivants:
+- index.md: Il inclu les fichiers chapitre par chapitre, ne doit pas etre modifié sauf pour ajouter un chapitre
+Il faut modifier les fichiers suivants, ils sont pre rempli avec un template
+- presentation.md
+- configuration.md
+- faq.md
+- changelog.md
 
 ## Si vous installez les docs pour la 1ere fois
 
-Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template) dans votre repo et modifier le fichier index et le fichier changelog du repertoire `/docs/fr_FR`
-
-### modification du fichier index.md
-
-les chapitres doivent être construits de la façon suivantes:
-
-`Description`
-
-`===`
-
-les 3 "égales" permettent de changer de chapitres.
+Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template) dans votre repo et modifier les fichiers `.md` sauf index.md du repertoire `/docs/fr_FR`
 
 rendu:
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/index.PNG?raw=true)
