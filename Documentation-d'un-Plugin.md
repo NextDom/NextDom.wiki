@@ -76,4 +76,4 @@ Il faut modifier les fichiers suivants, ils sont pre-rempli avec un template exp
 Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template) dans votre repo et modifier les fichiers `.md` sauf index.md du repertoire `/docs/fr_FR`
 
 rendu:
-![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/index.PNG?raw=true)
+![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/docPlugin.png?raw=true)
