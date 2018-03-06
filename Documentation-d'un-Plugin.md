@@ -73,7 +73,7 @@ Il faut modifier les fichiers suivants, ils sont pre-rempli avec un template exp
 
 ### Si vous installez les docs pour la 1ere fois
 
-Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template) dans votre repo et modifier les fichiers `.md` sauf index.md du repertoire `/docs/fr_FR`
+Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template) dans votre repo et modifier les fichiers `.md` du repertoire `/docs/fr_FR` sauf index.md 
 
 rendu:
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/docPlugin.png?raw=true)
