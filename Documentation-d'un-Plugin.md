@@ -50,9 +50,9 @@ Cliquez sur save
 
 Nb: Il faut que le repertoire docs soit deja créé avant d'activer les pages github.io
 
-### Installer les pages dans votre repo
+## Installer les pages dans votre repo
 
-## Si vous mettez à jour votre plugin
+### Si vous mettez à jour votre plugin
 Dans le plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template), récupérez les fichiers suivants dans le répertoire `/docs` et copiez les dans les repertoires docs de votre repo.
 - index.html
 - config.yml
@@ -64,14 +64,14 @@ Faites de meme pour les repertoires suivants:
 - images
 
 Pour finir dans le répertoire fr_FR il doit y avoir les fichiers suivants:
-- index.md: Il inclu les fichiers chapitre par chapitre, ne doit pas etre modifié sauf pour ajouter un chapitre
-Il faut modifier les fichiers suivants, ils sont pre rempli avec un template
-- presentation.md
-- configuration.md
-- faq.md
-- changelog.md
+- index.md: Il inclu les fichiers chapitre par chapitre, il ne doit pas être modifié sauf pour ajouter un chapitre
+Il faut modifier les fichiers suivants, ils sont pre-rempli avec un template explicite:
+   - presentation.md
+   - configuration.md
+   - faq.md
+   - changelog.md
 
-## Si vous installez les docs pour la 1ere fois
+### Si vous installez les docs pour la 1ere fois
 
 Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template) dans votre repo et modifier les fichiers `.md` sauf index.md du repertoire `/docs/fr_FR`
 
