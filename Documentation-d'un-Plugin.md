@@ -21,14 +21,15 @@ Celui-ci est composé, a minima, des sous répertoires et fichiers suivants:
 # Intégration Jeedom 
 
 Pour indiquer à Jeedom le chemin de la documentation, il faut insérer dans le fichier `/plugin_info/info.json` les lignes suivantes:  
+
 `"changelog" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/changelog"`  
 `"documentation" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/"`
 
-Des repertoires tel que `es_ES`, `en_US`,... seront créer automatiquement lors du passage du robot de traduction.
+Des repertoires tel que `es_ES`, `en_US`,... seront créé automatiquement lors du passage du robot de traduction.
 
 En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fichiers de type markdown, et vos images pour la documentation dans le répertoire `/docs/images`.
 
-# Pour convertir des doc du format asciido à markdown
+# Pour convertir des doc du format asciidoc à markdown
 
 `asciidoc -b docbook index.asciidoc`
 
