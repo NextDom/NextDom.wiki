@@ -48,6 +48,8 @@ Ensuite dans source, sélectionner `master branch /docs folder`
 
 Cliquez sur save
 
+Nb: Il faut que le repertoire docs soit deja créé avant d'activer les pages github.io
+
 ### Installer les pages dans votre repo
 
 ## Si vous mettez à jour votre plugin
