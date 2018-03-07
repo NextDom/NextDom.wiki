@@ -1,6 +1,6 @@
 # Processus de gestion des sources Git-Flow
 Git-Flow utilise la caractéristique principale de Git, qui est la puissance des branches.
-Le plus simple étant d'utiliser [GitKraken](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Logiciels%2C-Outils-et-Plugins-indispensables#GitKraken)
+Le plus simple étant d'utiliser [GitKraken](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Logiciels%2C-Outils-et-Plugins-indispensables#gitkraken)
 ## Référentiel
 Dans ce modèle, un référentiel a deux branches principales:
 * Master : C'est une branche très stable, toujours prête pour la production et qui contient la dernière version du code source en production. Au sein du Market Jeedom, cette branche correspond à "Stable"
