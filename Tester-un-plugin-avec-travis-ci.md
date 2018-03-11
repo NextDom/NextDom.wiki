@@ -1,5 +1,11 @@
 # 1 - Activer travis-ci pour le plugin
-
+Dans le github du plugin:
+- setting
+- integration&services
+- add a service
+- travis-ci
+- laisser les champs blancs sauf `domain`  `notify.travis-ci.org`
+- activer le service
 
 # 2 - Creer un  .travis.yml 
 
