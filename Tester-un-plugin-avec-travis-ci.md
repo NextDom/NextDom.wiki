@@ -77,7 +77,7 @@ deploy:
 - [Documentation travis-ci deployement](https://docs.travis-ci.com/user/deployment)
 
 # 3 - Configuration du plugin pour tester avec travis-ci
-Créer un repertoire ``tests``
+Créer un repertoire ``tests`` à la racine du repertoire du plugin
 
 ## 3.1 - Tester le core/class/**plugin**.class.php
 ### Couper ``core/class/<plugin>.class.php`` pour enlever l'inclusion du core lors des tests
