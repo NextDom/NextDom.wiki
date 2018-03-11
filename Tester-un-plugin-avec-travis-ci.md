@@ -3,7 +3,7 @@
 
 # 2 - Creer un  .travis.yml 
 
-Mettre en place un .travis.yml ultra simple pour verifier le fonctionnement de travis-ci:
+Mettre en place un .travis.yml ultra simple pour verifier le fonctionnement de travis-ci et s'assurer qu'il n'y a pas d'erreur de syntaxe avant de lancer les tests
 
 ```
 language: php
@@ -23,47 +23,47 @@ after_failure:
 ```
 Lors de chaque commit un build est lance sur [https://travis-ci.org/Jeedom-Plugins-Extra/](https://travis-ci.org/Jeedom-Plugins-Extra/)
 
+Il faut maintenant lancer les tests, remplaçons le paragraphe script par:
 ```
-language: php
-php:
-  - 5.6
-branches:
-  only:
-    - master
-before_script:
-    - find . -type f -name *.php | xargs -n1 php -l
-script:
-  # - find . -type f -name *.php | xargs -n1 php -l | grep -v "No syntax errors detected in"
+script
   - cd ${TRAVIS_BUILD_DIR}/tests;./RunVeoliaTests.sh
   - diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/testVeoliaSudEst.txt
-#  - cat veolia_sudest_data/testVeoliaSudEst.txt
-#  - git add files
-#  - git commit -a -m "Travis-ci"
-#  - git push origin HEAD:TravisResults $GIT_USERNAME:$GH_TOKEN
-# script: cd ${TRAVIS_BUILD_DIR}/tests;./RunVeoliaTestsSimple.sh
-after_success:
-    # TBD
-    - cd ${TRAVIS_BUILD_DIR}/tests
-    - ls -latr
+```
+S'il y a n'y a pas de difference `after_success` et `deploy` va etre exécuté
+S'il y a des differences seulement `after_failure` sera lancé.
+
+Il faut mettre dans `after_failure`les informations nécessaires pour comprendre le problème, l'environnement travis-ci est effacé immédiatement après le build.
+
+Exemple:
+
+```
 after_failure:
     - cd ${TRAVIS_BUILD_DIR}/tests
     - cat veolia_sudest_data/testVeoliaSudEst.txt
     - grep "displayConfig" veolia_sudest_data/testVeoliaSudEst.txt > results.txt
     - grep "displayConfig" veolia_sudest_data_src/testVeoliaSudEst.txt > base.txt
     - diff  base.txt results.txt
-    - ls -latr
+```
+Il est possible de restreindre le build travis-ci a une liste de branches:
+```
+branches:
+  only:
+    - master
+```
+Quand tout se passe bien on peut creer une release sur github
+il faut créer une api key sur github et la stocker dans une variable travis-ci `$GH_TOKEN`
+```
 deploy:
-     provider: releases
+     provider: releases #Spécifie la publication sur github release
      api_key:
          secure: $GH_TOKEN
      file:
-         - veolia_sudest_data/testVeoliaSudEst.txt
-     skip_cleanup: true
+         - veolia_sudest_data/testVeoliaSudEst.txt # ajoute ce fichier dans la release sur github
+     skip_cleanup: true # interdit le cleanup travis-ci avant la publication
      on:
        repo: rjullien/plugin-veolia_eau
-       branche: master
+       branche: master # Force la branche master, ca ne semble pas marcher pour le code, ca utilise le branche de défaut dans github
 ```
-
 # 3 - Configuration du plugin pour tester avec travis-ci
 Créer un repertoire ``tests``
 
