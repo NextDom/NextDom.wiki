@@ -79,7 +79,7 @@ deploy:
 # 3 - Configuration du plugin pour tester avec travis-ci
 Créer un repertoire ``tests``
 
-## Tester le core/class/**plugin**.class.php
+## 3.1 - Tester le core/class/**plugin**.class.php
 ### Couper ``core/class/<plugin>.class.php`` pour enlever l'inclusion du core lors des tests
 * ``Creer core/class/<plugin>_process.class.php`` avec le contenu de ``core/class/<plugin>.class.php``
 * garder uniquement les lignes suivantes dans ``core/class/<plugin>.class.php``
@@ -220,3 +220,6 @@ Ne pas oublier d'ignorer le repertoire de test cree par le script dans git:
 ```
 tests/veolia_sudest_data/
 ```
+
+## 3.2 - Tester les autres fichiers
+- TBD
