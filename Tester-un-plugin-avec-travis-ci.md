@@ -73,6 +73,8 @@ deploy:
        repo: rjullien/plugin-veolia_eau
        branche: master # Force la branche master, ca ne semble pas marcher pour le code, ca utilise le branche de défaut dans github
 ```
+[Documentation travis-ci](https://docs.travis-ci.com/user/customizing-the-build/)
+
 # 3 - Configuration du plugin pour tester avec travis-ci
 Créer un repertoire ``tests``
 
