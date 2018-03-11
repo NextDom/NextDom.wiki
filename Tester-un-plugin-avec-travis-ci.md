@@ -3,6 +3,66 @@
 
 # 2 - Creer un  .travis.yml 
 
+Mettre en place un .travis.yml ultra simple pour verifier le fonctionnement de travis-ci:
+
+```
+language: php
+php:
+  - 5.6
+before_script:
+    - find . -type f -name *.php | xargs -n1 php -l
+script: 
+    - cd ${TRAVIS_BUILD_DIR}/tests
+    - pwd
+after_success:
+    - cd ${TRAVIS_BUILD_DIR}/tests
+    - ls -latr
+after_failure:
+    - cd ${TRAVIS_BUILD_DIR}/tests
+    - ls -latr
+```
+Lors de chaque commit un build est lance sur [https://travis-ci.org/Jeedom-Plugins-Extra/](https://travis-ci.org/Jeedom-Plugins-Extra/)
+
+```
+language: php
+php:
+  - 5.6
+branches:
+  only:
+    - master
+before_script:
+    - find . -type f -name *.php | xargs -n1 php -l
+script:
+  # - find . -type f -name *.php | xargs -n1 php -l | grep -v "No syntax errors detected in"
+  - cd ${TRAVIS_BUILD_DIR}/tests;./RunVeoliaTests.sh
+  - diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/testVeoliaSudEst.txt
+#  - cat veolia_sudest_data/testVeoliaSudEst.txt
+#  - git add files
+#  - git commit -a -m "Travis-ci"
+#  - git push origin HEAD:TravisResults $GIT_USERNAME:$GH_TOKEN
+# script: cd ${TRAVIS_BUILD_DIR}/tests;./RunVeoliaTestsSimple.sh
+after_success:
+    # TBD
+    - cd ${TRAVIS_BUILD_DIR}/tests
+    - ls -latr
+after_failure:
+    - cd ${TRAVIS_BUILD_DIR}/tests
+    - cat veolia_sudest_data/testVeoliaSudEst.txt
+    - grep "displayConfig" veolia_sudest_data/testVeoliaSudEst.txt > results.txt
+    - grep "displayConfig" veolia_sudest_data_src/testVeoliaSudEst.txt > base.txt
+    - diff  base.txt results.txt
+    - ls -latr
+deploy:
+     provider: releases
+     api_key:
+         secure: $GH_TOKEN
+     file:
+         - veolia_sudest_data/testVeoliaSudEst.txt
+     skip_cleanup: true
+     on:
+       repo: rjullien/plugin-veolia_eau
+       branche: master
+```
 
 # 3 - Configuration du plugin pour tester avec travis-ci
 Créer un repertoire ``tests``
@@ -144,4 +204,7 @@ php testVeoliaSudEst.php  > veolia_sudest_data/testVeoliaSudEst.txt
 echo diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/testVeoliaSudEst.txt
 echo cp veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src
 ```
-
+Ne pas oublier d'ignorer le repertoire de test cree par le script dans git: 
+```
+tests/veolia_sudest_data/
+```
