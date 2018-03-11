@@ -81,7 +81,7 @@ Créer un repertoire ``tests`` à la racine du repertoire du plugin
 
 ## 3.1 - Tester le core/class/**plugin**.class.php
 ### Couper ``core/class/<plugin>.class.php`` pour enlever l'inclusion du core lors des tests
-* ``Creer core/class/<plugin>_process.class.php`` avec le contenu de ``core/class/<plugin>.class.php``
+* ``Creer core/class/<plugin>_process.class.php`` avec le contenu de ``core/class/<plugin>.class.php`` sauf la ligne `require_once dirname(__FILE__) . '/../../../../core/php/core.inc.php';`
 * garder uniquement les lignes suivantes dans ``core/class/<plugin>.class.php``
 ```
 require_once dirname(__FILE__) . '/../../../../core/php/core.inc.php';
