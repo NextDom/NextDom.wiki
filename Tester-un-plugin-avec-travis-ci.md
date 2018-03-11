@@ -27,7 +27,7 @@ after_failure:
     - cd ${TRAVIS_BUILD_DIR}/tests
     - ls -latr
 ```
-Lors de chaque commit un build est lance sur [https://travis-ci.org/Jeedom-Plugins-Extra/](https://travis-ci.org/Jeedom-Plugins-Extra/)
+Lors de chaque commit un build est lancé sur [https://travis-ci.org/Jeedom-Plugins-Extra/](https://travis-ci.org/Jeedom-Plugins-Extra/)
 
 Il faut maintenant lancer les tests et donc remplacer le paragraphe `script` par la commande de test ainsi que la commande vérifiant si les tests sont bons. Cette commande doit rendre 0 si tout est ok.
 
@@ -37,7 +37,7 @@ script
   - cd ${TRAVIS_BUILD_DIR}/tests;./RunVeoliaTests.sh
   - diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/testVeoliaSudEst.txt
 ```
-S'il y a n'y a pas de difference `after_success` et `deploy` va être exécuté
+S'il y a n'y a pas de difference `after_success` et `deploy` vont être exécutés
 
 S'il y a des differences seulement `after_failure` sera lancé.
 
@@ -87,8 +87,8 @@ Créer un repertoire ``tests`` à la racine du repertoire du plugin
 require_once dirname(__FILE__) . '/../../../../core/php/core.inc.php';
 require_once dirname(__FILE__) . '/<plugin>_process.class.php';
 ```
-### Mocker les access externes 
-Ajouter une variables `$mock_test` aux fonctions pour gérer les cas spécifiques aux tests
+### Mocker les acces externes 
+Ajouter une variable `$mock_test` aux fonctions pour gérer les cas spécifiques aux tests
 Attention: il faut minimiser les modifications et éviter de polluer le code avec du code spécifique aux tests qui doit se trouver dans le repertoire tests autant que possible.
 ```
 public function maFonction($mock_test) {
@@ -98,13 +98,13 @@ public function maFonction($mock_test) {
         // $mock_test=2: Run automated tests with mocked files
 }
 ```
-Penser a fixer la date système pour rendre les tests reproductibles
+Penser à fixer la date système pour rendre les tests reproductibles
 
 Avant:
 ```
 $dateCalcule = mktime(0,0,0,date("m"),date("d"),date("Y"));
 ```
-Apres:
+Après:
 ```
 if ($mock_test>=1){
    $currentdatenum=strtotime($this->getConfiguration('mock_date'));
@@ -115,12 +115,12 @@ $dateCalcule = mktime(0,0,0,date("m",$currentdatenum),date("d",$currentdatenum),
 ```
 ### Créer les classes pour les tests
 Dans le repertoire tests, créer: 
-- Un repertoire pour stoquer les cas de tests `<testcase>data_src`
+- Un repertoire pour stocker les cas de tests `<testcase>data_src`
 - Un fichier `<plugin>MockJeedom.class.php` pour moquer les classes Jeedom
 
 Exemple:
 ```
-// simuler tous le paramètres config ainsi que les paramètres mocke
+// simuler tous les paramètres config ainsi que les paramètres mocke
 class eqLogic{
   private $website = 2;
   private $last="2018-03-01";
@@ -192,7 +192,8 @@ class log {
   }
 }
 ```
-- Un fichier de test `test<testcase>.php`pour initialiser les parametres mockes et lancer les tests
+- Un fichier de test `test<testcase>.php`pour initialiser les paramètres mockes et lancer les tests
+
 exemple:
 ```
 require_once '../core/class/veolia_MockJeedom.class.php' ;
@@ -206,7 +207,8 @@ $instanceVeolia->getConso(2);
 - Un script à lancer en local ainsi que depuis travis-ci
 
    - Dans le script, créer un repertoire de test, y copier ce qui est nécessaire, lancer les tests.
-   - Il faut ensuite comparer avec les résulats attendu stoqués dans git à ceux produit par le script. Garder le diff en dehors du script, il va donner le status OK/KO de travis-ci
+   - Il faut ensuite comparer avec les résultats attendus stockés dans git à ceux produit par le script. Garder le diff en dehors du script, il va donner le status OK/KO de travis-ci
+
 Exemple:
 ```
 rm -rf veolia_sudest_data
@@ -216,7 +218,7 @@ php testVeoliaSudEst.php  > veolia_sudest_data/testVeoliaSudEst.txt
 echo diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/testVeoliaSudEst.txt
 echo cp veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src
 ```
-Ne pas oublier d'ignorer le repertoire de test crée par le script dans git: 
+Ne pas oublier d'ignorer le repertoire de test créé par le script dans git `.gitignore`
 ```
 tests/veolia_sudest_data/
 ```
