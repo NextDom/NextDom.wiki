@@ -216,7 +216,7 @@ php testVeoliaSudEst.php  > veolia_sudest_data/testVeoliaSudEst.txt
 echo diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/testVeoliaSudEst.txt
 echo cp veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src
 ```
-Ne pas oublier d'ignorer le repertoire de test cree par le script dans git: 
+Ne pas oublier d'ignorer le repertoire de test crée par le script dans git: 
 ```
 tests/veolia_sudest_data/
 ```
