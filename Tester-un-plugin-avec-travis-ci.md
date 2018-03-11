@@ -7,9 +7,9 @@ Dans le github du plugin:
 - laisser les champs blancs sauf `domain`  `notify.travis-ci.org`
 - activer le service
 
-# 2 - Creer un  .travis.yml 
+# 2 - Creer un  .travis.yml
 
-Mettre en place un .travis.yml ultra simple pour verifier le fonctionnement de travis-ci et s'assurer qu'il n'y a pas d'erreur de syntaxe avant de lancer les tests
+Mettre en place un .travis.yml ultra simple pour verifier le fonctionnement de travis-ci et s'assurer qu'il n'y a pas d'erreur de syntaxe avant de lancer les tests. Le fichier doit se trouver à la racine du repertoire du plugin
 
 ```
 language: php
@@ -29,13 +29,16 @@ after_failure:
 ```
 Lors de chaque commit un build est lance sur [https://travis-ci.org/Jeedom-Plugins-Extra/](https://travis-ci.org/Jeedom-Plugins-Extra/)
 
-Il faut maintenant lancer les tests, remplaçons le paragraphe script par:
+Il faut maintenant lancer les tests et donc remplacer le paragraphe `script` par la commande de test ainsi que la commande vérifiant si les tests sont bons. Cette commande doit rendre 0 si tout est ok.
+
+Exemple:
 ```
 script
   - cd ${TRAVIS_BUILD_DIR}/tests;./RunVeoliaTests.sh
   - diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/testVeoliaSudEst.txt
 ```
-S'il y a n'y a pas de difference `after_success` et `deploy` va etre exécuté
+S'il y a n'y a pas de difference `after_success` et `deploy` va être exécuté
+
 S'il y a des differences seulement `after_failure` sera lancé.
 
 Il faut mettre dans `after_failure`les informations nécessaires pour comprendre le problème, l'environnement travis-ci est effacé immédiatement après le build.
