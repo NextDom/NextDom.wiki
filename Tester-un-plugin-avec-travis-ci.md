@@ -44,6 +44,84 @@ $dateCalcule = mktime(0,0,0,date("m",$currentdatenum),date("d",$currentdatenum),
 ### Créer les classes pour les tests
 Dans le repertoire tests, créer: 
 - Un repertoire pour stoquer les cas de tests `<testcase>data_src`
+- Un fichier pour moquer les classes Jeedom
+
+Exemple:
+```
+require_once '../core/class/veolia_eau_process.class.php' ;
+
+// simuler tous le paramètres config ainsi que les paramètres mocke
+class eqLogic{
+  private $website = 2;
+  private $last="2018-03-01";
+  private $mock_file="veolia_sudest_data_src/veolia_html_3March.htm";
+  private $mock_date="2018-03-07";
+  public function getConfiguration($config){
+    if ($config=="website"){
+      return $this->website;
+    }elseif ($config=="last"){
+      return $this->last;
+    }elseif ($config=="mock_file"){
+      return $this->mock_file;
+    }elseif ($config=="mock_date"){
+      return $this->mock_date;
+    }
+    else {
+      log::add('veolia_eau','debug','getConfiguration:'.$config);
+      return "ko";
+    }
+  }
+  public function setConfiguration($config, $value){
+      if ($config=="website"){
+        $this->website=$value;
+      }elseif ($config=="last"){
+        $this->last=$value;
+      }elseif ($config=="mock_file"){
+        $this->mock_file=$value;
+      }elseif ($config=="mock_date"){
+        $this->mock_date=$value;
+      }
+      else {
+        log::add('veolia_eau','debug','setConfiguration:'.$config." ".$value);
+        return "ko";
+      }
+  }
+  public function displayConfig(){
+         log::add('veolia_eau','debug','displayConfig:'.
+         " website:".
+          $this->website.
+           " last:".
+          $this->last.
+           " mock_date:".
+          $this->mock_date
+          );
+  }
+  function getCmd($a,$b)
+  {
+    return 0;
+  }
+  function save ($cmd){
+    // log::add('veolia_eau','debug','save:'.$cmd);
+  }
+}
+class cmd {
+  static public function byId($argument)
+  {
+    return new cmd;
+  }
+  public function execCmd($cmd)
+  {
+    log::add('veolia_eau','debug','execCmd:'.serialize($cmd));
+  }
+}
+
+class log {
+  static public function add($plugin,$level,$message)
+  {
+    echo "\n".$plugin." ".$level." ".$message."\n";
+  }
+}
+```
 - Un fichier de test `test<testcase>.php`pour initialiser les parametres mockes et lancer les tests
 exemple:
 ```
@@ -53,7 +131,7 @@ $instanceVeolia->setConfiguration('mock_file',"veolia_sudest_data/veolia_html_3M
 $instanceVeolia->displayConfig();
 $instanceVeolia->getConso(2);
 ```  
-- Un script à lancer en local et aussi depuis travis-ci
+- Un script à lancer en local ainsi que depuis travis-ci
 
    - Dans le script, créer un repertoire de test, y copier ce qui est nécessaire, lancer les tests.
    - Il faut ensuite comparer avec les résulats attendu stoqués dans git à ceux produit par le script. Garder le diff en dehors du script, il va donner le status OK/KO de travis-ci
