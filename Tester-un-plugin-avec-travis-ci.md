@@ -89,7 +89,7 @@ require_once dirname(__FILE__) . '/<plugin>_process.class.php';
 ```
 ### Mocker les access externes 
 Ajouter une variables `$mock_test` aux fonctions pour gérer les cas spécifiques aux tests
-Attention: il faut minimiser les modifications et éviter de polluer le code avec du code spécifique aux tests
+Attention: il faut minimiser les modifications et éviter de polluer le code avec du code spécifique aux tests qui doit se trouver dans le repertoire tests autant que possible.
 ```
 public function maFonction($mock_test) {
         // Add ability to mock and tests the process without Jeedom
