@@ -116,12 +116,10 @@ $dateCalcule = mktime(0,0,0,date("m",$currentdatenum),date("d",$currentdatenum),
 ### Créer les classes pour les tests
 Dans le repertoire tests, créer: 
 - Un repertoire pour stoquer les cas de tests `<testcase>data_src`
-- Un fichier pour moquer les classes Jeedom
+- Un fichier `<plugin>MockJeedom.class.php` pour moquer les classes Jeedom
 
 Exemple:
 ```
-require_once '../core/class/veolia_eau_process.class.php' ;
-
 // simuler tous le paramètres config ainsi que les paramètres mocke
 class eqLogic{
   private $website = 2;
@@ -197,6 +195,8 @@ class log {
 - Un fichier de test `test<testcase>.php`pour initialiser les parametres mockes et lancer les tests
 exemple:
 ```
+require_once '../core/class/veolia_MockJeedom.class.php' ;
+require_once '../core/class/veolia_eau_process.class.php' ;
 $instanceVeolia = new veolia_eau;
 $instanceVeolia->setConfiguration('mock_date',"2018-03-07");
 $instanceVeolia->setConfiguration('mock_file',"veolia_sudest_data/veolia_html_3March.htm");
