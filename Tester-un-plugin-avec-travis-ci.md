@@ -44,9 +44,19 @@ $dateCalcule = mktime(0,0,0,date("m",$currentdatenum),date("d",$currentdatenum),
 ### Créer les classes pour les tests
 Dans le repertoire tests, créer: 
 - Un repertoire pour stoquer les cas de tests `<testcase>data_src`
-- Un script a lancer en local et depuis travis-ci
--- Dans le script, créer un repertoire de test, y copier ce qui est nécessaire, lancer les tests.
--- Il faut ensuite comparer avec les résulats attendu stoqués dans git. Garder le diff en dehors du script, il va donner le status OK/KO de travis-ci
+- Un fichier de test `test<testcase>.php`pour initialiser les parametres mockes et lancer les tests
+exemple:
+```
+$instanceVeolia = new veolia_eau;
+$instanceVeolia->setConfiguration('mock_date',"2018-03-07");
+$instanceVeolia->setConfiguration('mock_file',"veolia_sudest_data/veolia_html_3March.htm");
+$instanceVeolia->displayConfig();
+$instanceVeolia->getConso(2);
+```  
+- Un script à lancer en local et aussi depuis travis-ci
+
+   - Dans le script, créer un repertoire de test, y copier ce qui est nécessaire, lancer les tests.
+   - Il faut ensuite comparer avec les résulats attendu stoqués dans git à ceux produit par le script. Garder le diff en dehors du script, il va donner le status OK/KO de travis-ci
 Exemple:
 ```
 rm -rf veolia_sudest_data
