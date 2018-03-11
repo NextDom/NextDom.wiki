@@ -15,4 +15,14 @@ Créer un repertoire ``test``
 require_once dirname(__FILE__) . '/../../../../core/php/core.inc.php';
 require_once dirname(__FILE__) . '/<plugin>_process.class.php';
 ```
+### Mocker les access externes 
+Ajouter une variables `$mock_test`
+```
+public function maFonction($mock_test) {
+        // Add ability to mock and tests the process without Jeedom
+        // $mock_test=0: Normal process
+        // $mock_test=1: Run automated tests with direct call to external service
+        // $mock_test=2: Run automated tests with mocked files
+}
+```
 
