@@ -28,7 +28,7 @@ after_failure:
     - ls -latr
 ```
 En cas de multiple langage il faut : 
-```
+```yml
 matrix:
   include:
     - language: php
