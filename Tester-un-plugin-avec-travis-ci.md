@@ -196,7 +196,7 @@ class eqLogic
  {
   static public function byId($argument)
   {
-    return new cmd;
+    return new self();
   }
   public function execCmd($cmd)
   {
