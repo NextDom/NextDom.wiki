@@ -106,3 +106,12 @@ la nous sommes en présence d'un bouton, les choses importantes sur cette ligne 
 ## les icones
 disponibles ici https://fontawesome.com/icons
 <i class="fa fa-chevron-left"></i>
+
+## les scripts
+
+Ce scripts permet de modifier la couleur d'un élément sur la valeur d'un tag
+```
+if ('#power_state#' == 1) {
+	document.getElementById('power_set').style.color = '#f00';
+}
+```
