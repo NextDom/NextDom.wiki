@@ -11,7 +11,7 @@ Dans le github du plugin:
 
 Mettre en place un .travis.yml ultra simple pour verifier le fonctionnement de travis-ci et s'assurer qu'il n'y a pas d'erreur de syntaxe avant de lancer les tests. Le fichier doit se trouver à la racine du repertoire du plugin
 
-```
+```yml
 language: php
 php:
   - 5.6
@@ -32,7 +32,7 @@ Lors de chaque commit un build est lancé sur [https://travis-ci.org/Jeedom-Plug
 Il faut maintenant lancer les tests et donc remplacer le paragraphe `script` par la commande de test ainsi que la commande vérifiant si les tests sont bons. Cette commande doit rendre 0 si tout est ok.
 
 Exemple:
-```
+```sh
 script
   - cd ${TRAVIS_BUILD_DIR}/tests;./RunVeoliaTests.sh
   - diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/testVeoliaSudEst.txt
@@ -45,7 +45,7 @@ Il faut mettre dans `after_failure`les informations nécessaires pour comprendre
 
 Exemple:
 
-```
+```sh
 after_failure:
     - cd ${TRAVIS_BUILD_DIR}/tests
     - cat veolia_sudest_data/testVeoliaSudEst.txt
@@ -54,14 +54,14 @@ after_failure:
     - diff  base.txt results.txt
 ```
 Il est possible de restreindre le build travis-ci a une liste de branches:
-```
+```yml
 branches:
   only:
     - master
 ```
 Quand tout se passe bien on peut creer une release sur github
 il faut créer une api key sur github et la stocker dans une variable travis-ci `$GH_TOKEN`
-```
+```yml
 deploy:
      provider: releases #Spécifie la publication sur github release
      api_key:
@@ -83,14 +83,14 @@ Créer un repertoire ``tests`` à la racine du repertoire du plugin
 ### Couper ``core/class/<plugin>.class.php`` pour enlever l'inclusion du core lors des tests
 * ``Creer core/class/<plugin>_process.class.php`` avec le contenu de ``core/class/<plugin>.class.php`` sauf la ligne `require_once dirname(__FILE__) . '/../../../../core/php/core.inc.php';`
 * garder uniquement les lignes suivantes dans ``core/class/<plugin>.class.php``
-```
+```php
 require_once dirname(__FILE__) . '/../../../../core/php/core.inc.php';
 require_once dirname(__FILE__) . '/<plugin>_process.class.php';
 ```
 ### Mocker les acces externes 
 Ajouter une variable `$mock_test` aux fonctions pour gérer les cas spécifiques aux tests
 Attention: il faut minimiser les modifications et éviter de polluer le code avec du code spécifique aux tests qui doit se trouver dans le repertoire tests autant que possible.
-```
+```php
 public function maFonction($mock_test) {
         // Add ability to mock and tests the process without Jeedom
         // $mock_test=0: Normal process
@@ -101,14 +101,14 @@ public function maFonction($mock_test) {
 Penser à fixer la date système pour rendre les tests reproductibles
 
 Avant:
-```
+```php
 $dateCalcule = mktime(0,0,0,date("m"),date("d"),date("Y"));
 ```
 Après:
-```
+```php
 if ($mock_test>=1){
    $currentdatenum=strtotime($this->getConfiguration('mock_date'));
- else {
+ } else {
    $currentdatenum=time();
 }
 $dateCalcule = mktime(0,0,0,date("m",$currentdatenum),date("d",$currentdatenum),date("Y",$currentdatenum));
@@ -119,7 +119,7 @@ Dans le repertoire tests, créer:
 - Un fichier `<plugin>MockJeedom.class.php` pour moquer les classes Jeedom
 
 Exemple:
-```
+```php
 // simuler tous les paramètres config ainsi que les paramètres mocke
 class eqLogic{
   private $website = 2;
@@ -129,14 +129,13 @@ class eqLogic{
   public function getConfiguration($config){
     if ($config=="website"){
       return $this->website;
-    }elseif ($config=="last"){
+    } elseif ($config=="last"){
       return $this->last;
-    }elseif ($config=="mock_file"){
+    } elseif ($config=="mock_file"){
       return $this->mock_file;
-    }elseif ($config=="mock_date"){
+    } elseif ($config=="mock_date"){
       return $this->mock_date;
-    }
-    else {
+    } else {
       log::add('veolia_eau','debug','getConfiguration:'.$config);
       return "ko";
     }
@@ -150,8 +149,7 @@ class eqLogic{
         $this->mock_file=$value;
       }elseif ($config=="mock_date"){
         $this->mock_date=$value;
-      }
-      else {
+      } else {
         log::add('veolia_eau','debug','setConfiguration:'.$config." ".$value);
         return "ko";
       }
@@ -195,7 +193,7 @@ class log {
 - Un fichier de test `test<testcase>.php`pour initialiser les paramètres mockes et lancer les tests
 
 exemple:
-```
+```php
 require_once '../core/class/veolia_MockJeedom.class.php' ;
 require_once '../core/class/veolia_eau_process.class.php' ;
 $instanceVeolia = new veolia_eau;
@@ -210,7 +208,7 @@ $instanceVeolia->getConso(2);
    - Il faut ensuite comparer avec les résultats attendus stockés dans git à ceux produit par le script. Garder le diff en dehors du script, il va donner le status OK/KO de travis-ci
 
 Exemple:
-```
+```sh
 rm -rf veolia_sudest_data
 mkdir veolia_sudest_data
 cp ./veolia_sudest_data_src/veolia_html_3March.htm veolia_sudest_data
@@ -219,7 +217,7 @@ echo diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/test
 echo cp veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src
 ```
 Ne pas oublier d'ignorer le repertoire de test créé par le script dans git `.gitignore`
-```
+```sh
 tests/veolia_sudest_data/
 ```
 
