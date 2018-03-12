@@ -4,6 +4,7 @@ On utilisera :
 * Le logiciel [paint.net](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/04-Logiciels,-Outils-et-Plugins-indispensables#paint.net)
 * L'icone [template](https://github.com/Jeedom-Plugins-Extra/plugin-template/blob/master/plugin_info/template_icon.pdn)
 * Un pack d'icône de [référence](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/tree/master/images/FlatLine) (pensez à cloner le dépot template pour y avoir accès facilement)
+* La police [MicroSquare ExtraBold](https://www.whatfontis.com/NFS_MicroSquare-ExtraBold.font)
 
 # Installation paint.net
 
@@ -45,7 +46,7 @@ Installer le logiciel paint.net en utilisant le lien ci-dessus et en choisissant
 <img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Tuto-Icone/IconeTemplate09.png" />
 
 * Sélectionnez le **calque ** "Titre plugin", faites `CTRL+A` puis 'T'.
-* En haut a droite de la menu de paint.net choisissez la police **ARIAL BLACK** et une taille de **28**
+* En haut a droite de la menu de paint.net choisissez la police **MCRSQR XTRBLD** (Fsp Demo) et une taille de **26**
 * Cliquez n'importe où dans l'image et tapez le nom de votre plugin, vous ne voyez rien c'est normal.
 * Une petite icône de selection est pourtant visible à la fin de votre texte :
 <img src="https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Tuto-Icone/IconeTemplate10.png" />
