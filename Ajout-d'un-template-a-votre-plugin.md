@@ -8,7 +8,7 @@ Les fichiers doivent avoir une extension html (je vous conseil de créer votre t
 # 2 - Ajout du code pour gérer les template
 
 La fonction pour activer les template est:
-```
+```php
 public function toHtml($_version = 'dashboard') {
 $replace = $this->preToHtml($_version);
         if (!is_array($replace)) {
