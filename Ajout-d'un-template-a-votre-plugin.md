@@ -51,6 +51,15 @@ Si vous avez des commandes de types infos je suggère d'ajouter:
 ```
 Ce bout de code va permettre pour chaque commande de type info de remplacer le tag html portant le même nom que la commande (même logicalid)
 
+La fonction toHtml() que l'on a vue ci-dessus va remplacer tous les tags html #toto#, #titi# etc.. par le texte que vous avez determiner, dans l'exemple suivant:
+```$replace['#thumbnail#'] = $cmd->getDisplay('icon');```
+
+La fonction va remplacer le tag #tumbnail# par $cmd->getDisplay('icon'), on aurait pu mettre du texte simple également. pour info dans mon code j'ai la ligne suivante:
+
+```$cmd->setDisplay('icon', 'plugins/AndroidRemoteControl/desktop/images/amazonvideo.png" ');```
+
+j'ai donc donné a la variable getDisplay('icon') la valeur ```plugins/AndroidRemoteControl/desktop/images/amazonvideo.png```
+
 Si vous avez des commandes de types infos je suggère d'ajouter a la suite:
 ```
 foreach ($this->getCmd('action') as $cmd) {
@@ -62,5 +71,8 @@ Pour la partie fonction c'est fini
 
 # 2 - Création du code html
 
-## pour le commande type info
+
+## pour les commandes type info
+
+
 
