@@ -45,7 +45,7 @@ Il faut mettre dans `after_failure`les informations nécessaires pour comprendre
 
 Exemple:
 
-```sh
+```console
 after_failure:
     - cd ${TRAVIS_BUILD_DIR}/tests
     - cat veolia_sudest_data/testVeoliaSudEst.txt
