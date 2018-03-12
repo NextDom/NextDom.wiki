@@ -96,3 +96,13 @@ la nous sommes en présence d'un bouton, les choses importantes sur cette ligne 
 - data-cmd_id="#home_id#
 - onclick="jeedom.cmd.execute({id: #home_id#}
 
+# 2 - les trucs utiles
+## les class
+- pull-left et pull right -> pour positionné sur la gauche ou la droite du widget
+
+## les styles
+- display:inline -> si ajouté a chaque balises, permet d'afficher les éléments sur la meme ligne
+
+## les icones
+disponibles ici https://fontawesome.com/icons
+<i class="fa fa-chevron-left"></i>
