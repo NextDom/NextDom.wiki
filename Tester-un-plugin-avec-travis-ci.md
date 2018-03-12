@@ -27,6 +27,17 @@ after_failure:
     - cd ${TRAVIS_BUILD_DIR}/tests
     - ls -latr
 ```
+En cas de multiple langage il faut : 
+```
+matrix:
+  include:
+    - language: php
+      php: 5.6
+....
+    - language: python
+      python: 2.7
+....
+```
 Lors de chaque commit un build est lancé sur [https://travis-ci.org/Jeedom-Plugins-Extra/](https://travis-ci.org/Jeedom-Plugins-Extra/)
 
 Il faut maintenant lancer les tests et donc remplacer le paragraphe `script` par la commande de test ainsi que la commande vérifiant si les tests sont bons. Cette commande doit rendre 0 si tout est ok.
