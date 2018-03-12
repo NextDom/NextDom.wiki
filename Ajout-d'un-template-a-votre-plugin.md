@@ -18,7 +18,6 @@ $replace = $this->preToHtml($_version);
         if ($this->getDisplay('hideOn' . $version) == 1) {
             return '';
         }
-```php
 /* ------------ Ajouter votre code ici ------------*/
 /* ------------ N'ajouter plus de code apres ici------------ */
 ```
@@ -28,11 +27,10 @@ return $this->postToHtml($_version, template_replace($replace, getTemplate('core
 ```
 
 Pour info tout le code que vous devez mettre dans cette fonction est entre les commentaires:
-
+```php
 /* ------------ Ajouter votre code ici ------------*/
-
 /* ------------ N'ajouter plus de code apres ici------------ */
-
+```
 Si vous avez des commandes de types infos je suggère d'ajouter:
 ```php
         foreach ($this->getCmd('info') as $cmd) {
