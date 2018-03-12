@@ -96,6 +96,8 @@ la nous sommes en présence d'un bouton, les choses importantes sur cette ligne 
 - data-cmd_id="#home_id#
 - onclick="jeedom.cmd.execute({id: #home_id#}
 
+> Attention: le tag doit être constitué du getLogicalId + _id
+
 # 4 - les trucs utiles
 ## les class
 - pull-left et pull right -> pour positionné sur la gauche ou la droite du widget
