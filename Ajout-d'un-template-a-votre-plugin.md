@@ -67,7 +67,7 @@ j'ai donc donné a la variable getDisplay('icon') la valeur
 plugins/AndroidRemoteControl/desktop/images/amazonvideo.png
 ```
 
-Si vous avez des commandes de types infos je suggère d'ajouter a la suite:
+Si vous avez des commandes de types actions je suggère d'ajouter a la suite:
 
 ```php
 foreach ($this->getCmd('action') as $cmd) {
