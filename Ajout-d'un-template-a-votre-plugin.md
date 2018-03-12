@@ -3,7 +3,7 @@ Les fichiers template se situe dans les repertoires suivants:
 - ```/core/template/dashboard ``` pour le template du dashboard version ordi
 - ```/core/template/mobile ``` pour le template du dashboard version smartphone
 
-Les fichiers doivent avoir une extension html
+Les fichiers doivent avoir une extension html (je vous conseil de créer votre template avec le même nom que le nom du plugin).
 
 # 2 - Ajout du code pour gérer les template
 
@@ -27,7 +27,8 @@ return $this->postToHtml($_version, template_replace($replace, getTemplate('core
 }
 ```
 
-Pour info tout le code que vous devez mettre dans cette fonction est entre les commentaires
+Pour info tout le code que vous devez mettre dans cette fonction est entre les commentaires:
+
 /* ------------ Ajouter votre code ici ------------*/
 
 /* ------------ N'ajouter plus de code apres ici------------ */
@@ -56,6 +57,8 @@ foreach ($this->getCmd('action') as $cmd) {
         }
 ```
 Même chose mais pour les commandes de type action.
+Pour la partie fonction c'est fini
 
+# 2 - Création du code html
 
 
