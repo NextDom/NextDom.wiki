@@ -34,7 +34,7 @@ Pour info tout le code que vous devez mettre dans cette fonction est entre les c
 /* ------------ N'ajouter plus de code apres ici------------ */
 
 Si vous avez des commandes de types infos je suggère d'ajouter:
-```
+```php
         foreach ($this->getCmd('info') as $cmd) {
             $replace['#' . $cmd->getLogicalId() . '_history#'] = '';
             $replace['#' . $cmd->getLogicalId() . '_id#'] = $cmd->getId();
@@ -51,16 +51,22 @@ Si vous avez des commandes de types infos je suggère d'ajouter:
 Ce bout de code va permettre pour chaque commande de type info de remplacer le tag html portant le même nom que la commande (même logicalid)
 
 La fonction toHtml() que l'on a vue ci-dessus va remplacer tous les tags html #toto#, #titi# etc.. par le texte que vous avez determiner, dans l'exemple suivant:
-```$replace['#thumbnail#'] = $cmd->getDisplay('icon');```
+```php
+$replace['#thumbnail#'] = $cmd->getDisplay('icon');
+```
 
 La fonction va remplacer le tag #tumbnail# par $cmd->getDisplay('icon'), on aurait pu mettre du texte simple également. pour info dans mon code j'ai la ligne suivante:
 
-```$cmd->setDisplay('icon', 'plugins/AndroidRemoteControl/desktop/images/amazonvideo.png" ');```
+```php
+$cmd->setDisplay('icon', 'plugins/AndroidRemoteControl/desktop/images/amazonvideo.png" ');
+```
 
-j'ai donc donné a la variable getDisplay('icon') la valeur ```plugins/AndroidRemoteControl/desktop/images/amazonvideo.png```
+j'ai donc donné a la variable getDisplay('icon') la valeur ```
+plugins/AndroidRemoteControl/desktop/images/amazonvideo.png
+```
 
 Si vous avez des commandes de types infos je suggère d'ajouter a la suite:
-```
+```php
 foreach ($this->getCmd('action') as $cmd) {
             $replace['#' . $cmd->getLogicalId() . '_id#'] = $cmd->getId();
         }
@@ -70,7 +76,9 @@ Pour la partie fonction c'est fini
 
 # 3 - Création du code html
 Le début du code html doit toujours etre du type:
-```<div class="eqLogic-widget eqLogic allowResize AndroidRemoteControl" style="width: 240px;height: 260px;padding : 0px;border:#border#;border-radius:#border-radius#;background-color: #background-color#;color: #color#;#style#;" data-eqLogic_id="#id#" data-eqLogic_uid="#uid#" data-version="dashboard" >```
+```php
+<div class="eqLogic-widget eqLogic allowResize AndroidRemoteControl" style="width: 240px;height: 260px;padding : 0px;border:#border#;border-radius:#border-radius#;background-color: #background-color#;color: #color#;#style#;" data-eqLogic_id="#id#" data-eqLogic_uid="#uid#" data-version="dashboard" >
+```
 
 Le seul chose a modifier sont
 - dans class AndroidRemoteControl par le nom de votre plugin
@@ -82,14 +90,18 @@ Dans notre cas j'ai attribuer au tag #thumbnail# le lien vers une image, on va d
 ```<img src="#thumbnail#" height="80" width="80"/>```
 
 Quand le navigateur exécutera le code html il verra
-```<img src="plugins/AndroidRemoteControl/desktop/images/amazonvideo.png height="80" width="80"/>```
+```html
+<img src="plugins/AndroidRemoteControl/desktop/images/amazonvideo.png height="80" width="80"/>
+```
 
 et la comme par magie dans votre plugin, une image s'affichera ;)
 
 ## pour les commandes type action
 La ça se complique un peu
 
-```<a class="btn cmd" style="display:inline" data-cmd_id="#home_id#" title="Home" onclick="jeedom.cmd.execute({id: #home_id#});"><i class="fa fa-home"></i></a>```
+```html
+<a class="btn cmd" style="display:inline" data-cmd_id="#home_id#" title="Home" onclick="jeedom.cmd.execute({id: #home_id#});"><i class="fa fa-home"></i></a>
+```
 
 la nous sommes en présence d'un bouton, les choses importantes sur cette ligne sont:
 - la class cmd
@@ -112,7 +124,7 @@ disponibles ici https://fontawesome.com/icons
 ## les scripts
 
 Ce scripts permet de modifier la couleur d'un élément sur la valeur d'un tag
-```
+```javascript
 if ('#power_state#' == 1) {
 	document.getElementById('power_set').style.color = '#f00';
 }
