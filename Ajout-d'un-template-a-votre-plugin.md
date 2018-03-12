@@ -18,7 +18,7 @@ $replace = $this->preToHtml($_version);
         if ($this->getDisplay('hideOn' . $version) == 1) {
             return '';
         }
-```
+```php
 /* ------------ Ajouter votre code ici ------------*/
 /* ------------ N'ajouter plus de code apres ici------------ */
 ```
