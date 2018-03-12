@@ -246,3 +246,11 @@ tests/veolia_sudest_data/
 
 ## 3.2 - Tester les autres fichiers
 - TBD
+
+Note: ne pas oublier de fixer la timezone dans `php.ini``, pour la France:
+```
+[Date]
+; Defines the default timezone used by the date functions
+; http://php.net/date.timezone
+date.timezone = Europe/Paris
+```
