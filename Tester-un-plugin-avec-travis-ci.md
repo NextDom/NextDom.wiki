@@ -126,11 +126,17 @@ class eqLogic
 {
     private $website = 2;
 
-    private $last ="2018-03-01";
+    private $last;
 
     private $mock_file ="veolia_sudest_data_src/veolia_html_3March.htm";
 
-    private $mock_date="2018-03-07";
+    private $mock_date;
+
+    public function __construct()
+    {
+        $this->last      =  (new \DateTime())->format('Y-m-d');
+        $this->mock_date =  (new \DateTime())->format('Y-m-d');
+    }
 
     public function getConfiguration($config)
     {
