@@ -68,7 +68,7 @@ foreach ($this->getCmd('action') as $cmd) {
 Même chose mais pour les commandes de type action.
 Pour la partie fonction c'est fini
 
-# 2 - Création du code html
+# 3 - Création du code html
 Le début du code html doit toujours etre du type:
 ```<div class="eqLogic-widget eqLogic allowResize AndroidRemoteControl" style="width: 240px;height: 260px;padding : 0px;border:#border#;border-radius:#border-radius#;background-color: #background-color#;color: #color#;#style#;" data-eqLogic_id="#id#" data-eqLogic_uid="#uid#" data-version="dashboard" >```
 
@@ -96,7 +96,7 @@ la nous sommes en présence d'un bouton, les choses importantes sur cette ligne 
 - data-cmd_id="#home_id#
 - onclick="jeedom.cmd.execute({id: #home_id#}
 
-# 2 - les trucs utiles
+# 4 - les trucs utiles
 ## les class
 - pull-left et pull right -> pour positionné sur la gauche ou la droite du widget
 
