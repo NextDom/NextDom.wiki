@@ -20,18 +20,20 @@ $replace = $this->preToHtml($_version);
         }
 /* ------------ Ajouter votre code ici ------------*/
 /* ------------ N'ajouter plus de code apres ici------------ */
-```
 
 return $this->postToHtml($_version, template_replace($replace, getTemplate('core', $version, 'AndroidRemoteControl', 'AndroidRemoteControl')));
 }
 ```
 
 Pour info tout le code que vous devez mettre dans cette fonction est entre les commentaires:
+
 ```php
 /* ------------ Ajouter votre code ici ------------*/
 /* ------------ N'ajouter plus de code apres ici------------ */
 ```
+
 Si vous avez des commandes de types infos je suggère d'ajouter:
+
 ```php
         foreach ($this->getCmd('info') as $cmd) {
             $replace['#' . $cmd->getLogicalId() . '_history#'] = '';
