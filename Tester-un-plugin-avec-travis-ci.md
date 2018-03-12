@@ -121,26 +121,35 @@ Dans le repertoire tests, créer:
 Exemple:
 ```php
 // simuler tous les paramètres config ainsi que les paramètres mocke
-class eqLogic{
-  private $website = 2;
-  private $last="2018-03-01";
-  private $mock_file="veolia_sudest_data_src/veolia_html_3March.htm";
-  private $mock_date="2018-03-07";
-  public function getConfiguration($config){
-    if ($config=="website"){
-      return $this->website;
-    } elseif ($config=="last"){
-      return $this->last;
-    } elseif ($config=="mock_file"){
-      return $this->mock_file;
-    } elseif ($config=="mock_date"){
-      return $this->mock_date;
-    } else {
-      log::add('veolia_eau','debug','getConfiguration:'.$config);
-      return "ko";
-    }
+
+class eqLogic
+{
+    private $website = 2;
+
+    private $last ="2018-03-01";
+
+    private $mock_file ="veolia_sudest_data_src/veolia_html_3March.htm";
+
+    private $mock_date="2018-03-07";
+
+    public function getConfiguration($config)
+    {
+        if ($config=="website"){
+          return $this->website;
+        } elseif ($config=="last"){
+          return $this->last;
+        } elseif ($config=="mock_file"){
+          return $this->mock_file;
+        } elseif ($config=="mock_date"){
+          return $this->mock_date;
+        } else {
+          log::add('veolia_eau','debug','getConfiguration:'.$config);
+         return "ko";
+        }
   }
-  public function setConfiguration($config, $value){
+  
+    public function setConfiguration($config, $value)
+    {
       if ($config=="website"){
         $this->website=$value;
       }elseif ($config=="last"){
@@ -153,8 +162,10 @@ class eqLogic{
         log::add('veolia_eau','debug','setConfiguration:'.$config." ".$value);
         return "ko";
       }
-  }
-  public function displayConfig(){
+    }
+
+    public function displayConfig()
+    {
          log::add('veolia_eau','debug','displayConfig:'.
          " website:".
           $this->website.
@@ -164,15 +175,19 @@ class eqLogic{
           $this->mock_date
           );
   }
+  
   function getCmd($a,$b)
   {
     return 0;
   }
+  
   function save ($cmd){
     // log::add('veolia_eau','debug','save:'.$cmd);
   }
 }
-class cmd {
+
+ class cmd 
+ {
   static public function byId($argument)
   {
     return new cmd;
@@ -183,7 +198,8 @@ class cmd {
   }
 }
 
-class log {
+class log 
+  {
   static public function add($plugin,$level,$message)
   {
     echo "\n".$plugin." ".$level." ".$message."\n";
@@ -196,6 +212,7 @@ exemple:
 ```php
 require_once '../core/class/veolia_MockJeedom.class.php' ;
 require_once '../core/class/veolia_eau_process.class.php' ;
+
 $instanceVeolia = new veolia_eau;
 $instanceVeolia->setConfiguration('mock_date',"2018-03-07");
 $instanceVeolia->setConfiguration('mock_file',"veolia_sudest_data/veolia_html_3March.htm");
