@@ -37,9 +37,9 @@ script
   - cd ${TRAVIS_BUILD_DIR}/tests;./RunVeoliaTests.sh
   - diff -B veolia_sudest_data/testVeoliaSudEst.txt veolia_sudest_data_src/testVeoliaSudEst.txt
 ```
-S'il y a n'y a pas de difference `after_success` et `deploy` vont être exécutés
+Si le code retour de la dernière commande vaut 0, `after_success` et `deploy` vont être exécutés
 
-S'il y a des differences seulement `after_failure` sera lancé.
+Sinon seulement `after_failure` sera lancé.
 
 Il faut mettre dans `after_failure`les informations nécessaires pour comprendre le problème, l'environnement travis-ci est effacé immédiatement après le build.
 
