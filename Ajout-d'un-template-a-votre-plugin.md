@@ -18,10 +18,11 @@ $replace = $this->preToHtml($_version);
         if ($this->getDisplay('hideOn' . $version) == 1) {
             return '';
         }
-
+```
 /* ------------ Ajouter votre code ici ------------*/
 
 /* ------------ N'ajouter plus de code apres ici------------ */
+```
 
 return $this->postToHtml($_version, template_replace($replace, getTemplate('core', $version, 'AndroidRemoteControl', 'AndroidRemoteControl')));
 }
@@ -61,4 +62,5 @@ Pour la partie fonction c'est fini
 
 # 2 - Création du code html
 
+## pour le commande type info
 
