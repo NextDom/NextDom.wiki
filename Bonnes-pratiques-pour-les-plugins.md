@@ -1,6 +1,10 @@
 > Le code doit être compatible avec **PHP 5.6** pour fonctionner parfaitement avec Jeedom Core
  de Jeedom SAS
 
+## Gestionnaire de version
+
+Suivre les bonnes pratiques d'utilisation des outils liés à [Github, git & Co](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Gestion-de-sources---Git-&-Co)
+
 ## Coding Style Guide
 
 Les plugins doivent respecter [PSR-2](https://www.php-fig.org/psr/psr-2/), ce sont des guidelines communément admises dans le monde PHP. Elles sont une bonne base.
