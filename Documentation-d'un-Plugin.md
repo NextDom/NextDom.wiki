@@ -51,7 +51,7 @@ Cliquez sur save
 Nb: Il faut que le repertoire docs soit deja créé avant d'activer les pages github.io
 
 ## Installer les pages dans votre repo
-
+**Attention: La derniere version a utiliser pour la doc est dans la branche dev - 13MAR2018**
 ### Si vous mettez à jour votre plugin
 Dans le plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template), récupérez les fichiers suivants dans le répertoire `/docs` et copiez les dans les repertoires docs de votre repo.
 - index.html
