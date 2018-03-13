@@ -49,3 +49,6 @@ En attente de définition de la façon de mettre en oeuvre :
 * **ST07** : Configs
 1. Mettre à la racine du repo le .editorconfig du plugin template
 2. Mettre à la racine du repo le ISSUE_TEMPLATE.md du plugin template
+
+* **ST07** : Chat
+Ouvrir une room de chat : Dans Gitter, cliquer en bas sur "ADD A ROOM". Saisir plugin- et choisir celui que l'on souhaite...
