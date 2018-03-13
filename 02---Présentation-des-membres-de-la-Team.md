@@ -256,6 +256,23 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * [Dons et/ou Bières](https://paypal.me/ethal)
 
 ***
+# BoBeponge
+
+<img src="https://avatars3.githubusercontent.com/u/26853071?s=400&u=c44f81a5a85de62b1cbf4f0f2b42a03b78572115&v=4" align="right" width="100" height="100" />
+
+* Prénom : **Nicolas** - Age : **47 ans** - Situation : **Marié** - Enfants : **3**
+* Localisation : **Ouest Nord Caen**
+* Job : ** Responsable IT société Telecom**
+* Matos : **Server Jeedom Master sous NUC/Proxmox 2 RPI3 Jeedom( jeelink), ZWave, Xiaomi Gateway, Teleinfo, Philips Hue,Enocean, Google Home, LMS**
+***
+* En 2 mots : **Passioné de nouvelles technos, En cours de domotisation et dev debutant :-) **
+***
+* Plugins developpés : **[WifiSmartplug](https://github.com/Jeedom-Plugins-Extra/plugin-Wifi-Smartplug)**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2316) - [Github](https://github.com/Vesta13)
+* [Dons et/ou Bières](paypal.me/BoBeponge14)
+
+***
 Pour ajouter votre présentation, utiliser le masque suivant (xxx par votre pseudo, yyy par lien de l'image de votre compte github, zzz par nom de vos plugins, $$$ par votre ID forum jeedom) et effacer cette ligne.
 Ajouter aussi le lien dans le tableau au debut de ce document :
 
