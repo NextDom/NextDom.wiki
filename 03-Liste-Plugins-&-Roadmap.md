@@ -614,7 +614,7 @@ Plugin pour gérer ses listes Wunderlist dans Jeedom.
 
 **Auteur(s)** : 
 
-* [DanoneKiD](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#danonekiD)
+* [DanoneKiD](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#danonekid)
 
 **Contributeur(s) actif(s)** : 
 
