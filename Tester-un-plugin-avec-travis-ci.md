@@ -9,7 +9,7 @@ Dans le github du plugin:
 
 # 2 - Activer le service sur travis-ci
 
-Il faut aller a l adresse suivante et cliquer sur activer travis-ci
+Il faut aller à l'adresse suivante et cliquer sur activer travis-ci
 https://travis-ci.org/Jeedom-Plugins-Extra/plugin-<_NomDuPlugin_>
 
 # 3 - Creer un  .travis.yml
@@ -89,6 +89,8 @@ deploy:
        repo: rjullien/plugin-veolia_eau
        branche: master # Force la branche master, ca ne semble pas marcher pour le code, ca utilise le branche de défaut dans github
 ```
+Il y a un exemple dans le [plugin-template](https://github.com/Jeedom-Plugins-Extra/plugin-template/blob/develop/.travis.yml) avec une verification syntaxique du php, de la documentation et un verification de l'orthographe pour la documentation.
+
 - [Documentation travis-ci buid](https://docs.travis-ci.com/user/customizing-the-build)
 - [Documentation travis-ci deployement](https://docs.travis-ci.com/user/deployment)
 
