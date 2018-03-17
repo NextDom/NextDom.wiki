@@ -38,6 +38,7 @@ En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fi
 # Markdown documentation
 
 [Quick reference guide](https://en.support.wordpress.com/markdown-quick-reference/)
+
 [GitHub Markdown documentation](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 
 # Création ou modification des docs vers nouveau standard de la team
