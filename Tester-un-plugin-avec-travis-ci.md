@@ -7,7 +7,12 @@ Dans le github du plugin:
 - laisser les champs blancs sauf `domain`  `notify.travis-ci.org`
 - activer le service
 
-# 2 - Creer un  .travis.yml
+# 2 - Activer le service sur travis-ci
+
+Il faut aller a l adresse suivante et cliquer sur activer travis-ci
+https://travis-ci.org/Jeedom-Plugins-Extra/plugin-<_NomDuPlugin_>
+
+# 3 - Creer un  .travis.yml
 
 Mettre en place un .travis.yml ultra simple pour verifier le fonctionnement de travis-ci et s'assurer qu'il n'y a pas d'erreur de syntaxe avant de lancer les tests. Le fichier doit se trouver à la racine du repertoire du plugin
 
@@ -87,10 +92,10 @@ deploy:
 - [Documentation travis-ci buid](https://docs.travis-ci.com/user/customizing-the-build)
 - [Documentation travis-ci deployement](https://docs.travis-ci.com/user/deployment)
 
-# 3 - Configuration du plugin pour tester avec travis-ci
+# 4 - Configuration du plugin pour tester avec travis-ci
 Créer un repertoire ``tests`` à la racine du repertoire du plugin
 
-## 3.1 - Tester le core/class/**plugin**.class.php
+## 4.1 - Tester le core/class/**plugin**.class.php
 ### Couper ``core/class/<plugin>.class.php`` pour enlever l'inclusion du core lors des tests
 * ``Creer core/class/<plugin>_process.class.php`` avec le contenu de ``core/class/<plugin>.class.php`` sauf la ligne `require_once dirname(__FILE__) . '/../../../../core/php/core.inc.php';`
 * garder uniquement les lignes suivantes dans ``core/class/<plugin>.class.php``
@@ -255,7 +260,7 @@ Ne pas oublier d'ignorer le repertoire de test créé par le script dans git `.g
 tests/veolia_sudest_data/
 ```
 
-## 3.2 - Tester les autres fichiers
+## 4.2 - Tester les autres fichiers
 - TBD
 
 ## Note: ne pas oublier de fixer la timezone dans `php.ini`
