@@ -35,6 +35,9 @@ En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fi
 
 `pandoc -f docbook -t markdown_strict index.xml -o index.md`
 
+# Quick reference guide pour le Markdown
+[quick reference guide](https://en.support.wordpress.com/markdown-quick-reference/)
+
 # Création ou modification des docs vers nouveau standard de la team
 
 ## Activer les pages pour votre repo
