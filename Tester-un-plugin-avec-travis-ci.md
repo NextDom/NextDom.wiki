@@ -10,7 +10,7 @@ Dans le github du plugin:
 # 2 - Activer le service sur travis-ci
 
 Il faut aller à l'adresse suivante et cliquer sur activer travis-ci
-https://travis-ci.org/Jeedom-Plugins-Extra/plugin-<_NomDuPlugin_>
+https://travis-ci.org/Jeedom-Plugins-Extra/plugin-<NomDuPlugin>
 
 # 3 - Creer un  .travis.yml
 
