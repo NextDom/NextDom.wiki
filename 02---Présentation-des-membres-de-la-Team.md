@@ -271,6 +271,22 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2316) - [Github](https://github.com/Vesta13)
 * [Dons et/ou Bières](paypal.me/BoBeponge14)
+***
+# Sylvaner
+
+<img src="https://avatars3.githubusercontent.com/u/957104?s=460&v=4" align="right" width="100" height="100" />
+
+* Prénom : **Sylvain** - Age : **34 ans** - Situation : **Pacsé**
+* Localisation : **Yvelines/Haut-de-Seine**
+* Job : **Responsable des systèmes d'information**
+* Matos : **serveur Jeedom sous RPI3 ZWave, Bluetooth, bientôt Zigate**
+***
+* En 2 mots : **Je m'intéresse à tout ce qui à un processeur ou qui peut communiquer avec**
+* Citation favorite : **L'urgent est fait, l'impossible est en cours, pour le miracle, prévoir un délai.**
+***
+* Plugins developpés : **[Optimize](https://github.com/Jeedom-Plugins-Extra/plugin-Optimize)**
+* Participations/Contributions : **Jeedom Core, extra-tools**
+***
 
 ***
 Pour ajouter votre présentation, utiliser le masque suivant (xxx par votre pseudo, yyy par lien de l'image de votre compte github, zzz par nom de vos plugins, $$$ par votre ID forum jeedom) et effacer cette ligne.
