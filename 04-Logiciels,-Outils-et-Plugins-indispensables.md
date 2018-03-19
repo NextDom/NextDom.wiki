@@ -28,6 +28,8 @@ Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour 
 
     * [symbols-tree-view](https://atom.io/packages/symbols-tree-view)
 
+    * Pour corriger le retour chariot de Windows (\r\n) : [line-ending-converter](https://atom.io/packages/line-ending-converter)
+
 ***
 # Octotree
 
