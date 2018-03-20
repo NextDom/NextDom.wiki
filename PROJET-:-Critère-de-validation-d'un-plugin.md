@@ -35,7 +35,7 @@ Au minimum, chaque projet doit posséder 2 branches.
 La documentation du code permet à n'importe qui de comprendre le fonctionnement. Le suivi d'une norme permet aux IDE de rendre visible ces commentaires pour comprendre les paramètres d'une fonction sans avoir à se déplacer dans le fichier correspondant.
 En fonction des languages utilisés, ils doivent respecter les normes suivantes : 
 * PHP : [PHPDoc](https://github.com/phpDocumentor/fig-standards/blob/master/proposed/phpdoc.md)
-```
+```php
 /**
  * This is a Summary.
  *
@@ -55,7 +55,7 @@ function test($parameter1, $parameter2)
 * Python : [PEP-0287](https://www.python.org/dev/peps/pep-0287/) propose [reStructuredText](http://www.sphinx-doc.org/en/stable/domains.html#info-field-lists)
 ```
 """
-This is a reST style.
+This is a REST style.
 
 :param param1: this is a first param
 :param param2: this is a second param
@@ -64,7 +64,7 @@ This is a reST style.
 """
 ```
 * Javascript : [JSDoc](https://github.com/shri/JSDoc-Style-Guide)
-```
+```php
 /**
  * Takes 2 numbers and returns their sum.
  * @param   {number} a the first number
