@@ -1,0 +1,73 @@
+Afin d'offrir des plugins de qualité, chacun doit répondre aux critères suivants
+
+## Documentation
+### Le fichier README.md
+Situé à la racine du projet, il doit contenir : 
+* L'icône d'état du build travis de la version release
+* L'icône du plugin
+* Une présentation courte du plugin
+* Une capture d'écran du plugin
+* Un lien vers le changelog
+* Un lien vers la documentation
+
+### Documentation générale
+Elle doit se trouver dans le répertoire docs/fr_FR/index.md et présenter plus en détails les fonctionnalités du plugin.
+
+### Changelog
+Il doit se trouver dans le répertoire docs/fr_FR/changelog.md et indiquer les fonctionnalités ajoutées à change changement de version
+
+## Icône du plugin
+La création de l'icône doit suivre les indications sur cette [page du Wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/07-Cr%C3%A9ation-d'une-icone-plugin)
+
+## Gestion du code
+Le code source doit être présent sur GitHub. Si possible, il doit suivre la norme Git Flow.
+Au minimum, chaque projet doit posséder 2 branches.
+* develop : Modifications en cours
+* master : Release du plugin
+
+## Qualité du code
+### Documentation
+La documentation du code permet à n'importe qui de comprendre le fonctionnement. Le suivi d'une norme permet aux IDE de rendre visible ces commentaires pour comprendre les paramètres d'une fonction sans avoir à se déplacer dans le fichier correspondant.
+En fonction des languages utilisés, ils doivent respecter les normes suivantes : 
+* PHP : [PHPDoc](https://github.com/phpDocumentor/fig-standards/blob/master/proposed/phpdoc.md)
+```
+/**
+ * This is a Summary.
+ *
+ * @see Markdown
+ *
+ * @param int        $parameter1 A parameter description.
+ * @param \Exception $parameter2 Another parameter description.
+ *
+ * @\Doctrine\Orm\Mapper\Entity()
+ *
+ * @return string
+ */
+function test($parameter1, $parameter2)
+{
+}
+```
+* Python : [PEP-0287](https://www.python.org/dev/peps/pep-0287/) propose [reStructuredText](http://www.sphinx-doc.org/en/stable/domains.html#info-field-lists)
+```
+"""
+This is a reST style.
+
+:param param1: this is a first param
+:param param2: this is a second param
+:returns: this is a description of what is returned
+:raises keyError: raises an exception
+"""
+```
+* Javascript : [JSDoc](https://github.com/shri/JSDoc-Style-Guide)
+```
+/**
+ * Takes 2 numbers and returns their sum.
+ * @param   {number} a the first number
+ * @param   {number} b the second number
+ *
+ * @returns {number} the sum of a and b
+ */
+function addNumbers(a, b) {
+  return a + b;
+}
+```
