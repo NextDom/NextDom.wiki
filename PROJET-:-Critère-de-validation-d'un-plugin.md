@@ -1,5 +1,10 @@
 Afin d'offrir des plugins de qualité, chacun doit répondre aux critères suivants
 
+## Nom des plugins
+Tous les plugins doivent commencer par une majuscule. Si plusieurs mots se suivent, ils doivent être collés et avoir tous une majuscule.
+Le répertoire du plugin commence par **plugin-**
+_Exemple : plugin-GoodIdea_
+
 ## Documentation
 ### Le fichier README.md
 Situé à la racine du projet, il doit contenir : 
@@ -71,3 +76,7 @@ function addNumbers(a, b) {
   return a + b;
 }
 ```
+
+## Tests du code
+Travis sera utilisé pour la vérification automatique du code.
+Chaque plugin devra au minimum couvrir les parties critiques de son code avec des tests unitaires.
