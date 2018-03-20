@@ -48,7 +48,7 @@ En fonction des languages utilisés, ils doivent respecter les normes suivantes 
  *
  * @return string
  */
-function test($parameter1, $parameter2)
+function test($parameter1,\Exception $parameter2)
 {
 }
 ```
