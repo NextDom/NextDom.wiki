@@ -12,14 +12,12 @@ Situé à la racine du projet, il doit contenir :
 * L'icône du plugin
 * Une présentation courte du plugin
 * Une capture d'écran du plugin
-* Un lien vers le changelog
-* Un lien vers la documentation
+* Des liens vers le documentation, presentaion, configuration, FAQ, changelog
 
 ### Documentation générale
-Elle doit se trouver dans le répertoire docs/fr_FR/index.md et présenter plus en détails les fonctionnalités du plugin.
+Elle doit se trouver dans le répertoire docs/fr_FR et présenter plus en détails les fonctionnalités du plugin.
 
-### Changelog
-Il doit se trouver dans le répertoire docs/fr_FR/changelog.md et indiquer les fonctionnalités ajoutées à change changement de version
+[Explication détaillé de la documentation d'un plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
 
 ## Icône du plugin
 La création de l'icône doit suivre les indications sur cette [page du Wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/07-Cr%C3%A9ation-d'une-icone-plugin)
