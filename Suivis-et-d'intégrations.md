@@ -16,6 +16,6 @@ Pour un badge Gitter : [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.
 [![Join the chat at https://gitter.im/{ORG-or-USERNAME}/{REPO-NAME}](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Jeedom-Plugins-Extra/plugin-SNMP/?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 Pour un badge de don : 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.me/slobberbone)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.me/slobberbone) --> `[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.me/<account>)`
 
 Pour un badge Doc ok : [![Read the Docs](https://img.shields.io/readthedocs/pip.svg)]()[![Read the Docs](https://img.shields.io/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra.github.io.svg)]() --> `[![Read the Docs](https://img.shields.io/readthedocs/pip.svg)]()[![Read the Docs](https://img.shields.io/Jeedom-Plugins-Extra/plugin-xxx.svg)]()`
