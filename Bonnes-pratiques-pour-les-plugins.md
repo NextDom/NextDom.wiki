@@ -103,7 +103,9 @@ if( isset($_GET['foo'] && !empty($_GET['foo'])) {
 }
 
 ```
-### Extrais de la Doc de PHP
+# Fin de fichier en PHP
+
+### Extrait de la Doc de PHP
 > Si un fichier est purement du code PHP, il est préférable de ne pas placer la balise de fermeture à la fin du fichier. Ceci permet d'éviter d'oublier un espace ou une nouvelle ligne après la balise de fermeture de PHP, ce qui causerait des effets non voulus car PHP commencera à afficher la sortie, ce qui n'est souvent pas ce qui est désiré. 
 
 ## Les test unitaires
