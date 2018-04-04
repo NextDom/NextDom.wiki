@@ -13,10 +13,10 @@ Vous trouverez ici tous les logiciels, outils et plugins github essentiels pour 
 * Description : Editeur de texte
 
 * Liens : [Atom](https://atom.io/)
-        Pour installer un plugin : 
-        > (Windows) File → Settings → Install → Rechercher editorconfig
-        >
-        > (Mac) Atom → Preferences → Install → Rechercher editorconfig
+        Pour installer un plugin :  
+        (Windows) File → Settings → Install → Rechercher editorconfig  
+        (Mac) Atom → Preferences → Install → Rechercher editorconfig  
+
 * Plugins à installer : 
     * [EditorConfig](http://editorconfig.org/)
 
