@@ -82,7 +82,7 @@ Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de HTM
 # Mauvaises pratiques
 
 Est considéré comme une mauvaise pratique fréquament observée, l'affectation dans une condition.
-** ```php
+```php
 <?php
 
 if ($foo = 'bar') {
