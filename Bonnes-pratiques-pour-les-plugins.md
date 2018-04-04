@@ -77,8 +77,18 @@ Les fichiers sont nommés comme les classes c’est-à-dire avec la première le
 
 >  D’une manière générale, un fichier PHP ne contiens qu’une seule classe. Il faut créer autant de fichiers que de classes. C'est un principe de séparation des responsabilités.
 # **/!\ Fin de fichier php**
-Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de html), il ne faut pas mettre de balise fermante PHP ?> . [Il y a un risque qu'une entête HTML sont générée pouvant entrainer l’arrêt de l’exécution du code.](http://php.net/manual/fr/language.basic-syntax.phptags.php).
+Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de HTML), il ne faut pas mettre de balise fermante PHP ?> . [Il y a un risque qu'une entête HTML sont générée pouvant entrainer l’arrêt de l’exécution du code.](http://php.net/manual/fr/language.basic-syntax.phptags.php).
 
+# Mauvaises pratiques
+
+Est considéré comme une mauvaise pratique fréquament observée, l'affectation dans une condition.
+** ```php
+<?php
+
+if ($foo = 'bar') {
+    // some one
+}
+```
 # La sécurité
 Même si c'est évident, il est toujours bon de rappeler qu'il ne faut pas accéder aux superglobales ($_POST, $_GET, $_PUT, ...) directement. C'est d'autant plus vrai, si vous affichez la chaine de caractères récupérée sans traitements.
 La façon la plus simple est d'utiliser la fonction htmlspecialchar().
