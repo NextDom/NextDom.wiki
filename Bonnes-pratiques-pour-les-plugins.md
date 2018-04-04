@@ -82,6 +82,7 @@ Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de HTM
 # Mauvaises pratiques
 
 Est considéré comme une mauvaise pratique fréquemment observée, l'affectation dans une condition.
+### Exemple de ce qu'il ne faut pas faire
 ```php
 <?php
 
