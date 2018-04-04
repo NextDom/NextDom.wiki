@@ -81,7 +81,7 @@ Si un fichier se termine par du code PHP et ne comporte rien ensuite (pas de HTM
 
 # Mauvaises pratiques
 
-Est considéré comme une mauvaise pratique fréquament observée, l'affectation dans une condition.
+Est considéré comme une mauvaise pratique fréquemment observée, l'affectation dans une condition.
 ```php
 <?php
 
@@ -109,6 +109,5 @@ if( isset($_GET['foo'] && !empty($_GET['foo'])) {
 Les tests unitaires sont optionnels, cependant si ils existent, ils doivent être créé avec [PhpUnit](https://phpunit.de/) 
 
 *C'est une entorse au PSR-2 due à la compatibilité avec le Jeedom Core
-
 
 Work in progress...
