@@ -86,7 +86,7 @@ Est considéré comme une mauvaise pratique fréquemment observée, l'affectatio
 ```php
 <?php
 
-if ($foo = 'bar') {
+if ($line = $file->getLine()) {
     // some one
 }
 ```
