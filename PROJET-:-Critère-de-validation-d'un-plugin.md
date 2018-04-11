@@ -8,14 +8,26 @@ _Exemple : plugin-GoodIdea_
 ## Documentation
 ### Le fichier README.md
 Situé à la racine du projet, il doit contenir : 
-* L'icône d'état du build travis de la version release
+* L'icône d'état du build travis de la branche master
+* La couverture du code de la branche master
+* L'icône d'état du build travis de la branche develop
+* La couverture du code de la branche develop
 * L'icône du plugin
-* Une présentation courte du plugin
+* Une courte présentation du plugin
 * Une capture d'écran du plugin
-* Des liens vers le documentation, presentaion, configuration, FAQ, changelog
+* Des liens vers le documentation générale, configuration, FAQ, changelog
 
 ### Documentation générale
 Elle doit se trouver dans le répertoire docs/fr_FR et présenter plus en détails les fonctionnalités du plugin.
+
+### Configuration
+Ce document doit contenir les informations sur les options de configuration du plugin
+
+### Changelog
+Ce document doit présenter les évolutions du plugin au court des version
+
+### FAQ
+Si nécessaire, ce document doit permettre de répondre aux questions récurrentes des utilisateurs
 
 [Explication détaillé de la documentation d'un plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
 
@@ -53,7 +65,7 @@ function test($parameter1,\Exception $parameter2)
 * Python : [PEP-0287](https://www.python.org/dev/peps/pep-0287/) propose [reStructuredText](http://www.sphinx-doc.org/en/stable/domains.html#info-field-lists)
 ```python
 """
-This is a REST style.
+This is a reST style.
 
 :param param1: this is a first param
 :param param2: this is a second param
@@ -78,3 +90,4 @@ function addNumbers(a, b) {
 ## Tests du code
 Travis sera utilisé pour la vérification automatique du code.
 Chaque plugin devra au minimum couvrir les parties critiques de son code avec des tests unitaires.
+[Documentation pour l'implémentation de Travis](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Tester-un-plugin-avec-travis-ci)
