@@ -29,6 +29,15 @@ Ce document doit présenter les évolutions du plugin au court des version
 ### FAQ
 Si nécessaire, ce document doit permettre de répondre aux questions récurrentes des utilisateurs
 
+### index.md
+Inclut l'ensemble des fichiers précédents.
+Exemple : 
+```
+{% include_relative presentation.md %}
+{% include_relative configuration.md %}
+{% include_relative changelog.md %}
+````
+
 [Explication détaillé de la documentation d'un plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
 
 ## Icône du plugin
