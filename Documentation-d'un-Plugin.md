@@ -4,6 +4,8 @@ La documentation d'un plugin doit être dans le repertoire `/docs` du plugin.
 
 Celui-ci est composé, a minima, des sous répertoires et fichiers suivants:
 
+`_layouts` : layout de la documentation (ie entete,marque page,..)
+
 `fr_FR`: c'est ici que vous faites votre documentation dans un fichier `index.md` (format markdown) et dans un fichier `changelog.md`, les notes de versions.
 
 `images` : les images, screenshot que vous voulez ajouter à vos fichiers markdown (ie index et changelog)
