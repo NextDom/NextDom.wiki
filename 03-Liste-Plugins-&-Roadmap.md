@@ -167,6 +167,44 @@ Plugin permettant la gestion des cartes ipx800v2
 * 100%
 
 ***
+
+## [plugin-wes](https://github.com/Jeedom-Plugins-Extra/plugin-wes)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-wes/blob/master/plugin_info/wes_icon.png" align="right" width="100">
+
+Plugin permettant de piloter les cartes WES
+
+**Auteur(s)** : 
+
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-wes/issues)
+* 100%
+
+***
+
+## [plugin-ping](https://github.com/Jeedom-Plugins-Extra/plugin-ping)
+
+<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ping/blob/master/plugin_info/ping_icon.png" align="right" width="100">
+
+Plugin permettant de faire du ping, des requêtes arp ou du test de port
+
+**Auteur(s)** : 
+
+* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
+
+**Contributeur(s) actif(s)** : 
+
+**Roadmap / Avancement** :
+
+* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ping/issues)
+* 100%
+
+***
 ## [plugin-ftpd](https://github.com/Jeedom-Plugins-Extra/plugin-ftpd)
 
 <img src="https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/plugin_info/ftpd_icon.png" align="right" width="100">
@@ -219,25 +257,6 @@ Plugin permettant de piloter un robot tondeuse husqvarna
 **Roadmap / Avancement** :
 
 * [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-husqvarna/issues)
-* 100%
-
-***
-
-## [plugin-wes](https://github.com/Jeedom-Plugins-Extra/plugin-wes)
-
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-wes/blob/master/plugin_info/wes_icon.png" align="right" width="100">
-
-Plugin permettant de piloter les cartes WES
-
-**Auteur(s)** : 
-
-* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
-
-**Contributeur(s) actif(s)** : 
-
-**Roadmap / Avancement** :
-
-* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-wes/issues)
 * 100%
 
 ***
@@ -352,25 +371,6 @@ Plugin permettant de gérer des ozw672 Siemens pour piloter des pompes à chaleu
 **Roadmap / Avancement** :
 
 * [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ozw672/issues)
-* 100%
-
-***
-
-## [plugin-ping](https://github.com/Jeedom-Plugins-Extra/plugin-ping)
-
-<img src="https://github.com/Jeedom-Plugins-Extra/plugin-ping/blob/master/plugin_info/ping_icon.png" align="right" width="100">
-
-Plugin permettant de faire du ping, des requêtes arp ou du test de port
-
-**Auteur(s)** : 
-
-* [guenneguezt](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)
-
-**Contributeur(s) actif(s)** : 
-
-**Roadmap / Avancement** :
-
-* [Futures releases](https://github.com/Jeedom-Plugins-Extra/plugin-ping/issues)
 * 100%
 
 ***
