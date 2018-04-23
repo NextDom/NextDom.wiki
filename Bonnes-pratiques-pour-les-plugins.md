@@ -28,7 +28,7 @@ class ClassName
 }
 ```
 ### Les attributs d'une class
-Les attributs sont nommés en **camelCase**, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. Si il existe des getter/setter pour ces attributs, les setters doivent renvoyer $this. R**envoyer $this** permet de chainer les setters.
+Les attributs sont nommés en **camelCase**, c'est à dire que la première lettre est en minuscule. Il n’y a pas de underscore ou de tiret bas dans le nom. Si il existe des getter/setter pour ces attributs, les setters doivent renvoyer $this. **Renvoyer $this** permet de chainer les setters.
 ### Exemple :
 ```php
 <?php
@@ -69,7 +69,7 @@ Actuellement (01/2018), seul le **namespace global** (le slash \) est utilisé p
 $data =  new \DateTime();
 ```
 ## Les comparaisons à null ou à un booléen
-Toues les comparaisons à null ou à un booléen **doivent** être comparées strictement. La comparaison stricte optimise l'exécution du code.
+Toutes les comparaisons à null ou à un booléen **doivent** être comparées strictement. La comparaison stricte optimise l'exécution du code.
 > Avec les booléens et null, seule la comparaison stricte (avec === ) devrait être utilisée pour réduire les risques de bugs et améliorer les performances.
 
 ## Fichiers de class PHP
