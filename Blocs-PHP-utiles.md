@@ -125,6 +125,15 @@ ou
 
 `$scenario->setData("test", $value);`
 
+## **Créer un objet et stocker une donnée**
+```
+$objDeLaMortQuiTue = new PluginId();
+$objDeLaMortQuiTue->setName('test');
+$objDeLaMortQuiTue->setEqType_name('PluginId');
+$objDeLaMortQuiTue->setConfiguration('un_cle', 'une_valeur');
+$objDeLaMortQuiTue->save();
+```
+
 ## **Pour aller plus loin**
 variable dans variable
 https://www.jeedom.com/forum/viewtopic.php?f=27&t=19351&p=347602#p347602
