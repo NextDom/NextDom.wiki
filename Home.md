@@ -6,7 +6,7 @@ Un menu sur votre droite liste les pages du Wiki disponible ->
 Nous sommes un regroupement de développeurs, passionnés, adeptes de la solution Open Source de domotique Jeedom réalisé par une [équipe géniale](https://www.jeedom.com/site/fr/index.html#Une%20%C3%A9quipe%20dynamique%20%C3%A0%20votre%20service) !
 Nous n'avons aucun lien commercial ou autre avec [Jeedom SAS](https://www.jeedom.com/site/fr/), hormis la volonté de faire grandir la solution.
 
-Pour plus de détails le mieux est de jeter un coup d’œil à la page [suivante](https://github.com/Jeedom-Plugins-Extra/NextDom/wiki/01-Organisation-g%C3%A9n%C3%A9rale-de-Jeedom-Plugins-Extra).
+Pour plus de détails le mieux est de jeter un coup d’œil à la page [suivante](https://github.com/NextDom/NextDom/wiki/01-Organisation-g%C3%A9n%C3%A9rale-de-Jeedom-Plugins-Extra).
 
 Voici les membres la team : https://github.com/orgs/NextDom/teams/jeedom-plugins-extra-team
 
