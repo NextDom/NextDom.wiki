@@ -2,7 +2,7 @@ Bienvenue dans le Wiki de Jeedom-Plugins-Extra !
 
 Vous trouverez dans cette communauté des développeurs indépendante de la société Jeedom.
 
-Nous avons eu l'idée à plusieurs développeurs de créer une organisation sur Github nommée Jeedom-Plugins-Extra : https://github.com/Jeedom-Plugins-Extra
+Nous avons eu l'idée à plusieurs développeurs de créer une organisation sur Github nommée NextDom : https://github.com/NextDom
 
 Le but est simple, tenter de mieux nous organiser dans la gestion des versions, des corrections et surtout des suivis des évolutions impactantes lors de MAJ Jeedom. Avec cette organisation nous souhaitons garder le fait que untel développe tel plugin mais renforcer le coté projet Open Source en permettant aux autres dev de participer, corriger, etc ...
 Ca permettra aussi à une équipe de développeur de prendre le relais lorsque l'auteur principal est indisponible car cela peut nous arriver vu que ce sont des projets réalisés sur notre temps libre.
@@ -21,12 +21,12 @@ Si vous ajoutez un plugin, il faut donner les droits d'écriture au groupe déve
 
 Les demandes d'évolution sur les plugins sont à mettre dans les issue de chaque dépot et seront validé par le référent du plugin.
 
-Dans les [issues](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/issues), vous pourrez poster vos idées d'amélioration. Attention à affecter à un projet.
+Dans les [issues](https://github.com/NextDom/NextDom/issues), vous pourrez poster vos idées d'amélioration. Attention à affecter à un projet.
 
-Les différents plugins gérés par l'équipe sont accessible [ici](https://github.com/Jeedom-Plugins-Extra)
+Les différents plugins gérés par l'équipe sont accessible [ici](https://github.com/NextDom)
 
-L'équipe est actuellement composé de [membres suivants](https://github.com/orgs/Jeedom-Plugins-Extra/people)
+L'équipe est actuellement composé de [membres suivants](https://github.com/orgs/NextDom/people)
 
-[Retrouvez différent conseil ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki)
+[Retrouvez différent conseil ici](https://github.com/Jeedom-Plugins-Extra/NextDom/wiki)
 
 Bonne lecture
