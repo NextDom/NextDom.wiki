@@ -1,4 +1,4 @@
-Bienvenue dans le Wiki de Jeedom-Plugins-Extra !
+Bienvenue dans le Wiki de NextDom !
 
 Vous trouverez dans cette communauté des développeurs indépendante de la société Jeedom.
 
