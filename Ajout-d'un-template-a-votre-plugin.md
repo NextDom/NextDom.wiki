@@ -1,5 +1,5 @@
 # 1 - Arborescence
-Les fichiers template se situe dans les repertoires suivants:
+Les fichiers template se situent dans les repertoires suivants:
 - ```/core/template/dashboard ``` pour le template du dashboard version ordi
 - ```/core/template/mobile ``` pour le template du dashboard version smartphone
 
