@@ -72,6 +72,11 @@ $data =  new \DateTime();
 Toutes les comparaisons à null ou à un booléen **doivent** être comparées strictement. La comparaison stricte optimise l'exécution du code.
 > Avec les booléens et null, seule la comparaison stricte (avec === ) devrait être utilisée pour réduire les risques de bugs et améliorer les performances.
 
+## Gestion des chaines de caractères en UTF-8
+
+Les opérations basiques sur les chaînes de caractères comme la concaténation ou l’affectation de chaînes à des variables ne demandent rien de particulier en ce qui concerne l’UTF-8. En revanche, la plupart des fonctions manipulant les chaînes comme strpos() et strlen() ont besoin d’une attention particulière. Ces fonctions ont en effet souvent leur contre-partie mb_ comme mb_strpos() et mbstrlen(). Ces fonctions mb proviennent de l’extension pour les chaînes de caractères multi-octets et ont été conçus spécialement pour les chaînes Unicode.
+
+Vous devez utiliser les fonctions mb_* à chaque fois que vous manipulez une chaîne de caractère Unicode. Par exemple, si vous utilisez substr() sur une chaîne UTF-8, il y a de forte chance pour que le résultat contienne des caractères à moitié tronqués. La fonction correcte dans ce genre de cas serait d’utiliser mb_substr().
 ## Fichiers de class PHP
 Les fichiers sont nommés comme les classes c’est-à-dire avec la première lettre en majuscule avec .class.php comme extension*. 
 
