@@ -10,7 +10,7 @@ Pour l'accès, donner les droits au groupe "Developer Senior", en suivant les ex
 
 Une fois terminé, le dépot est basculé et la référence devient celui de la communauté Nextdom.
 
-[[Créer un forum sur le forum Nexdom.|Forum]]
+Créer un forum sur le forum Nexdom.
 * Titre : Plugin XXX
 * Description : Forum relatif au plugin XXX. https://github.com/NextDom/plugin-XXX
 * Jeton forum : Idem que le dépôt (plugin-XXX).
@@ -22,10 +22,12 @@ Créer un topic "Présentation" sous la forme :
 > 
 > Il y a pas mal de doc sur :
 > 
-> Documentation : https://nextdom.github.io/plugin-XXX/fr_FR/ 
+> Documentation : https://nextdom.github.io/plugin-XXX/fr_FR/
 > 
-> Change Log : https://nextdom.github.io/plugin-XXX/fr_FR/changelog 
+> Change Log : https://nextdom.github.io/plugin-XXX/fr_FR/changelog
 > 
-> Evolution/Incident : https://github.com/NextDom/plugin-XXX/issues 
+> Evolution/Incident : https://github.com/NextDom/plugin-XXX/issues
+>
+> Les informations majeures de ce plugin seront publier dans ce topic donc s'y abonner pour suivre les évolutions.
 
 [Plus d'aide sur github]( https://www.grafikart.fr/formations/git/git-flow)
