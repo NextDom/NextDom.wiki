@@ -6,9 +6,26 @@ Une fois que vous êtes accepté, il faut aller dans l'onglet "Settings" sur vot
 
 Pour valider, il faut saisir le nom du depot. Dans New owner's, renseigner "Jeedom-Plugins-Extra" valider.
 
-Pour l'accès, donner les droits au groupe "Developer Senior", en suivant les explications concernant les équipes et les droits associés dans ce [wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Gestion-des-droits-et-des-%C3%A9quipes-au-sein-de-l'organisation#a-un-membre-qui-transf%C3%A8re-un-projet)
+Pour l'accès, donner les droits au groupe "Developer Senior", en suivant les explications concernant les équipes et les droits associés dans ce [wiki](https://github.com/Nextdom/NextdomJeedom-Plugins-Extra/wiki/Gestion-des-droits-et-des-%C3%A9quipes-au-sein-de-l'organisation#a-un-membre-qui-transf%C3%A8re-un-projet)
 
-Une fois terminé, le dépot est basculé et la référence devient celui de la communauté Jeedom-Plugins-Extra
-.
+Une fois terminé, le dépot est basculé et la référence devient celui de la communauté Nextdom.
+
+Créer un forum sur le forum Nexdom.
+* Titre : Plugin XXX
+* Description : Forum relatif au plugin XXX. https://github.com/NextDom/plugin-XXX
+* Jeton forum : Idem que le dépôt (plugin-XXX).
+
+Créer un topic "Présentation" sous la forme :
+> Plugin permettant ...
+> 
+> Si vous avez des remarques n'hésitez pas.
+> 
+> Il y a pas mal de doc sur :
+> 
+> Documentation : https://nextdom.github.io/plugin-XXX/fr_FR/ 
+> 
+> Change Log : https://nextdom.github.io/plugin-XXX/fr_FR/changelog 
+> 
+> Evolution/Incident : https://github.com/NextDom/plugin-XXX/issues 
 
 [Plus d'aide sur github]( https://www.grafikart.fr/formations/git/git-flow)
