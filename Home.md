@@ -8,7 +8,7 @@ Nous n'avons aucun lien commercial ou autre avec [Jeedom SAS](https://www.jeedom
 
 Pour plus de détails le mieux est de jeter un coup d’œil à la page [suivante](https://github.com/NextDom/NextDom/wiki/01-Organisation-g%C3%A9n%C3%A9rale-de-la-Team).
 
-Voici les membres la team : https://github.com/orgs/NextDom/teams/NextDom
+Voici les membres la team : https://github.com/orgs/NextDom/people
 
 # L'objectif ?
 L'objectif est simple et clair : Jeedom est un projet open source sous [Licence GPL v2](https://github.com/jeedom/core/blob/beta/LICENSE) de se fait, la licence s'applique à l'ensemble des plugins, widget, script etc ...
