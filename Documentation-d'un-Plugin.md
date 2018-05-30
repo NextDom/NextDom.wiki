@@ -20,8 +20,8 @@ Celui-ci est composé, a minima, des sous répertoires et fichiers suivants:
 
 Pour indiquer à Jeedom le chemin de la documentation, il faut insérer dans le fichier `/plugin_info/info.json` les lignes suivantes:  
 
-`"changelog" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/changelog"`  
-`"documentation" : "https://jeedom.github.io/plugin-<id du plugin>/#language#/"`
+`"changelog" : "https://NextDom.github.io/plugin-<id du plugin>/#language#/changelog"`  
+`"documentation" : "https://NextDom.github.io/plugin-<id du plugin>/#language#/"`
 
 Des repertoires tel que `es_ES`, `en_US`,... seront créé automatiquement lors du passage du robot de traduction.
 
@@ -43,7 +43,6 @@ En conclusion, la documentation est dans le repertoire `/docs/fr_FR` dans des fi
 
 ## Activer les pages pour votre repo
 ### Allez dans les settings de votre repo
-![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/setting.PNG?raw=true)
 
 ### Allez tout en bas jusqu’à la section "Pages Github"
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/githubpages.PNG?raw=true)
@@ -57,7 +56,7 @@ Nb: Il faut que le repertoire docs soit deja créé avant d'activer les pages gi
 ## Installer les pages dans votre repo
 **Attention: La derniere version a utiliser pour la doc est dans la branche dev - 13MAR2018**
 ### Si vous mettez à jour votre plugin
-Dans le plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template), récupérez les fichiers suivants dans le répertoire `/docs` et copiez les dans les repertoires docs de votre repo.
+Dans le plugin-template de la team [ici](https://github.com/NextDom/plugin-template), récupérez les fichiers suivants dans le répertoire `/docs` et copiez les dans les repertoires docs de votre repo.
 - index.html
 - config.yml
 - 404.html
@@ -77,7 +76,7 @@ Il faut modifier les fichiers suivants, ils sont pre-rempli avec un template exp
 
 ### Si vous installez les docs pour la 1ere fois
 
-Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Jeedom-Plugins-Extra/plugin-template) dans votre repo et modifier les fichiers `.md` du repertoire `/docs/fr_FR` sauf index.md 
+Copier tout le repertoire docs du plugin-template de la team [ici](https://github.com/Next/plugin-template) dans votre repo et modifier les fichiers `.md` du repertoire `/docs/fr_FR` sauf index.md 
 
 rendu:
 ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/docPlugin.png?raw=true)
