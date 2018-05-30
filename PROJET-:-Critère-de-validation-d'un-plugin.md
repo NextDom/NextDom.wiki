@@ -38,10 +38,10 @@ Exemple :
 {% include_relative changelog.md %}
 ````
 
-[Explication détaillé de la documentation d'un plugin](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Documentation-d'un-Plugin)
+[Explication détaillé de la documentation d'un plugin](https://github.com/NextDom/NextDom/wiki/Documentation-d'un-Plugin)
 
 ## Icône du plugin
-La création de l'icône doit suivre les indications sur cette [page du Wiki](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/07-Cr%C3%A9ation-d'une-icone-plugin)
+La création de l'icône doit suivre les indications sur cette [page du Wiki](https://github.com/NextDom/NextDom/wiki/07-Cr%C3%A9ation-d'une-icone-plugin)
 
 ## Gestion du code
 Le code source doit être présent sur GitHub. Si possible, il doit suivre la norme Git Flow.
@@ -99,4 +99,4 @@ function addNumbers(a, b) {
 ## Tests du code
 Travis sera utilisé pour la vérification automatique du code.
 Chaque plugin devra au minimum couvrir les parties critiques de son code avec des tests unitaires.
-[Documentation pour l'implémentation de Travis](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/Tester-un-plugin-avec-travis-ci)
+[Documentation pour l'implémentation de Travis](https://github.com/NextDom/NextDom/wiki/Tester-un-plugin-avec-travis-ci)
