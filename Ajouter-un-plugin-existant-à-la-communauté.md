@@ -1,4 +1,4 @@
-Pour rapatrier un plugin c'est dans le github de la communauté Jeedom-Plugins-Extra, il faut tout d'abord avoir été accepté par celle-ci ;-)
+Pour rapatrier un plugin c'est dans le github de la communauté NextDom, il faut tout d'abord avoir été accepté par celle-ci ;-)
 
 Il faut tout d'abord renommer votre dépot en plugin-<id_du_plugin_en_minuscule_tout_attaché_avec_majuscule_aux_mots>.
 
