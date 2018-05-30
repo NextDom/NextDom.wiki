@@ -10,7 +10,7 @@ Pour l'accès, donner les droits au groupe "Developer Senior", en suivant les ex
 
 Une fois terminé, le dépot est basculé et la référence devient celui de la communauté Nextdom.
 
-Créer un forum sur le forum Nexdom.
+Demander la création d'un forum sur le forum Nexdom en créant une [issue en précisant le plugin](https://github.com/NextDom/NextDom/issues/new).
 * Titre : Plugin XXX
 * Description : Forum relatif au plugin XXX. https://github.com/NextDom/plugin-XXX
 * Jeton forum : Idem que le dépôt (plugin-XXX).
