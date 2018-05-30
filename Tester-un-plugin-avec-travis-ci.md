@@ -10,7 +10,7 @@ Dans le github du plugin:
 # 2 - Activer le service sur travis-ci
 
 Il faut aller à l'adresse suivante et cliquer sur activer travis-ci
-https://travis-ci.org/Jeedom-Plugins-Extra/plugin-NomDuPlugin
+https://travis-ci.org/NextDom/plugin-NomDuPlugin
 
 # 3 - Creer un  .travis.yml
 
@@ -43,7 +43,7 @@ matrix:
       python: 2.7
 ....
 ```
-Lors de chaque commit un build est lancé sur [https://travis-ci.org/Jeedom-Plugins-Extra/](https://travis-ci.org/Jeedom-Plugins-Extra/)
+Lors de chaque commit un build est lancé sur [https://travis-ci.org/NextDom/](https://travis-ci.org/NextDom/)
 
 Il faut maintenant lancer les tests et donc remplacer le paragraphe `script` par la commande de test ainsi que la commande vérifiant si les tests sont bons. Cette commande doit rendre 0 si tout est ok.
 
