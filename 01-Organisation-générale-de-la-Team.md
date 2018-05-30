@@ -27,6 +27,6 @@ Les différents plugins gérés par l'équipe sont accessible [ici](https://gith
 
 L'équipe est actuellement composé de [membres suivants](https://github.com/orgs/NextDom/people)
 
-[Retrouvez différent conseil ici](https://github.com/Jeedom-Plugins-Extra/NextDom/wiki)
+[Retrouvez différent conseil ici](https://github.com/NextDom/NextDom/wiki)
 
 Bonne lecture
