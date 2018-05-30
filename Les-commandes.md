@@ -8,7 +8,7 @@
 
 Exemple :
 
-[Déclaration de la commande](https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/core/class/ftpd.class.php#L497)
+[Déclaration de la commande](https://github.com/NextDom/plugin-ftpd/blob/master/core/class/ftpd.class.php#L497)
 
 * Méthode complexe : utiliser les templates :
 
@@ -18,9 +18,9 @@ Exemple :
 
 Exemple :
 
-[Déclaration de la commande](https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/core/class/ftpd.class.php#L381)
+[Déclaration de la commande](https://github.com/NextDom/plugin-ftpd/blob/master/core/class/ftpd.class.php#L381)
 
-[Exemple de template](https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/core/template/dashboard/cmd.info.string.lastfilename.html)
+[Exemple de template](https://github.com/NextDom/plugin-ftpd/blob/master/core/template/dashboard/cmd.info.string.lastfilename.html)
 
 * l'application mobile il faut utiliser :
 
@@ -28,7 +28,7 @@ Exemple :
 
 Exemple :
 
-[Déclaration de la commande](https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/core/class/ftpd.class.php#L512)
+[Déclaration de la commande](https://github.com/NextDom/plugin-ftpd/blob/master/core/class/ftpd.class.php#L512)
 
 [Liste des types génériques](https://jeedom.github.io/plugin-mobile/fr_FR/#tocAnchor-1-6-1)
 
@@ -75,4 +75,4 @@ Cela évite de supprimer les customisations faites par les utilisateurs.
 L’intérêt de cette méthode est de gérer des améliorations de paramétrage de commande sans pour autant supprimer ce que les utilisateurs auraient fait.
 
 Exemple :
-[Modification de caractéristique](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800/blob/master/core/class/ipx800.class.php#L229)
+[Modification de caractéristique](https://github.com/NextDom/plugin-ipx800/blob/master/core/class/ipx800.class.php#L229)
