@@ -16,7 +16,7 @@ Ajouté à [NextDom Team](https://github.com/orgs/NextDom/teams).
 Ajouté à [Developers Team](https://github.com/orgs/NextDom/teams/developers).
 #### Il a accès :
 * en lecture à l'ensemble des projets de l'organisation.
-* en écriture au projet Jeedom-Plugins-Extra afin de participer au Wiki, Issues, Dashborad Deveoper, etc ...
+* en écriture au projet NextDom afin de participer au Wiki, Issues, Dashborad Deveoper, etc ...
 * en écriture au projet plugin-template
 * en admin sur son projet
 #### Il est apte à : 
