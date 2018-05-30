@@ -1,10 +1,10 @@
-Bienvenue sur l'arbre généalogique de la Team Jeedom-Plugins-Extra :)
+Bienvenue sur l'arbre généalogique de la Team NextDom :)
 
-|[<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71)<br><b>cyrilphoenix71</b>|[<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)<br><b>guenneguezt</b>|[<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee)<br><b>byackee</b>|[<img src="https://avatars2.githubusercontent.com/u/13416516?s=400&u=a50ff5f3ddd1a0d48a6f31f2a014af98715dbafd&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35)<br><b>ticed35</b>|[<img src="https://avatars3.githubusercontent.com/u/522809?s=460&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#danonekid)<br><b>DanoneKiD</b>|[<img src="https://avatars2.githubusercontent.com/u/21956866?s=460&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#damien916)<br><b>damien916</b>|
+|[<img src="https://avatars2.githubusercontent.com/u/18350629?s=460&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#cyrilphoenix71)<br><b>cyrilphoenix71</b>|[<img src="https://avatars0.githubusercontent.com/u/2076674?s=400&u=4698703cb2e554080ea6ebba148afb023672871e&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#guenneguezt)<br><b>guenneguezt</b>|[<img src="https://avatars3.githubusercontent.com/u/4707496?s=400&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#byackee)<br><b>byackee</b>|[<img src="https://avatars2.githubusercontent.com/u/13416516?s=400&u=a50ff5f3ddd1a0d48a6f31f2a014af98715dbafd&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ticed35)<br><b>ticed35</b>|[<img src="https://avatars3.githubusercontent.com/u/522809?s=460&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#danonekid)<br><b>DanoneKiD</b>|[<img src="https://avatars2.githubusercontent.com/u/21956866?s=460&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#damien916)<br><b>damien916</b>|
 |:---:|:---:|:---:|:---:|:---:|:---:|
-|[<img src="https://avatars2.githubusercontent.com/u/12999602?s=460&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54)<br><b>virux54</b>|[<img src="https://avatars1.githubusercontent.com/u/3833875?s=40&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone)<br><b>slobberbone</b>|[<img src="https://avatars1.githubusercontent.com/u/24492813?s=460&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#totoff974)<br><b>totoff974</b>|[<img src="https://avatars2.githubusercontent.com/u/26468734?s=400&u=15df2f4964c9e1cfebbd10e18c70313bf3a815de&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#jmz84)<br><b>jmz84<b>|[<img src="https://avatars2.githubusercontent.com/u/22872207?s=400&v=4" width="50" height="50" />](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#rjullien)<br><b>rjullien</b>|[<img src="https://avatars1.githubusercontent.com/u/15526508?s=400&v=4" width="50" height="50"/>](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ethal)<br><b>Ethal</b>|  |  |  |  |  |
+|[<img src="https://avatars2.githubusercontent.com/u/12999602?s=460&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#virux54)<br><b>virux54</b>|[<img src="https://avatars1.githubusercontent.com/u/3833875?s=40&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#slobberbone)<br><b>slobberbone</b>|[<img src="https://avatars1.githubusercontent.com/u/24492813?s=460&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#totoff974)<br><b>totoff974</b>|[<img src="https://avatars2.githubusercontent.com/u/26468734?s=400&u=15df2f4964c9e1cfebbd10e18c70313bf3a815de&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#jmz84)<br><b>jmz84<b>|[<img src="https://avatars2.githubusercontent.com/u/22872207?s=400&v=4" width="50" height="50" />](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#rjullien)<br><b>rjullien</b>|[<img src="https://avatars1.githubusercontent.com/u/15526508?s=400&v=4" width="50" height="50"/>](https://github.com/NextDom/NextDom/wiki/02---Pr%C3%A9sentation-des-membres-de-la-Team#ethal)<br><b>Ethal</b>|  |  |  |  |  |
 
-Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/wiki/03-Liste-Plugins-&-Roadmap)
+Leurs plugins sont [ici](https://github.com/NextDom/NextDom/wiki/03-Liste-Plugins-&-Roadmap)
 
 ***
 
@@ -20,7 +20,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **Geek depuis toujours, fan de Xiaomi & OnePlus, passionné de domotique avec Jeedom & Synology, construction de maison en approche**
 * Citation favorite : **Le mieux est l'ennemi du bien**
 ***
-* Plugins developpés : **[FlipClock](https://github.com/cyrilphoenix71/jeedom_FlipClock), [Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)**
+* Plugins developpés : **[FlipClock](https://github.com/cyrilphoenix71/jeedom_FlipClock), [Opening](https://github.com/NextDom/plugin-Opening)**
 * Participations : **Naissance de la team, Icones et graphismes dans divers plugins**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=3055) - [Github](https://github.com/cyrilphoenix71) - [Chat](https://gitter.im/cyrilphoenix71)
@@ -40,7 +40,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **Geek passionné de domotique avec Jeedom & Synology, construction de maison en approche**
 * Citation favorite : **Si je vais 2 fois quelque chose, alors je dois l'automatiser**
 ***
-* Plugins developpés : **[husqvarna](https://github.com/Jeedom-Plugins-Extra/plugin-husqvarna), [caldav](https://github.com/Jeedom-Plugins-Extra/plugin-caldav), [publiemeteo](https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo), [ecodevice](https://github.com/Jeedom-Plugins-Extra/plugin-ecodevice), [ipx800](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800), [ipx800v2](https://github.com/Jeedom-Plugins-Extra/plugin-ipx800v2), [wes](https://github.com/Jeedom-Plugins-Extra/plugin-wes), [ping](https://github.com/Jeedom-Plugins-Extra/plugin-ping), [livebox](https://github.com/Jeedom-Plugins-Extra/plugin-livebox), [ftpd](https://github.com/Jeedom-Plugins-Extra/plugin-ftpd), [bornetenda](https://github.com/Jeedom-Plugins-Extra/plugin-bornetenda), [qualiteair](https://github.com/Jeedom-Plugins-Extra/plugin-qualiteair), [ozw672](https://github.com/Jeedom-Plugins-Extra/plugin-ozw672)**
+* Plugins developpés : **[husqvarna](https://github.com/NextDom/plugin-husqvarna), [caldav](https://github.com/NextDom/plugin-caldav), [publiemeteo](https://github.com/NextDom/plugin-publiemeteo), [ecodevice](https://github.com/NextDom/plugin-ecodevice), [ipx800](https://github.com/NextDom/plugin-ipx800), [ipx800v2](https://github.com/NextDom/plugin-ipx800v2), [wes](https://github.com/NextDom/plugin-wes), [ping](https://github.com/NextDom/plugin-ping), [livebox](https://github.com/NextDom/plugin-livebox), [ftpd](https://github.com/NextDom/plugin-ftpd), [bornetenda](https://github.com/NextDom/plugin-bornetenda), [qualiteair](https://github.com/NextDom/plugin-qualiteair), [ozw672](https://github.com/NextDom/plugin-ozw672)**
 * Participations : **Naissance de la team**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=698) - [Github](https://github.com/guenneguezt) - [Chat](https://gitter.im/guenneguezt)
@@ -79,7 +79,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 ***
 * En 2 mots : **Passionné de domotique**
 ***
-* Plugins developpés : **[Sony Bravia](https://github.com/Jeedom-Plugins-Extra/plugin-sonybravia), [Téléinfo](https://github.com/Jeedom-Plugins-Extra/plugin-teleinfo)**
+* Plugins developpés : **[Sony Bravia](https://github.com/NextDom/plugin-sonybravia), [Téléinfo](https://github.com/NextDom/plugin-teleinfo)**
 * Participations : **Dev de plugins**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=211) - [Github](https://github.com/ticed35)
@@ -98,7 +98,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **Passionnée de nouvelles technologies et Dev en tous genres???**
 * Citation favorite : **Ce n'est pas parce que les choses sont difficiles que nous n'osons pas, mais parce que nous n'osons pas qu'elles sont difficiles. - Sénèque**
 ***
-* Plugins développés : **[WunderList](https://github.com/Jeedom-Plugins-Extra/plugin-jeewunderlist)**
+* Plugins développés : **[WunderList](https://github.com/NextDom/plugin-jeewunderlist)**
 * Participations : **Corrections / Dev**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=1340) - [Github](https://github.com/DanoneKiD) - [Chat](https://gitter.im/DanoneKiD)
@@ -138,7 +138,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * Citation favorite : **On ne remarque jamais ce qui a été fait ; On peut seulement voir ce qui reste à faire. -
  M.Curie**
 ***
-* Plugins developpés : **[worxLandroid](https://github.com/Jeedom-Plugins-Extra/plugin-worxLandroid), [Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)**
+* Plugins developpés : **[worxLandroid](https://github.com/NextDom/plugin-worxLandroid), [Opening](https://github.com/NextDom/plugin-Opening)**
 * Participations : **Dev de plugins (quand j'ai du temps) et quelques fois sur le chat pour dire des bêtises surtout**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=195) - [Github](https://github.com/virux54) - [Chat](https://gitter.im/virux54)
@@ -157,8 +157,8 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **Geek passionné de tout ce qui touche à l'open source : logiciel, matériel, impression 3D, etc .., une construction neuve (again...) à (re)domotiser**
 * Citation favorite : **Il y a toujours pire et on finira par y arriver. - Moi**
 ***
-* Plugins developpés : **[SNMP](https://github.com/Jeedom-Plugins-Extra/plugin-SNMP),[RTSP](https://github.com/Jeedom-Plugins-Extra/plugin-RTSP),[Pulseaudio](https://github.com/Jeedom-Plugins-Extra/plugin-pulseaudio),[xPlanet](https://github.com/Jeedom-Plugins-Extra/plugin-xplanet),[YamahaAVR](https://github.com/Jeedom-Plugins-Extra/plugin-yamahaavr),[AndroidRemoteControl](https://github.com/Jeedom-Plugins-Extra/plugin-AndroidRemoteControl)** 
-* Participations : **Initiateur du projet Jeedom-Plugins-Extra, [Opening](https://github.com/Jeedom-Plugins-Extra/plugin-Opening)**
+* Plugins developpés : **[SNMP](https://github.com/NextDom/plugin-SNMP),[RTSP](https://github.com/NextDom/plugin-RTSP),[Pulseaudio](https://github.com/NextDom/plugin-pulseaudio),[xPlanet](https://github.com/NextDom/plugin-xplanet),[YamahaAVR](https://github.com/NextDom/plugin-yamahaavr),[AndroidRemoteControl](https://github.com/NextDom/plugin-AndroidRemoteControl)** 
+* Participations : **Initiateur du projet NextDom, [Opening](https://github.com/NextDom/plugin-Opening)**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=73) - [Github](https://github.com/slobberbone) - [Chat](https://gitter.im/slobberbone)
 * [Dons et/ou Bières](https://paypal.me/slobberbone)
@@ -176,7 +176,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **Passionné depuis ma plus tendre enfance par l'électronique, les nouvelles et anciennes technologies. Féru de DIY et désosseur compulsif de tout ce qui contient de l'électronique**
 * Citation favorite : **Carpe Diem**
 ***
-* Plugins developpés : **[JeeOrangeTv](https://github.com/Jeedom-Plugins-Extra/plugin_JeeOrangeTv), [JeePlcBus](https://github.com/Jeedom-Plugins-Extra/plugin-JeePlcBus), [JeeRss](https://github.com/Jeedom-Plugins-Extra/plugin-JeeRss)**
+* Plugins developpés : **[JeeOrangeTv](https://github.com/NextDom/plugin_JeeOrangeTv), [JeePlcBus](https://github.com/NextDom/plugin-JeePlcBus), [JeeRss](https://github.com/NextDom/plugin-JeeRss)**
 * Participations : **nouveau ici**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=5836) - [Github](https://github.com/totoff974)
@@ -195,7 +195,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **Geek ?!**
 * Citation favorite : **Dans le doute, reboot. Si tu te tates, formates.**
 ***
-* Plugins développés : **[jpi](https://github.com/Jeedom-Plugins-Extra/plugin-jpi)**
+* Plugins développés : **[jpi](https://github.com/NextDom/plugin-jpi)**
 * Participations : **Newbie**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2199) - [Github](https://github.com/jmz84)
@@ -231,7 +231,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **Touche à tout**
 * Citation favorite : **L’avenir appartient à ceux qui se lèvent tôt, et des fois se couche tard ;)**
 ***
-* Plugins développé : **[ethalsurveillance](https://github.com/Jeedom-Plugins-Extra/plugin-ethalsurveillance)**
+* Plugins développé : **[ethalsurveillance](https://github.com/NextDom/plugin-ethalsurveillance)**
 * Participations : **Quelques PR sur le core de jeedom**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=5456) - [Github](https://github.com/ethal) - [Chat](https://gitter.im/ethal)
@@ -249,7 +249,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 ***
 * En 2 mots : **Passioné de nouvelles technos, En cours de domotisation et dev debutant :-) **
 ***
-* Plugins developpés : **[WifiSmartplug](https://github.com/Jeedom-Plugins-Extra/plugin-Wifi-Smartplug)**
+* Plugins developpés : **[WifiSmartplug](https://github.com/NextDom/plugin-Wifi-Smartplug)**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2316) - [Github](https://github.com/Vesta13)
 * [Dons et/ou Bières](paypal.me/BoBeponge14)
@@ -266,7 +266,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * En 2 mots : **Je m'intéresse à tout ce qui à un processeur ou qui peut communiquer avec**
 * Citation favorite : **L'urgent est fait, l'impossible est en cours, pour le miracle, prévoir un délai.**
 ***
-* Plugins developpés : **[Optimize](https://github.com/Jeedom-Plugins-Extra/plugin-Optimize)**
+* Plugins developpés : **[Optimize](https://github.com/NextDom/plugin-Optimize)**
 * Participations/Contributions : **Jeedom Core, extra-tools**
 ***
 
@@ -286,7 +286,7 @@ Ajouter aussi le lien dans le tableau au debut de ce document :
 * En 2 mots : **???**
 * Citation favorite : **???**
 ***
-* Plugins developpés : **[zzz](https://github.com/cyrilphoenix71/plugin_zzz), [zzz](https://github.com/Jeedom-Plugins-Extra/plugin-zzz)**
+* Plugins developpés : **[zzz](https://github.com/cyrilphoenix71/plugin_zzz), [zzz](https://github.com/NextDom/plugin-zzz)**
 * Participations : **???**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=$$$) - [Github](https://github.com/xxx) - [Chat](https://gitter.im/xxx)
