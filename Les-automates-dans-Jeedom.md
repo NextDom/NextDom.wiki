@@ -7,7 +7,7 @@ cron => Toutes les minutes
 cronHourly => Toutes les heures
 cronDaily => Tous les jours
 
-[Exemple](https://github.com/Jeedom-Plugins-Extra/plugin-publiemeteo/blob/master/core/class/publiemeteo.class.php#L28)
+[Exemple](https://github.com/NextDom/plugin-publiemeteo/blob/master/core/class/publiemeteo.class.php#L28)
 
 # Les crons dédiés
 
@@ -50,7 +50,7 @@ deamon_info()
 deamon_start($_debug = false)
 deamon_stop()
 
-[Exemple](https://github.com/Jeedom-Plugins-Extra/plugin-ftpd/blob/master/core/class/ftpd.class.php#L29)
+[Exemple](https://github.com/NextDom/plugin-ftpd/blob/master/core/class/ftpd.class.php#L29)
 
 # Les services (au sens linux)
 
