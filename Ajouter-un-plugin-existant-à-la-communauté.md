@@ -4,7 +4,7 @@ Il faut tout d'abord renommer votre dépot en plugin-<id_du_plugin_en_minuscule_
 
 Une fois que vous êtes accepté, il faut aller dans l'onglet "Settings" sur votre dépot, tout en bas dans "Danger Zone", choisir "Transfer".
 
-Pour valider, il faut saisir le nom du depot. Dans New owner's, renseigner "Jeedom-Plugins-Extra" valider.
+Pour valider, il faut saisir le nom du depot. Dans New owner's, renseigner "NextDom" valider.
 
 Pour l'accès, donner les droits au groupe "Developer Senior", en suivant les explications concernant les équipes et les droits associés dans ce [wiki](https://github.com/Nextdom/NextdomJeedom-Plugins-Extra/wiki/Gestion-des-droits-et-des-%C3%A9quipes-au-sein-de-l'organisation#a-un-membre-qui-transf%C3%A8re-un-projet)
 
