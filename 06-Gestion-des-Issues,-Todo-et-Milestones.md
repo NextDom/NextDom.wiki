@@ -3,7 +3,6 @@ Cette page a pour but d'expliquer comment nous allons gérer les demandes d'amé
 # Issues
 
 Les Issues sont utiles pour faire remonter des informations aux developpeurs et également ne pas perdre ou oublier l'information, voici comme un exemple d'Issues.
-![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Issues/liste_issue.png?raw=true)
 
 Comment retrouver les issues qui me sont attribuées ? C'est [ici](https://github.com/issues/assigned)
 
@@ -14,7 +13,7 @@ On peut mettre labels sur les issues, l'intéret est de catégoriser les Issues,
 * help wanted
 
 Exemple de création d'Issue avec affectation de label
-![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Issues/new_issues.png?raw=true)
+![](https://github.com/NextDom/NextDom/blob/master/images/Issues/new_issues.png?raw=true)
 
 ## Polls ou sondages
 Il est possible de créer une enquête sur une issue ou un fichier README en utilisant la syntaxe suivante : 
