@@ -4,7 +4,7 @@ Liste des idées de la team
 |:-:|:-:|:-:|:-:|:-:|
 |[plugin-plcopen](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-plcopen)|[plugin-keepalived](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-keepalived)|[Plugin-USBIP](https://github.com/NextDom/NextDom/wiki/05-Id%C3%A9es#plugin-usbip)|[plugin-ZiGate](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-ZiGate)|[plugin-mozilla-IOT](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-mozilla-IOT)|[plugin-SoundLevel](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-SoundLevel)|
 |[plugin-Neuronal](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-Neuronal)|[plugin-fbxHid](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-fbxHid)|[plugin-DirecteEnergie](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-DirecteEnergie)|[plugin-HDMI CEC](https://github.com/NextDom/NextDom/wiki/05-Id%C3%A9es#plugin-hdmicec)|[Plugin-Resultats football](https://github.com/NextDom/NextDom/wiki/05-Id%C3%A9es#plugin-resultats-football)|
-|[Plugin-Watchdog](https://github.com/NextDom/NextDom/wiki/05-Id%C3%A9es#plugin-Watchdog)|  |
+|[Plugin-Watchdog](https://github.com/NextDom/NextDom/wiki/05-Id%C3%A9es#plugin-Watchdog)|[Plugin-Assistant scenario](https://github.com/NextDom/NextDom/wiki/05-Id%C3%A9es#plugin-AssistantScenario)  |
 
 # Plugins
 
@@ -153,7 +153,7 @@ Ce plugin permettrait de monitorer tous les equipements de la maison :
 * Surveillance etat batterie
 * Envoi message si alerte
 
-## plugin-Assistant-Scenario
+## plugin-AssistantScenario
 **(ouquoi)**
 
 Ce plugin permettrait de créer automatiquement ou à la demande des scenarios en fonctions de l'usage de votre installation. L'idée est de faciliter la création de scénario (Les principaux en tous cas) et de rendre le système accessible au plus grand nombre.
