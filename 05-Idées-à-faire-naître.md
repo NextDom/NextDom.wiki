@@ -152,3 +152,13 @@ Ce plugin permettrait de monitorer tous les equipements de la maison :
 * Surveillance de delai entre 2 remontée d'info
 * Surveillance etat batterie
 * Envoi message si alerte
+
+## plugin-Assistant-Scenario
+**(ouquoi)**
+
+Ce plugin permettrait de créer automatiquement ou à la demande des scenarios en fonctions de l'usage de votre installation. L'idée est de faciliter la création de scénario (Les principaux en tous cas) et de rendre le système accessible au plus grand nombre.
+
+* Ex : Le système a détecter que vous avez quitté votre domicile et vous propose de créer un scenario sur cet événement
+* Ex : Le système a détecter que tous les matins vous allumer la TV, il vous propose de créer un scenario dédié 
+* ...
+
