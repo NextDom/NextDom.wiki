@@ -235,7 +235,7 @@ Leurs plugins sont [ici](https://github.com/NextDom/NextDom/wiki/03-Liste-Plugin
 * Plugins développé : **[ethalsurveillance](https://github.com/NextDom/plugin-ethalsurveillance)**
 * Participations : **Quelques PR sur le core de jeedom**
 ***
-* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=5456) - [Github](https://github.com/ethal) - [Chat](https://gitter.im/ethal)
+* Liens : [Forum NextDom](https://www.nextdom.org/forum/profile/ethal) - [Github](https://github.com/ethal) - [Chat](https://gitter.im/ethal)
 * [Dons et/ou Bières](https://paypal.me/ethal)
 
 ***
