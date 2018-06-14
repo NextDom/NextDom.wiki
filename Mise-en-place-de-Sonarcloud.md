@@ -11,5 +11,8 @@ Dans VARNAME=varvalue mettre la clef précédente
           organization: "nextdom-user-github" # the key of the org you chose at step #3
           token:
             secure: ********************
+6) Mettre un fichier sonar-project.properties
+Comme par exemple : https://github.com/NextDom/plugin-ftpd/blob/develop/sonar-project.properties
+
 Le résultat se retrouve dans :
 https://sonarcloud.io/organizations/nextdom-user-github/projects
