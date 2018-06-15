@@ -11,23 +11,11 @@ Pour l'accès, donner les droits au groupe "Developer Senior", en suivant les ex
 Une fois terminé, le dépot est basculé et la référence devient celui de la communauté Nextdom.
 
 Demander la création d'un forum sur le forum Nexdom en créant une [issue en précisant le plugin](https://github.com/NextDom/NextDom/issues/new).
-* Titre : Plugin XXX
+* Titre : Présentation du plugin XXX
 * Description : Forum relatif au plugin XXX. https://github.com/NextDom/plugin-XXX
 * Jeton forum : Idem que le dépôt (plugin-XXX).
 
 Créer un topic "Présentation" sous la forme :
-> Plugin permettant ...
-> 
-> Si vous avez des remarques n'hésitez pas.
-> 
-> Il y a pas mal de doc sur :
-> 
-> Documentation : https://nextdom.github.io/plugin-XXX/fr_FR/
-> 
-> Change Log : https://nextdom.github.io/plugin-XXX/fr_FR/changelog
-> 
-> Evolution/Incident : https://github.com/NextDom/plugin-XXX/issues
->
-> Les informations majeures de ce plugin seront publier dans ce topic donc s'y abonner pour suivre les évolutions.
+> [github_markdown repo="NextDom/plugin-XXX" file="README.md"]
 
 [Plus d'aide sur github]( https://www.grafikart.fr/formations/git/git-flow)
