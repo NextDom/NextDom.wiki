@@ -1,4 +1,5 @@
-Bienvenue sur le wiki de la team NextDom !
+Bienvenue sur le wiki de la team [NextDom](https://www.nextdom.org) !
+Ce wiki est dédié aux développeur, tout comme le [portail des développeurs NextDom](https://nextdom.github.io)
 
 Un menu sur votre droite liste les pages du Wiki disponible ->
 
@@ -27,7 +28,7 @@ Via ce plugins la totalité des plugins NextDom sont disponibles. La gestion des
 ### S'inscrire au Chat dédié à la team : https://gitter.im/NextDom
 * Se connecter au [chat](https://gitter.im/NextDom)
 Ou utilisez des applications selon votre plateforme : https://gitter.im/apps
-### Basculer/Créer vos dépôts sur NextDom
+### Basculer/Créer vos dépôts sur [NextDom](https://www.nextdom.org)
 * Migrer ses dépôts personnels : [Rejoindre la communauté](https://github.com/NextDom/NextDom/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
 ### Compléter la liste de impératifs pour que la team puisse publier le plugin 
 * En suivant ce [Wiki](https://github.com/NextDom/NextDom/wiki/TODO-avant-publication-d'un-plugin-par-la-team)
