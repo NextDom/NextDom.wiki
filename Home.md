@@ -3,7 +3,7 @@ Bienvenue sur le wiki de la team NextDom !
 Un menu sur votre droite liste les pages du Wiki disponible ->
 
 # Qui sommes-nous ?
-Nous sommes un regroupement de développeurs, passionnés, adeptes de la solution Open Source de domotique Jeedom réalisé par une [équipe géniale](https://www.jeedom.com/site/fr/index.html#Une%20%C3%A9quipe%20dynamique%20%C3%A0%20votre%20service) !
+Nous sommes un regroupement de développeurs, passionnés, adeptes de la solution Open Source de domotique Jeedom réalisé par [Jeedom SAS](https://www.jeedom.com/site/fr/index.html#Une%20%C3%A9quipe%20dynamique%20%C3%A0%20votre%20service) !
 Nous n'avons aucun lien commercial ou autre avec [Jeedom SAS](https://www.jeedom.com/site/fr/), hormis la volonté de faire grandir la solution.
 
 Pour plus de détails le mieux est de jeter un coup d’œil à la page [suivante](https://github.com/NextDom/NextDom/wiki/01-Organisation-g%C3%A9n%C3%A9rale-de-la-Team).
@@ -18,11 +18,10 @@ L'ensemble des plugins est alors lui aussi sous cette même licence. L'idée est
 * Partage
 * Entraide
 
-# Plugins payants ?
-Vous allez me dire, oui mais moi mes plugins sont payants ! Le fait de faire payer l'accès au plugin depuis le [Market Jeedom](https://www.jeedom.com/market/index.php?v=d) n'a aucun lien avec la licence GPL. C'est totalement décorrélé ! Le code lui doit et est ouvert et donc disponible à tous. Le paiement via le market est un service que vous payez pour accéder simplement et de manière sécurisée aux plugins publiés par la société [Jeedom SAS](https://www.jeedom.com/site/fr/)
+# Plugins NextDom ?
+NextDom propose des plugins utilisables et installables depuis un plugin de gestion de dépôts de plugins : [AlternativeMarketForJeedom](https://nextdom.github.io/plugin-AlternativeMarketForJeedom/fr_FR/).
+Via ce plugins la totalité des plugins NextDom sont disponibles. La gestion des dépôts vous permet d'installer n'importe quel plugins d'autres développeurs.
 
-# Compte market ?
-Pour l'ensemble des plugins l'idée serait de pouvoir publier en un même nom : NextDom, seulement cela peut poser un problème par rapport au reversement de la "rémunération" au(x) développeur qui a(ont) travaillé(s) sur le plugin. En effet, nous sommes encore en train de réfléchir à ce point et vos idées/avis/propositions sont les bienvenus !
 
 # Je suis nouveau, que puis-je faire ?
 ### S'inscrire au Chat dédié à la team : https://gitter.im/NextDom
