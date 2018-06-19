@@ -1,4 +1,4 @@
-> Le code doit être compatible avec **PHP 5.6** pour fonctionner parfaitement avec Jeedom Core
+> Le code doit être compatible avec **PHP 7.0** pour fonctionner parfaitement avec Jeedom Core
  de Jeedom SAS
 
 ## Gestionnaire de version
