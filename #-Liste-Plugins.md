@@ -1,6 +1,7 @@
-Vous trouverez ici la liste des plugins développés par la team, leurs auteurs et contributeurs, ainsi qu'une roadmap rapide.
+## Les Plugins
+Vous trouverez ici la _**liste des plugins développés par la team**_, leurs auteurs et contributeurs, ainsi qu'une roadmap rapide pour chacun d'eux.
 
-Pour plus d'information sur chaque plugin, pour proposer une issue, une amélioration rendez-vous sur sa propre page linkée à leur titre.
+Pour plus **d'information** sur chaque plugin, pour proposer une **issue**, une **amélioration** rendez-vous sur sa propre page _**linkée à leur titre**_.
 
 Vous trouverez [ici](https://github.com/issues?q=is%3Aissue+user%3ANextDom+archived%3Afalse+is%3Aopen) toutes les issues en cours.
 
