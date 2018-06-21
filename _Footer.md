@@ -1,4 +1,4 @@
-<img src="https://github.com/NextDom/NextDom/blob/master/images/logoblue.png" align="right" height="100" width="95">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="right" height="100" width="95">
 
 ## <a href="https://creativecommons.org/licenses/by-sa/4.0/"><img alt="CC" src="https://creativecommons.org/images/deed/cc_blue_x2.png" height="24px" width="24px"><img alt="attribution" src="https://creativecommons.org/images/deed/attribution_icon_blue_x2.png" height="24px" width="24px"><img alt="SA" src="https://creativecommons.org/images/deed/sa_blue_x2.png" height="24px" width="24px"> Team NextDom </a>  
 ### Retour à l'accueil du [Wiki](https://github.com/NextDom/NextDom/wiki) ou de la [Team](https://NextDom.org/)
