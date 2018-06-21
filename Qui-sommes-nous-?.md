@@ -26,7 +26,7 @@ NextDom est un **groupe de développeurs** de plugins tiers pour la solution ope
 
 Né **fin 2017** ce regroupement est organisé autour d'un **dépôt** public [Github](https://github.com/NextDom).
 
-Il y a **_1 an_**, l'idée de créer un plugin collaboratif a germée dans la tête de _3 développeurs de **mutualiser** leurs compétences pour créer un **plugin innovant** avec des visuels en _3D_. 
+Il y a **_1 an_**, l'idée de créer un plugin collaboratif a germée dans la tête de 3 développeurs de **mutualiser** leurs compétences pour créer un **plugin innovant** avec des visuels en _3D_. 
 
 _**L'idée a alors rapidement donné naissance à un groupe motivé et plein d'idées.**_
 
