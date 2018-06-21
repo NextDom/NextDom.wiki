@@ -1,4 +1,5 @@
-Liste des idées de la team
+## Les Idées
+Vous avez une _**idée de plugin**_ ? Ajoutez-la ici ...
 
 |[plugin-optimise](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-optimise)|[plugin-lumières](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-lumières)|[plugin-generateur-syntaxique](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-generateur-syntaxique)|[plugin-highcharts](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-highcharts)|[plugin-custom](https://github.com/NextDom/NextDom/wiki/04-Idées#plugin-custom)|
 |:-:|:-:|:-:|:-:|:-:|
