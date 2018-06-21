@@ -10,8 +10,6 @@ Dans ce domaine une des références s'appelle **Jeedom** !
 
 ## Jeedom ?
 
-<img src="https://www.jeedom.com/site/logo.png" align="left" height="90px">
-
 Jeedom est un logiciel de domotique **open-source** diffusé sous licence libre GPL, dont le code source est disponible sur https://github.com/jeedom, permettant, entre autres grâce à l'adoption d'un modèle basé sur des plugins (à l'image d'applications sur nos téléphones), de communiquer avec tous les capteurs / actionneurs existant sur le marché (ou presque) ou d'ajouter des fonctionnalités à son cœur.
 
 Le logiciel né en 2014 grâce à une poignée de développeurs hébergés dans une entreprise, Jeedom SAS, qui gère le _**site Web**_ (http://www.jeedom.com), _**son forum**_ (https://www.jeedom.com/forum/) et l'espace internet de téléchargement des plugins appelé _**Market**_ (https://www.jeedom.com/market/).
