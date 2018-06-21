@@ -22,7 +22,7 @@ La volonté des auteurs initiaux de Jeedom de _ne pas récupérer la propriété
 
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" height="90px">
 
-NextDom est un tout simplement **groupe de développeurs** de plugins tiers pour la solution open-source libre et gratuite (FOSS) Jeedom. 
+NextDom est un **groupe de développeurs** de plugins tiers pour la solution open-source libre et gratuite (FOSS) Jeedom. 
 
 Né **fin 2017** ce regroupement est organisé autour d'un **dépôt** public [Github](https://github.com/NextDom).
 
