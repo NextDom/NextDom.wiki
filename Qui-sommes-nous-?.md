@@ -1,4 +1,4 @@
-# NextDom vous dites ? 🤔 C'est quoi ? C'est qui ? Ça vient d'où ? 
+# NextDom vous dites ? C'est quoi ? C'est qui ?
 
 Vous l'aurez sans doute compris on parle de **domotique**, car vous n'êtes pas arrivés ici en demandant à [Google](https://www.google.fr/search?q=chat+grincheux&oq=chat+grincheux&aqs=chrome..69i57j0l5.3832j0j1&sourceid=chrome&ie=UTF-8) ou [Bing](https://www2.bing.com/search?q=chat+grincheux&qs=n&form=QBLH&sp=-1&pq=chat+grincheux&sc=1-14&sk=&cvid=2F580EB1222D4C57AA03C7D734039F3E) une image de chat grincheux. 
 
@@ -82,10 +82,10 @@ Vous pouvez aussi poster vos idées d'amélioration ou rapport de bug dans les [
 
 _En cherchant de ces logos :_
 
-<a href="https://nextdom.org"><img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" height="150px">
-<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Square_BlueWhite.png" align="center" height="150px">
-<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Wide_BlueWhite.png" align="center" height="150px">
-<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Wide_AlphaBlackBlue.png" align="right" height="150px">
+<a href="https://nextdom.org"><img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" height="120px">
+<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Square_BlueWhite.png" align="center" height="120px">
+<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Wide_BlueWhite.png" align="center" height="120px">
+<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Wide_AlphaBlackBlue.png" align="right" height="120px">
 </a>
 
 _Ou en vous rendant sur notre [Site](https://nextdom.org) et notre [Portail Développeur](https://nextdom.github.io/)_
