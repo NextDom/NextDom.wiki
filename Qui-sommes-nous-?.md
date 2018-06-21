@@ -26,23 +26,23 @@ NextDom est un **groupe de développeurs** de plugins tiers pour la solution ope
 
 Né **fin 2017** ce regroupement est organisé autour d'un **dépôt** public [Github](https://github.com/NextDom).
 
-En effet il y a **_1 an_**, l'idée de créer un plugin collaboratif à germée dans la tête de _3 développeurs issus du forum Jeedom_ pour **mutualiser** leurs compétences complémentaires et créer un **plugin innovant** avec visuel en _3D_. 
+Il y a **_1 an_**, l'idée de créer un plugin collaboratif a germée dans la tête de _3 développeurs de **mutualiser** leurs compétences pour créer un **plugin innovant** avec des visuels en _3D_. 
 
-_**L'idée à alors rapidement donner naissance à un groupe motivé et plein d'idées.**_
+_**L'idée a alors rapidement donné naissance à un groupe motivé et plein d'idées.**_
 
 _Notre regroupement s'est constituée sur des valeurs de partages et d'échanges :_
-- de **connaissances** et de **méthodologies** de construction de plugins.
-- de mise en commun de codes source et bibliothèques de code pour le développement des plugins et de ressources informatiques pour leur **validation**.
+- de **connaissances** et de **méthodologies** de construction de plugins ;
+- de mise en commun de codes source et de bibliothèques de code pour le développement des plugins et de ressources informatiques pour leur **validation** ;
 - de partage des **bonnes pratiques** de développement (_généralisation de tests & recette, utilisation des bonnes pratiques de développement PHP et frameworks, ..._).
 
 _Ces objectifs se déclinent de manière opérationnelle selon les axes suivants :_
-- proposer une **entraide** entre les différents développeurs, qu'ils soient novices, confirmés, habitués ou occasionnels.
-- essayer de définir un **modèle standard** de plugin avec des **normes**, best-practice, documentations nouvelles générations et autres idées d'accompagnement (_PSR-2, tests unitaires, ..._).
-- pouvoir échanger sur un [Chat](https://gitter.im/NextDom/Lobby) vivant pour **discuter** autour de la domotique, **partager** et **s'entraider** sur le développement de plugins pour rendre l'expérience plus **interactive**.
-- **publier** de nouveaux plugins au nom du regroupement (_AndroidRemoteControl, Opening, Optimize, ..._).
-- proposer une nouvelle **procédure** d'installation et de configuration **optimisée** pour des plateformes matérielles DIY (par ex. Odroid C2 à mémoire Emmc, plus performant que le Raspberry) et une image **Ansible** auto-installable et optimisée pour ces matériels
+- proposer une **entraide** entre les différents développeurs, qu'ils soient novices, confirmés, habitués ou occasionnels ;
+- essayer de définir un **modèle standard** de plugin avec des **normes**, best-practice, documentations de nouvelles générations et autres idées d'accompagnement (_PSR-2, tests unitaires, ..._) ;
+- pouvoir échanger sur un [Chat](https://gitter.im/NextDom/Lobby) vivant pour **discuter** autour de la domotique, **partager** et **s'entraider** sur le développement de plugins pour rendre l'expérience plus **interactive** ;
+- **publier** de nouveaux plugins au nom du regroupement (_AndroidRemoteControl, Opening, Optimize, ..._) ;
+- proposer une nouvelle **procédure** d'installation et de configuration **optimisée** pour des plateformes matérielles DIY (par ex. Odroid C2 à mémoire Emmc, plus performant que le Raspberry) et une image **Ansible** auto-installable et optimisée pour ces matériels.
     
-_**L'objectif global de NextDom est de faciliter le développement de plugins par des développeurs tiers non affiliés à Jeedom SAS et en tout humilité essayer d'améliorer et d'uniformiser l'efficacité des plugins que nous développons.**_
+_**L'objectif global de NextDom est de faciliter le développement de plugins par des développeurs tiers non affiliés à Jeedom SAS et essayer d'améliorer et d'uniformiser l'efficacité des plugins développés.**_
 
 ## Mais pourquoi ce nom ?
 
@@ -50,15 +50,15 @@ _L'étude de sa sémantique nous en apprend un peu plus :_
 - **Next** : traduction simple dans la langue de Shakespeare d'une volonté de passer à l'étape suivante, d'évoluer...
 - **Dom** : suffixe évoquant la DOMotique.
 
-=>  **NextDom** évoque donc une envie de faire **évoluer** la domotique (et donc Jeedom) via nos **nobles contributions**. 
+=>  **NextDom** évoque donc une envie de faire **évoluer** la domotique via nos **contributions**. 
 
 ## Et Après ? Comment utiliser nos plugins ? D'autres projets ?
 
-L'utilisation des plugins NextDom **nécessite une installation fonctionnelle de Jeedom** et **l'ajout d'un composant** qui va permettre d'ajouter et de gérer en configuration les plugins de **NextDom**.
+L'utilisation des plugins NextDom **nécessite une installation fonctionnelle de Jeedom** et **l'ajout d'un composant** qui va permettre d'ajouter et de gérer en configuration les plugins de **NextDom** ou d'autres sources que le Market Jeedom.
 
 <img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/Plugins/AlternativeMarketForJeedom/AlternativeMarketForJeedom_icon.png" align="left" height="80px">
 
-Ce composant particulier, _**l'Alternative-Market**_, s'installe dans votre Jeedom selon la procédure décrite sur ce [lien](https://nextdom.github.io/plugin-AlternativeMarketForJeedom/fr_FR/).
+Ce composant particulier, un plugin spécifique développé par l'équipe, _**l'Alternative-Market**_, s'installe dans votre Jeedom selon la procédure décrite sur ce [lien](https://nextdom.github.io/plugin-AlternativeMarketForJeedom/fr_FR/).
 
 _(Attention toutefois, si vous avez fait l'acquisition d'un Service Pack Jeedom, la société Jeedom SAS pourra vous refuser le support des plugins issus de ce regroupement.)_
 
