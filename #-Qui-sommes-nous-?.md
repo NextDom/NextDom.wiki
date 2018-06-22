@@ -1,7 +1,8 @@
 # NextDom vous dites ? C'est quoi ? C'est qui ?
 
 Vous l'aurez sans doute compris on parle de **domotique**, car vous n'êtes pas arrivés ici en demandant à [Google](https://www.google.fr/search?q=chat+grincheux&oq=chat+grincheux&aqs=chrome..69i57j0l5.3832j0j1&sourceid=chrome&ie=UTF-8) ou [Bing](https://www2.bing.com/search?q=chat+grincheux&qs=n&form=QBLH&sp=-1&pq=chat+grincheux&sc=1-14&sk=&cvid=2F580EB1222D4C57AA03C7D734039F3E) une image de chat grincheux.  
-
+<br/>
+<br/>
 ## Domotique ? 
 
 Oui vous savez, ce truc qui grâce à l'interconnexion de capteurs, d'actionneurs et d'un cœur d'intelligence artificielle vous permet de piloter, organiser, dialoguer ou encore votre maison.
@@ -92,9 +93,9 @@ _Ou en cherchant de ces logos :_
 
 <a href="https://nextdom.org">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" width="105px" height="105px">
-<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_AlphaBlackBlue.png" align="left" width="210px" height="105px">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_AlphaBlackBlue.png" align="left" width="210px" height="106px">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_BlueWhite.png" align="right" width="105px" height="105px">
-<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_BlueWhite.png" align="right" width="210px" height="105px">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_BlueWhite.png" align="right" width="210px" height="106px">
 </a>
 <br/>
 
