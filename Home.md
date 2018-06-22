@@ -11,7 +11,7 @@ Pour en **savoir plus**, rendez-vous [ici](https://github.com/NextDom/NextDom/wi
 
 Et pour plus de **détails** le mieux est de jeter un coup d’œil [ici](https://github.com/NextDom/NextDom/wiki/%23-Organisation-Générale).
 
-_Voici les membres la team :_ https://github.com/orgs/NextDom/people
+_Enfin voici les membres de notre [regroupement](https://github.com/orgs/NextDom/people) ainsi que leur [présentation](https://github.com/NextDom/NextDom/wiki/%23-Présentation-des-Membres-NextDom)
 
 ## Plugins NextDom ?
 NextDom propose des plugins utilisables et installables depuis un plugin de gestion de dépôts de plugins : [AlternativeMarketForJeedom](https://nextdom.github.io/plugin-AlternativeMarketForJeedom/fr_FR/).
