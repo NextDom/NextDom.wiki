@@ -56,7 +56,7 @@ _L'étude de sa sémantique nous en apprend un peu plus :_
 
 L'utilisation des plugins NextDom **nécessite une installation fonctionnelle de Jeedom** et **l'ajout d'un composant** qui va permettre d'ajouter et de gérer en configuration les plugins de **NextDom** ou d'autres sources que le Market Jeedom.
 
-<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/Plugins/AlternativeMarketForJeedom/AlternativeMarketForJeedom_icon.png" align="left" height="80px">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/Plugins/AlternativeMarketForJeedom/AlternativeMarketForJeedom_icon.png" align="left" height="80px">
 
 Ce composant particulier, un plugin spécifique développé par l'équipe, _**l'Alternative-Market**_, s'installe dans votre Jeedom selon la procédure décrite sur ce [lien](https://nextdom.github.io/plugin-AlternativeMarketForJeedom/fr_FR/).
 
@@ -80,10 +80,10 @@ Vous pouvez aussi poster vos idées d'amélioration ou rapport de bug dans les [
 
 _En cherchant de ces logos :_
 
-<a href="https://nextdom.org"><img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" height="105px">
-<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Square_BlueWhite.png" align="center" height="105px">
-<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Wide_BlueWhite.png" align="center" height="105px">
-<img src="https://github.com/NextDom/NextDomDesign/blob/master/Release/NextDom/NextDom_Wide_AlphaBlackBlue.png" align="right" height="105px">
+<a href="https://nextdom.org"><img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" height="105px">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_BlueWhite.png" align="center" height="105px">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_BlueWhite.png" align="center" height="105px">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_AlphaBlackBlue.png" align="right" height="105px">
 </a>
 
 _Ou en vous rendant sur notre [Site](https://nextdom.org) et notre [Portail Développeur](https://nextdom.github.io/)_
