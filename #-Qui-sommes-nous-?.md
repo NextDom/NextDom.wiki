@@ -18,9 +18,9 @@ Jeedom est un logiciel de domotique **open-source** diffusé sous licence libre 
 
 Le logiciel né en 2014 grâce à une poignée de développeurs hébergés dans une entreprise, Jeedom SAS, qui gère :
 <ul>
-  <li>le _**site Web**_ (http://www.jeedom.com)</li>
-  <li>le _**forum**_ (https://www.jeedom.com/forum/)</li>
-  <li>et l'espace internet de téléchargement des plugins appelé _**Market**_ (https://www.jeedom.com/market/).</li>
+  <li>le <b>site Web</b> (http://www.jeedom.com).</li>
+  <li>le <b>forum</b> (https://www.jeedom.com/forum/).</li>
+  <li>et l'espace internet de téléchargement des plugins appelé <b>Market</b> (https://www.jeedom.com/market/).</li>
 </ul>
 
 Depuis 2014, le développement de Jeedom (cœur et plugins) est assuré par les développeurs historiques de _**Jeedom SAS**_, rejoins par près de 80 développeurs indépendants. 
@@ -42,17 +42,22 @@ Il y a **_1 an_**, l'idée de créer un plugin collaboratif a germée dans la t�
 _**L'idée a alors rapidement donné naissance à un groupe motivé et plein d'idées.**_
 
 _Notre regroupement s'est constitué sur des valeurs de partage et d'échanges :_
-- de **connaissances** et de **méthodologies** de construction de plugins.
-- de mise en commun de codes source et de bibliothèques de code pour le développement des plugins et de ressources informatiques pour leur **validation**.
-- de partage des **bonnes pratiques** de développement (_généralisation de tests & recette, utilisation des bonnes pratiques de développement PHP et frameworks, ..._).
+<ul>
+  <li>de <b>connaissances</b> et de <b>méthodologies</b> de construction de plugins.</li>
+  <li>de mise en commun de codes source et de bibliothèques de code pour le développement des plugins et de ressources informatiques pour leur <b>validation</b>.</li>
+  <li>de partage des <b>bonnes pratiques</b> de développement (<i>généralisation de tests & recette, utilisation des bonnes pratiques de développement PHP et frameworks, ...</i>).</li>
+</ul>
+
 
 _Ces objectifs se déclinent de manière opérationnelle selon les axes suivants :_
-* proposer une **entraide** entre les différents développeurs, qu'ils soient novices, confirmés, habitués ou occasionnels. 
-* essayer de définir un **modèle standard** de plugin avec des **normes**, best-practice, documentations de nouvelles générations et autres idées d'accompagnement (_PSR-2, tests unitaires, ..._).
-* pouvoir échanger sur un [Chat](https://gitter.im/NextDom/Lobby) vivant pour **discuter** autour de la domotique, **partager** et **s'entraider** sur le développement de plugins pour rendre l'expérience plus **interactive**.
-* **publier** de nouveaux plugins au nom du regroupement (_AndroidRemoteControl, Opening, Optimize, ..._).
-* proposer une nouvelle **procédure** d'installation et de configuration **optimisée** pour des plateformes matérielles DIY (par ex. Odroid C2 à mémoire Emmc, plus performant que le Raspberry) et une image **Ansible** auto-installable et optimisée pour ces matériels.
-    
+<ul>
+  <li>proposer une <b>entraide</b> entre les différents développeurs, qu'ils soient novices, confirmés, habitués ou occasionnels.</li>
+  <li>essayer de définir un <b>modèle standard</b> de plugin avec des <b>normes</b>, best-practice, documentations de nouvelles générations et autres idées d'accompagnement (<i>PSR-2, tests unitaires, ...</i>).</li>
+  <li>pouvoir échanger sur un [Chat](https://gitter.im/NextDom/Lobby) vivant pour <b>discuter</b> autour de la domotique, <b>partager</b> et <b>s'entraider</b> sur le développement de plugins pour rendre l'expérience plus <b>interactive</b>.</li>
+  <li><b>publier</b> de nouveaux plugins au nom du regroupement (<i>AndroidRemoteControl, Opening, Optimize, ...</i>).</li>
+  <li>proposer une nouvelle <b>procédure</b> d'installation et de configuration <b>optimisée</b> pour des plateformes matérielles DIY (<i>par ex. Odroid C2 à mémoire Emmc, plus performant que le Raspberry</i>) et une image <b>Ansible</b> auto-installable et optimisée pour ces matériels.</li>
+</ul>
+      
 _**L'objectif global de NextDom est de faciliter le développement de plugins par des développeurs tiers non affiliés à Jeedom SAS et essayer d'améliorer et d'uniformiser l'efficacité des plugins développés.**_
 <br/>
 <br/>
@@ -60,8 +65,10 @@ _**L'objectif global de NextDom est de faciliter le développement de plugins pa
 ## Mais pourquoi ce nom ?
 
 _L'étude de sa sémantique nous en apprend un peu plus :_
-* **Next** : traduction simple dans la langue de Shakespeare d'une volonté de passer à l'étape suivante, d'évoluer...
-* **Dom** : suffixe évoquant la DOMotique.
+<ul>
+   <li> <b>Next</b> : traduction simple dans la langue de Shakespeare d'une volonté de passer à l'étape suivante, d'évoluer...</li>
+   <li> <b>Dom</b> : suffixe évoquant la DOMotique.</li>
+</ul>
 
 =>  **NextDom** évoque donc une envie de faire **évoluer** la domotique via nos **contributions**. 
 <br/>
