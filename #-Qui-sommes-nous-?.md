@@ -46,7 +46,7 @@ _**L'objectif global de NextDom est de faciliter le développement de plugins pa
 
 ## Mais pourquoi ce nom ?
 
-_L'étude de sa sémantique nous en apprend un peu plus :+1: 
+_L'étude de sa sémantique nous en apprend un peu plus :_
 * **Next** : traduction simple dans la langue de Shakespeare d'une volonté de passer à l'étape suivante, d'évoluer...
 * **Dom** : suffixe évoquant la DOMotique.
 
@@ -56,7 +56,7 @@ _L'étude de sa sémantique nous en apprend un peu plus :+1:
 
 L'utilisation des plugins NextDom **nécessite une installation fonctionnelle de Jeedom** et **l'ajout d'un composant** qui va permettre d'ajouter et de gérer en configuration les plugins de **NextDom** ou d'autres sources que le Market Jeedom.
 
-<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/Plugins/AlternativeMarketForJeedom/AlternativeMarketForJeedom_icon.png" align="left" width="80px" height="80px">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/Plugins/AlternativeMarketForJeedom/AlternativeMarketForJeedom_icon.png" align="left" width="80px" height="90px">
 
 Ce composant particulier, un plugin spécifique développé par l'équipe, _**l'Alternative-Market**_, s'installe dans votre Jeedom selon la procédure décrite sur ce [lien](https://nextdom.github.io/plugin-AlternativeMarketForJeedom/fr_FR/).
 
