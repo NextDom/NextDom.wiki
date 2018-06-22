@@ -60,7 +60,7 @@ L'utilisation des plugins NextDom **nécessite une installation fonctionnelle de
 
 Ce composant particulier, un plugin spécifique développé par l'équipe, _**l'Alternative-Market**_, s'installe dans votre Jeedom selon la procédure décrite sur ce [lien](https://nextdom.github.io/plugin-AlternativeMarketForJeedom/fr_FR/).
 
-_(Attention toutefois, si vous avez fait l'acquisition d'un Service Pack Jeedom, la société Jeedom SAS pourra vous refuser le support des plugins issus de ce regroupement.)_
+>_(Attention toutefois, si vous avez fait l'acquisition d'un Service Pack Jeedom, la société Jeedom SAS pourra vous refuser le support des plugins issus de ce regroupement.)_
 
 Les différents plugins gérés par [l'équipe](https://github.com/orgs/NextDom/people) sont accessible [ici](https://github.com/NextDom)
 
