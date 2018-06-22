@@ -18,7 +18,7 @@ Jeedom est un logiciel de domotique **open-source** diffusé sous licence libre 
 
 Le logiciel né en 2014 grâce à une poignée de développeurs hébergés dans une entreprise, Jeedom SAS, qui gère :
 - le _**site Web**_ (http://www.jeedom.com)
-- le **forum**_ (https://www.jeedom.com/forum/)
+- le _**forum**_ (https://www.jeedom.com/forum/)
 - et l'espace internet de téléchargement des plugins appelé _**Market**_ (https://www.jeedom.com/market/).
 
 Depuis 2014, le développement de Jeedom (cœur et plugins) est assuré par les développeurs historiques de _**Jeedom SAS**_, rejoins par près de 80 développeurs indépendants. 
