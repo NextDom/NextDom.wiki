@@ -20,7 +20,7 @@ La volonté des auteurs initiaux de Jeedom de _ne pas récupérer la propriété
 
 ## Et NextDom dans tout çà ?
 
-<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" width="100px" height="100px">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" width="100px" height="100px" hspace="10">
 
 NextDom est un **groupe de développeurs** de plugins tiers pour la solution [Open-Source](https://opensource.org/osd) libre et gratuite (FOSS) Jeedom. 
 
