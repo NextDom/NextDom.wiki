@@ -56,7 +56,7 @@ _L'étude de sa sémantique nous en apprend un peu plus :_
 
 L'utilisation des plugins NextDom **nécessite une installation fonctionnelle de Jeedom** et **l'ajout d'un composant** qui va permettre d'ajouter et de gérer en configuration les plugins de **NextDom** ou d'autres sources que le Market Jeedom.
 
-<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/Plugins/AlternativeMarketForJeedom/AlternativeMarketForJeedom_icon.png" align="left" width="90px" height="102px" hspace="20">
+<img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/Plugins/AlternativeMarketForJeedom/AlternativeMarketForJeedom_icon.png" width="90px" height="102px" hspace="10">
 
 Ce composant particulier, un plugin spécifique développé par l'équipe, _**l'Alternative-Market**_, s'installe dans votre Jeedom selon la procédure décrite sur ce [lien](https://nextdom.github.io/plugin-AlternativeMarketForJeedom/fr_FR/).
 
