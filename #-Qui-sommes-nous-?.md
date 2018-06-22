@@ -86,7 +86,9 @@ Vous pouvez aussi poster vos idées d'amélioration ou rapport de bug dans les [
 <br/>
 ## Notre identité ? Comment nous repérer ? Où nous retrouver ?
 
-_En cherchant de ces logos :_
+_En vous rendant sur notre [Site](https://nextdom.org) et notre [Portail Développeur](https://nextdom.github.io/)_
+
+_Ou en cherchant de ces logos :_
 
 <a href="https://nextdom.org">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" width="105px" height="105px">
@@ -94,6 +96,5 @@ _En cherchant de ces logos :_
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_BlueWhite.png" align="right" width="105px" height="105px">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_BlueWhite.png" align="right" width="210px" height="105px">
 </a>
+<br/>
 
-###
-_Ou en vous rendant sur notre [Site](https://nextdom.org) et notre [Portail Développeur](https://nextdom.github.io/)_
