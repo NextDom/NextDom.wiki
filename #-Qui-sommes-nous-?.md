@@ -31,9 +31,9 @@ Il y a **_1 an_**, l'idée de créer un plugin collaboratif a germée dans la t�
 _**L'idée a alors rapidement donné naissance à un groupe motivé et plein d'idées.**_
 
 _Notre regroupement s'est constitué sur des valeurs de partage et d'échanges :_
-<li> de **connaissances** et de **méthodologies** de construction de plugins.</li>
-+ de mise en commun de codes source et de bibliothèques de code pour le développement des plugins et de ressources informatiques pour leur **validation**.
-+ de partage des **bonnes pratiques** de développement (_généralisation de tests & recette, utilisation des bonnes pratiques de développement PHP et frameworks, ..._).
+- de **connaissances** et de **méthodologies** de construction de plugins.
+- de mise en commun de codes source et de bibliothèques de code pour le développement des plugins et de ressources informatiques pour leur **validation**.
+- de partage des **bonnes pratiques** de développement (_généralisation de tests & recette, utilisation des bonnes pratiques de développement PHP et frameworks, ..._).
 
 _Ces objectifs se déclinent de manière opérationnelle selon les axes suivants :_
 * proposer une **entraide** entre les différents développeurs, qu'ils soient novices, confirmés, habitués ou occasionnels. 
