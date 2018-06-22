@@ -7,7 +7,7 @@ Un menu sur votre droite liste les pages du Wiki disponible ->
 
 ## Qui sommes-nous ?
 
-Pour en **savoir plus**, rendez-vous [ici](https://github.com/NextDom/NextDom/wiki/Qui-sommes-nous-%3F) !
+Pour en **savoir plus**, rendez-vous [ici](https://github.com/NextDom/NextDom/wiki/%23-Qui-sommes-nous-%3F) !
 
 Et pour plus de **détails** le mieux est de jeter un coup d’œil [ici](https://github.com/NextDom/NextDom/wiki/01-Organisation-g%C3%A9n%C3%A9rale-de-la-Team).
 
