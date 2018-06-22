@@ -1,6 +1,6 @@
 # NextDom vous dites ? C'est quoi ? C'est qui ?
 
-Vous l'aurez sans doute compris on parle de **domotique**, car vous n'êtes pas arrivés ici en demandant à [Google](https://www.google.fr/search?q=chat+grincheux&oq=chat+grincheux&aqs=chrome..69i57j0l5.3832j0j1&sourceid=chrome&ie=UTF-8) ou [Bing](https://www2.bing.com/search?q=chat+grincheux&qs=n&form=QBLH&sp=-1&pq=chat+grincheux&sc=1-14&sk=&cvid=2F580EB1222D4C57AA03C7D734039F3E) une image de chat grincheux.  
+Vous l'aurez sans doute compris on parle de **domotique**, car vous n'êtes pas arrivés ici en demandant à [Google](https://www.google.fr/search?q=chat+grincheux&oq=chat+grincheux&aqs=chrome..69i57j0l5.3832j0j1&sourceid=chrome&ie=UTF-8) ou [Bing](https://www2.bing.com/search?q=chat+grincheux&qs=n&form=QBLH&sp=-1&pq=chat+grincheux&sc=1-14&sk=&cvid=2F580EB1222D4C57AA03C7D734039F3E) une image de chat grincheux.
 <br/>
 <br/>
 ## Domotique ? 
@@ -8,6 +8,7 @@ Vous l'aurez sans doute compris on parle de **domotique**, car vous n'êtes pas 
 Oui vous savez, ce truc qui grâce à l'interconnexion de capteurs, d'actionneurs et d'un cœur d'intelligence artificielle vous permet de piloter, organiser, dialoguer ou encore votre maison.
 
 Dans ce domaine une des références s'appelle **Jeedom** !
+<br/>
 <br/>
 <br/>
 ## Jeedom ?
@@ -22,6 +23,7 @@ Le logiciel né en 2014 grâce à une poignée de développeurs hébergés dans 
 Depuis 2014, le développement de Jeedom (cœur et plugins) est assuré par les développeurs historiques de _**Jeedom SAS**_, rejoins par près de 80 développeurs indépendants. 
 
 La volonté des auteurs initiaux de Jeedom de _ne pas récupérer la propriété des développements faits par les développeurs tiers_ témoigne de l'esprit d'ouverture du projet dès son démarrage et est très à l'origine du **succès très important** de Jeedom.
+<br/>
 <br/>
 <br/>
 ## Et NextDom dans tout çà ?
@@ -49,6 +51,7 @@ _Ces objectifs se déclinent de manière opérationnelle selon les axes suivants
 * proposer une nouvelle **procédure** d'installation et de configuration **optimisée** pour des plateformes matérielles DIY (par ex. Odroid C2 à mémoire Emmc, plus performant que le Raspberry) et une image **Ansible** auto-installable et optimisée pour ces matériels.
     
 _**L'objectif global de NextDom est de faciliter le développement de plugins par des développeurs tiers non affiliés à Jeedom SAS et essayer d'améliorer et d'uniformiser l'efficacité des plugins développés.**_
+<br/>
 <br/>
 <br/>
 ## Mais pourquoi ce nom ?
@@ -83,6 +86,7 @@ _**Notre approche est de conserver Jeedom dans un modèle libre et gratuit, suiv
 L'association _**NextDom**_ est **ouverte**, venez **discuter** avec nous sur notre [Chat](https://gitter.im/NextDom/Lobby) ou notre [Forum](https://www.nextdom.org/forum).
 
 Vous pouvez aussi poster vos idées d'amélioration ou rapport de bug dans les [issues](https://github.com/NextDom/NextDom/issues). (_Attention à affecter à un projet_).
+<br/>
 <br/>
 <br/>
 ## Notre identité ? Comment nous repérer ? Où nous retrouver ?
