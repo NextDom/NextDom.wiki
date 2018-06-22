@@ -1,6 +1,6 @@
 # NextDom vous dites ? C'est quoi ? C'est qui ?
 
-Vous l'aurez sans doute compris on parle de **domotique**, car vous n'êtes pas arrivés ici en demandant à [Google](https://www.google.fr/search?q=chat+grincheux&oq=chat+grincheux&aqs=chrome..69i57j0l5.3832j0j1&sourceid=chrome&ie=UTF-8) ou [Bing](https://www2.bing.com/search?q=chat+grincheux&qs=n&form=QBLH&sp=-1&pq=chat+grincheux&sc=1-14&sk=&cvid=2F580EB1222D4C57AA03C7D734039F3E) une image de chat grincheux. 
+Vous l'aurez sans doute compris on parle de **domotique**, car vous n'êtes pas arrivés ici en demandant à [Google](https://www.google.fr/search?q=chat+grincheux&oq=chat+grincheux&aqs=chrome..69i57j0l5.3832j0j1&sourceid=chrome&ie=UTF-8) ou [Bing](https://www2.bing.com/search?q=chat+grincheux&qs=n&form=QBLH&sp=-1&pq=chat+grincheux&sc=1-14&sk=&cvid=2F580EB1222D4C57AA03C7D734039F3E) une image de chat grincheux.  
 
 ## Domotique ? 
 
