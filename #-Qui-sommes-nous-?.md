@@ -31,16 +31,16 @@ Il y a **_1 an_**, l'idée de créer un plugin collaboratif a germée dans la t�
 _**L'idée a alors rapidement donné naissance à un groupe motivé et plein d'idées.**_
 
 _Notre regroupement s'est constitué sur des valeurs de partage et d'échanges :_
-- de **connaissances** et de **méthodologies** de construction de plugins ;
-- de mise en commun de codes source et de bibliothèques de code pour le développement des plugins et de ressources informatiques pour leur **validation** ;
-- de partage des **bonnes pratiques** de développement (_généralisation de tests & recette, utilisation des bonnes pratiques de développement PHP et frameworks, ..._).
+* de **connaissances** et de **méthodologies** de construction de plugins. 
+* de mise en commun de codes source et de bibliothèques de code pour le développement des plugins et de ressources informatiques pour leur **validation**.
+* de partage des **bonnes pratiques** de développement (_généralisation de tests & recette, utilisation des bonnes pratiques de développement PHP et frameworks, ..._).
 
 _Ces objectifs se déclinent de manière opérationnelle selon les axes suivants :_
-- proposer une **entraide** entre les différents développeurs, qu'ils soient novices, confirmés, habitués ou occasionnels ;
-- essayer de définir un **modèle standard** de plugin avec des **normes**, best-practice, documentations de nouvelles générations et autres idées d'accompagnement (_PSR-2, tests unitaires, ..._) ;
-- pouvoir échanger sur un [Chat](https://gitter.im/NextDom/Lobby) vivant pour **discuter** autour de la domotique, **partager** et **s'entraider** sur le développement de plugins pour rendre l'expérience plus **interactive** ;
-- **publier** de nouveaux plugins au nom du regroupement (_AndroidRemoteControl, Opening, Optimize, ..._) ;
-- proposer une nouvelle **procédure** d'installation et de configuration **optimisée** pour des plateformes matérielles DIY (par ex. Odroid C2 à mémoire Emmc, plus performant que le Raspberry) et une image **Ansible** auto-installable et optimisée pour ces matériels.
+* proposer une **entraide** entre les différents développeurs, qu'ils soient novices, confirmés, habitués ou occasionnels. 
+* essayer de définir un **modèle standard** de plugin avec des **normes**, best-practice, documentations de nouvelles générations et autres idées d'accompagnement (_PSR-2, tests unitaires, ..._).
+* pouvoir échanger sur un [Chat](https://gitter.im/NextDom/Lobby) vivant pour **discuter** autour de la domotique, **partager** et **s'entraider** sur le développement de plugins pour rendre l'expérience plus **interactive**.
+* **publier** de nouveaux plugins au nom du regroupement (_AndroidRemoteControl, Opening, Optimize, ..._).
+* proposer une nouvelle **procédure** d'installation et de configuration **optimisée** pour des plateformes matérielles DIY (par ex. Odroid C2 à mémoire Emmc, plus performant que le Raspberry) et une image **Ansible** auto-installable et optimisée pour ces matériels.
     
 _**L'objectif global de NextDom est de faciliter le développement de plugins par des développeurs tiers non affiliés à Jeedom SAS et essayer d'améliorer et d'uniformiser l'efficacité des plugins développés.**_
 
@@ -80,7 +80,7 @@ Vous pouvez aussi poster vos idées d'amélioration ou rapport de bug dans les [
 
 _En cherchant de ces logos :_
 
-<a href="https://nextdom.org"><img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" height="105px">
+<a href="https://nextdom.org"><img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" width="105px" height="105px">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_BlueWhite.png" align="center" height="105px">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_BlueWhite.png" align="center" height="105px">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_AlphaBlackBlue.png" align="right" height="105px">
