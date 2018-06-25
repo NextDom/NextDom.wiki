@@ -1,7 +1,7 @@
 ## Le Must-Have NextDom pour bien démarrer
 Vous trouverez ici tous les **logiciels**, outils et plugins github essentiels pour vous simplifier la vie dans vos **développements** ...
 
-| [<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#Atom) | [<img src="https://github.com/buunguyen/octotree/blob/master/icons/icon128.png" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#octotree) | [<img src="https://winscp-static-746341.c.cdn77.org/assets/images/logos/logo.png" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#WinSCP) | [<img src="https://cdn.makeuseof.com/wp-content/uploads/2013/04/PaintNET-Plugins-Intro.jpg" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#paint.net) | [<img src="https://www.gitkraken.com/img/closet/keif.svg" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#gitkraken) | [<img src="https://www.gimp.org/images/frontpage/wilber-big.png" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#gimp)  |
+| [<img src="https://raw.githubusercontent.com/stvhwrd/icons/master/atom/Atom-no_shadows-512.png" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#Atom) | [<img src="https://github.com/buunguyen/octotree/raw/master/icons/icon128.png" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#octotree) | [<img src="https://winscp-static-746341.c.cdn77.org/assets/images/logos/logo.png" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#WinSCP) | [<img src="https://cdn.makeuseof.com/wp-content/uploads/2013/04/PaintNET-Plugins-Intro.jpg" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#paint.net) | [<img src="https://www.gitkraken.com/img/closet/keif.svg" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#gitkraken) | [<img src="https://www.gimp.org/images/frontpage/wilber-big.png" width="80" height="80" />](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#gimp)  |
 |---|---|---|---|---|---|
 
 ***
@@ -21,7 +21,7 @@ Vous trouverez ici tous les **logiciels**, outils et plugins github essentiels p
 * Plugins à installer : 
     * [EditorConfig](http://editorconfig.org/)
 
-        ![](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-Extra/blob/master/images/Wiki/atom_editorconfig.png)
+        ![](https://github.com/NextDom/NextDom/raw/master/images/Wiki/atom_editorconfig.png)
 
         Le fichier de configuration est présent sur le plugin [template](https://github.com/NextDom/plugin-template/blob/master/.editorconfig)
 
