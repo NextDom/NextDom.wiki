@@ -1,11 +1,11 @@
 # Icône au Standard NextDom
 Voici un tutoriel pour créer une icône pour **votre plugin**.
 
-On utiliseras :  
-* Le logiciel [paint.net](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#paint.net)
-* L'icone [template](https://github.com/NextDom/NextDomDesign/raw/master/Sources/Plugins/Template_icon.pdn)
-* Un pack d'icône de [référence](https://github.com/NextDom/NextDomDesign/raw/master/Sources/FlatLine) (pensez à cloner le dépot template pour y avoir accès facilement)
-* La police [Franklin Gothic Heavy](https://www.whatfontis.com/NMY_Franklin-Gothic-Heavy.font)
+On utilisera :  
+* Le logiciel [paint.net](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#paint.net)  
+* L'icone [template](https://github.com/NextDom/NextDomDesign/raw/master/Sources/Plugins/Template_icon.pdn)  
+* Un pack d'icône de [référence](https://github.com/NextDom/NextDomDesign/raw/master/Sources/FlatLine) (pensez à cloner le dépot template pour y avoir accès facilement)  
+* La police [Franklin Gothic Heavy](https://www.whatfontis.com/NMY_Franklin-Gothic-Heavy.font)  
 <br/>
 
 ## Installation paint.net
