@@ -35,7 +35,7 @@ Vous trouverez ici tous les **logiciels**, outils et plugins github essentiels p
 ***
 # Octotree
 
-<img src="https://github.com/buunguyen/octotree/blob/master/icons/icon128.png" align="right" width="100" height="100" />
+<img src="https://github.com/buunguyen/octotree/raw/master/icons/icon128.png" align="right" width="100" height="100" />
 
 * Catégorie: plugin Github
 * Description : Permet d'afficher l'arborescence du dépot en sidebar
@@ -73,7 +73,7 @@ Vous trouverez ici tous les **logiciels**, outils et plugins github essentiels p
 1. Tutorial : https://support.gitkraken.com/git-workflows-and-extensions/git-flow
 2. Démo : 
 
-[![Tuto Git-Flow](https://img.youtube.com/vi/eTOgjQ9o4vQ/0.jpg)](https://www.youtube.com/watch?v=eTOgjQ9o4vQ)
+   [![Tuto Git-Flow](https://img.youtube.com/vi/eTOgjQ9o4vQ/0.jpg)](https://www.youtube.com/watch?v=eTOgjQ9o4vQ)
 
 
 * Liens : [GitKraken](https://www.gitkraken.com/)
