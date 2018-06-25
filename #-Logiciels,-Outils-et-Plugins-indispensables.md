@@ -23,7 +23,7 @@ Vous trouverez ici tous les **logiciels**, outils et plugins github essentiels p
 
         ![](https://github.com/NextDom/NextDom/raw/master/images/Wiki/atom_editorconfig.png)
 
-        Le fichier de configuration est présent sur le plugin [template](https://github.com/NextDom/plugin-template/blob/master/.editorconfig)
+        Le fichier de configuration est présent sur le plugin [ExtraTemplate](https://github.com/NextDom/plugin-ExtraTemplate/blob/master/.editorconfig)
 
         Il doit être présent à la racine de votre projet.
 
