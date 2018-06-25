@@ -11,6 +11,7 @@ On utilisera :
 ## Installation paint.net
 
 Installer le logiciel **paint.net** en utilisant le lien ci-dessus et en choisissant les options par défaut.
+
 </nb>
 </nb>
 ## Préparation icône
