@@ -6,19 +6,18 @@ On utilisera :
 * L'icone [template](https://github.com/NextDom/NextDomDesign/raw/master/Sources/Plugins/Template_icon.pdn)
 * Un pack d'icône de [référence](https://github.com/NextDom/NextDomDesign/raw/master/Sources/FlatLine) (pensez à cloner le dépot template pour y avoir accès facilement)
 * La police [Franklin Gothic Heavy](https://www.whatfontis.com/NMY_Franklin-Gothic-Heavy.font)
-</nb>
-</nb>
+<br/>
+<br/>
 ## Installation paint.net
 
 Installer le logiciel **paint.net** en utilisant le lien ci-dessus et en choisissant les options par défaut.
-
-</nb>
-</nb>
+<br/>
+<br/>
 ## Préparation icône
 
 * Choisissez une icône correspondante à votre plugin dans le **pack** donné ci-dessus ou une _icone/image glanner sur le web_.
-</nb>
-</nb>
+<br/>
+<br/>
 ## Si vous avez choisit une icone de pack 
 * Ouvrez la dans paint.net
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/Tutos/IconTemplate01.png" />
@@ -65,8 +64,8 @@ Installer le logiciel **paint.net** en utilisant le lien ci-dessus et en choisis
 * Sauvegardez votre projet en l'appelant xxx_icon.pdn (xxx remplacé par le nom de votre plugin et choissiez format pdn qui garde les calques)
 
 * Sauvegardez ensuite votre icone en l'appelant xxx_icon.png (xxx remplacé par le nom de votre plugin et choissiez format png). Il vous sera demandé "d'aplatir" l'image, repondez oui.
-</nb>
-</nb>
+<br/>
+<br/>
 ## Si vous avez choisit une image
 Difficle de faire un tuto, le plus simple étant de faire en sorte d'avoir une image :
 * Qui fait 310x310
@@ -75,8 +74,8 @@ Difficle de faire un tuto, le plus simple étant de faire en sorte d'avoir une i
 * Qui est monochome noir
 
 _Ensuite suivez le tuto du paragraphe précédent._
-</nb>
-</nb>
+<br/>
+<br/>
 ## Où met-on cette icône ?
 L'icône crée sera placer aux emplacement suivant de votre plugin :
 * /docs/images/xxx_icon.png
@@ -84,8 +83,8 @@ L'icône crée sera placer aux emplacement suivant de votre plugin :
 
 Le projet de l'icône, afin de pouvoir la modifier sera placer :
 * /docs/images/xxx_icon.pdn
-</nb>
-</nb>
+<br/>
+<br/>
 ## FAQ
 
 ### Couleur de la team ?
