@@ -1,7 +1,7 @@
 # Icône au Standard NextDom
 Voici un tutoriel pour créer une icône pour **votre plugin**.
 
-On utilisera :  
+_On utilisera_ :  
 
 * Le logiciel [paint.net](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables#paint.net)
 * L'icone [template](https://github.com/NextDom/NextDomDesign/raw/master/Sources/Plugins/Template_icon.pdn)
