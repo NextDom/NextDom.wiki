@@ -102,7 +102,7 @@ Vous pouvez aussi poster vos idées d'amélioration ou rapport de bug dans les [
 
 ## Envie de nous rejoindre ? 
 
-C'est [ici](https://github.com/NextDom/NextDom/wiki/%23-Rejoindre-NextDom)
+C'est [ici](https://www.nextdom.org/rejoindre-nextdom)
 <br/>
 <br/>
 
