@@ -1,7 +1,6 @@
 ## Interréssés par notre regroupement ? 
 
 ## Vous souhaitez nous rejoindre ? Comment faire ?
-<br/>
 
 1. Envoyer un **email** avec vos _pseudo_, _identifiant Github_ et une _brève présentation_ à [nextdom@tuta.io](mailto:nextdom@tuta.io), afin qu'un admin vous octroie les **droits** et **autorisations** nécessaires.
 
@@ -18,7 +17,11 @@
 7. **Migrer** votre(vos) plugin(s) existants via cette [procédure](https://github.com/NextDom/NextDom/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
 
 8. **Renseignez** la fiche de votre(vos) plugin(s) (_en suivant le modèle_) sur la [page dédiée du wiki](https://github.com/NextDom/NextDom/wiki/%23-Pr%C3%A9sentation-des-Plugins-NextDom)
+<br/>
 
+### Un petit rappel de qui sommes-nous ?
+
+C'est [ici](https://www.nextdom.org/elementor-230/qui-sommes-nous)
 <br/>
 <br/>
 
