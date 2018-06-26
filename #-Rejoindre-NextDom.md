@@ -1,4 +1,7 @@
-## Interréssés par notre regroupement ? Vous souhaitez nous rejoindre ? Comment faire ?
+## Interréssés par notre regroupement ? 
+
+## Vous souhaitez nous rejoindre ? Comment faire ?
+<br/>
 
 1. Envoyer un **email** avec _nom_, _prénom_, _identifiant Github_ et une _brève présentation_ à [nextdom@tuta.io](mailto:nextdom@tuta.io), afin qu'un admin vous octroie les **droits** et **autorisations** nécessaires.
 
@@ -16,7 +19,10 @@
 
 8. **Renseignez** la fiche de votre(vos) plugin(s) (_en suivant le modèle_) sur la [page dédiée du wiki](https://github.com/NextDom/NextDom/wiki/%23-Pr%C3%A9sentation-des-Plugins-NextDom)
 
-## Une fois ces tâches éffectuées nous vous souhaitons la bienvenue dans le regroupement NextDom !
+<br/>
+<br/>
+
+### Une fois ces tâches éffectuées nous vous souhaitons la bienvenue dans le regroupement NextDom !
 
 <a href="https://nextdom.org">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" width="105px" height="105px">
