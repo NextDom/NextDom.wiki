@@ -3,7 +3,7 @@
 ## Vous souhaitez nous rejoindre ? Comment faire ?
 <br/>
 
-1. Envoyer un **email** avec _nom_, _prénom_, _identifiant Github_ et une _brève présentation_ à [nextdom@tuta.io](mailto:nextdom@tuta.io), afin qu'un admin vous octroie les **droits** et **autorisations** nécessaires.
+1. Envoyer un **email** avec vos _pseudo_, _identifiant Github_ et une _brève présentation_ à [nextdom@tuta.io](mailto:nextdom@tuta.io), afin qu'un admin vous octroie les **droits** et **autorisations** nécessaires.
 
 2. **Connectez-vous** sur [nos différents salons de discussion](https://gitter.im/NextDom) et présentez-vous sur ce salon : [Présentations](https://gitter.im/NextDom/Pr%C3%A9sentations)
 
