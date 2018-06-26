@@ -99,6 +99,13 @@ Vous pouvez aussi poster vos idées d'amélioration ou rapport de bug dans les [
 <br/>
 <br/>
 <br/>
+
+## Envie de nous rejoindre ? 
+
+C'est [ici](https://github.com/NextDom/NextDom/wiki/%23-Rejoindre-NextDom)
+<br/>
+<br/>
+
 ## Notre identité ? Comment nous repérer ? Où nous retrouver ?
 
 _En vous rendant sur notre [Site](https://nextdom.org) et notre [Portail Développeur](https://nextdom.github.io/)_
@@ -111,6 +118,7 @@ _Ou en cherchant de ces logos :_
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_BlueWhite.png" align="right" width="105px" height="105px">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Wide_BlueWhite.png" align="right"  height="105px" width="217px">
 </a>
+
 <br/>
 <br/>
 <br/>
