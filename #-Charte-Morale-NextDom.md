@@ -2,7 +2,7 @@
 
 * le **Chat**
 * le **Forum**
-* en tant que **Développeur** callobaratif.
+* en tant que **Développeur** collaboratif.
 * ou tout autre **moyen** de communication.
 <br/>
 
