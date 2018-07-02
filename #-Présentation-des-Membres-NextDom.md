@@ -292,6 +292,22 @@ Leurs plugins sont [ici](https://github.com/NextDom/NextDom/wiki/03-Liste-Plugin
 Pour ajouter votre présentation, utiliser le masque suivant (xxx par votre pseudo, yyy par lien de l'image de votre compte github, zzz par nom de vos plugins, $$$ par votre ID forum jeedom) et effacer cette ligne.
 Ajouter aussi le lien dans le tableau au debut de ce document :
 
+# JulesL2
+
+<img src="https://avatars3.githubusercontent.com/u/38831521" align="right" width="100" height="100" />
+
+* Prénom : **Jules** - Age : **18 ans**
+* Localisation : **Autour de Genève**
+* Job : **Etudiant ^^**
+* Matos : **Serveur Jeedom sur Raspberry PI 3 / Odroid XU4 / Odroid C2 + Nas XPEnology (Synology émulé)**
+***
+* En 2 mots : **Passionné / Dev Débutant**
+* Citation favorite : **L'excellence ça s'apprend**
+***
+* Plugins developpés/Participations : **[Plugin ONVIF](https://github.com/NextDom/plugin-ONVIF)**
+***
+* Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=8084) - [Github](https://github.com/JulesL2) - [Chat](https://gitter.im/JulesL2)
+
 # xxx
 
 <img src="yyy" align="right" width="100" height="100" />
