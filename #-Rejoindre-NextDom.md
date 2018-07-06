@@ -21,13 +21,13 @@
 <br/>
 <br/>
 
-### Un petit rappel de qui sommes-nous ?
+## Un petit rappel de qui sommes-nous ?
 
-C'est [ici](https://www.nextdom.org/elementor-230/qui-sommes-nous)
+* Retrouvez notre présentation [ici](https://www.nextdom.org/elementor-230/qui-sommes-nous)
 <br/>
 <br/>
 
-### Une fois ces tâches éffectuées nous vous souhaitons la bienvenue dans le regroupement NextDom !
+## Une fois ces tâches effectuées nous vous souhaitons la bienvenue chez NextDom !
 
 <a href="https://nextdom.org">
 <img src="https://github.com/NextDom/NextDomDesign/raw/master/Release/NextDom/NextDom_Square_AlphaBlackBlue.png" align="left" width="105px" height="105px">
