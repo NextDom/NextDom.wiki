@@ -1,3 +1,10 @@
+## Prérequis ##
+Une dépendance est à installer avec composer, voici la ligne de commande :
+
+```
+composer require "symfony/debug"
+```
+
 Pour activer le mode débug, il faut modifier l'entrée `developer::mode` à `1` dans le fichier `default.config.ini`.
 ## comment bénéficier de l'affichage des erreurs en développement ##
 Les 3 clées du fichier .ini doivent être modifiées comme ceci :
