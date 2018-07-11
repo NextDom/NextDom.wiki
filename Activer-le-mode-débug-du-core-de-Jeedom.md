@@ -9,4 +9,4 @@ developer::exceptionhandler = 1
 ```
 En cas d'exception, un affiche clair vous dira où a été trouvé l'erreur.
 
-![Error handler](https://screenshots.firefox.com/u5y7RhZoAdm0HaKO/127.0.0.1)
+![Error handler](https://www.nextdom.org/wp-content/uploads/2018/07/Screenshot_2018-07-11-Screenshot.png)
