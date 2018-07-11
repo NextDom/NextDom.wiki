@@ -14,6 +14,6 @@ developer::mode = 1
 developer::errorhandler = 1
 developer::exceptionhandler = 1
 ```
-En cas d'exception, un affichage clair vous dira où a été trouvée l'erreur.
+En cas d'exception, un affichage en clair vous dira où a été trouvée l'erreur.
 
 ![Error handler](https://www.nextdom.org/wp-content/uploads/2018/07/Screenshot_2018-07-11-Screenshot.png)
