@@ -35,4 +35,4 @@ L'équipe est actuellement composé de [membres suivants](https://github.com/org
 
 [Retrouvez différent conseil ici](https://github.com/NextDom/NextDom/wiki).
 
-Bonne lecture
+Bonne lecture :).
