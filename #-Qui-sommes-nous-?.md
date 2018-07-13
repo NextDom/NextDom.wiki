@@ -102,13 +102,13 @@ Vous pouvez aussi poster vos idées d'amélioration ou rapport de bug dans les [
 
 ## Envie de nous rejoindre ? 
 
-C'est [ici](https://www.nextdom.org/rejoindre-nextdom)
+C'est [ici](https://www.nextdom.org/rejoindre-nextdom).
 <br/>
 <br/>
 
 ## Notre identité ? Comment nous repérer ? Où nous retrouver ?
 
-_En vous rendant sur notre [Site](https://nextdom.org) et notre [Portail Développeur](https://nextdom.github.io/)_
+_En vous rendant sur notre [Site](https://nextdom.org) et notre [Portail Développeur](https://nextdom.github.io/)_.
 
 _Ou en cherchant de ces logos :_
 
