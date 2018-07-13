@@ -3,7 +3,7 @@
 Bienvenue sur le wiki de la team [NextDom](https://www.nextdom.org) !
 Ce wiki est dédié aux développeur, tout comme le [portail des développeurs NextDom](https://nextdom.github.io)
 
-Un menu sur votre droite liste les pages du Wiki disponible ->
+Un menu sur votre **droite** liste les pages du _Wiki_ disponible **->**
 
 ## Qui sommes-nous ?
 
@@ -11,7 +11,7 @@ Pour en **savoir plus**, rendez-vous [ici](https://github.com/NextDom/NextDom/wi
 
 Et pour plus de **détails** le mieux est de jeter un coup d’œil [ici](https://github.com/NextDom/NextDom/wiki/%23-Organisation-Générale).
 
-_Enfin voici les membres de notre [regroupement](https://github.com/orgs/NextDom/people) ainsi que leur [présentation](https://github.com/NextDom/NextDom/wiki/%23-Présentation-des-Membres-NextDom)_
+_Enfin voici les membres de notre [regroupement](https://github.com/orgs/NextDom/people) ainsi que leur [présentation](https://github.com/NextDom/NextDom/wiki/%23-Présentation-des-Membres-NextDom)_.
 
 ## Plugins NextDom ?
 NextDom propose des plugins utilisables et installables depuis un plugin de gestion de dépôts de plugins : [AlternativeMarketForJeedom](https://nextdom.github.io/plugin-AlternativeMarketForJeedom/fr_FR/).
@@ -19,6 +19,8 @@ NextDom propose des plugins utilisables et installables depuis un plugin de gest
 Via ce plugins la **totalité** des plugins NextDom sont disponibles. 
 
 La gestion des dépôts vous permet **d'installer** n'importe quel plugins d'autres développeurs.
+
+Les plugins en _draft_ de NextDom peuvent aussi être essayer via ce gestionnaire.
 
 ## Je suis nouveau, que puis-je faire ?
 #### S'inscrire au Chat dédié à la team : https://gitter.im/NextDom
@@ -34,4 +36,4 @@ Tout d'abord, **n'importe qui** peut participer sans forcément être "membre", 
 
 Ensuite, n'importe qui peut devenir membre ! Ceux ayants déjà une multitude de plugins à leur actif, ceux qui n'en ont jamais écris un seul, des personnes qui font des widgets ou des personnes qui souhaitent simplement participer au projet en aidant sur la documentation, etc ...
 
-Pour demander une invitation, envoyez un **email** à la team : [nextdom@tuta.io](mailto:nextdom@tuta.io)
+Pour demander une invitation, envoyez un **email** à la team : [admin@nextdom.org](mailto:admin@nextdom.org)
