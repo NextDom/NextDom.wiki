@@ -29,10 +29,10 @@ Les **demandes d'évolution** sur les plugins sont à mettre dans les **issues**
 
 Dans les [issues](https://github.com/NextDom/NextDom/issues), vous pourrez poster vos idées **d'amélioration** (_Attention à affecter à un projet_).
 
-Les différents plugins gérés par l'équipe sont accessible [ici](https://github.com/NextDom) présentés [ici](https://github.com/NextDom/NextDom/wiki/%23-Pr%C3%A9sentation-des-Plugins-NextDom)
+Les différents plugins gérés par l'équipe sont accessible [ici](https://github.com/NextDom) présentés [ici](https://github.com/NextDom/NextDom/wiki/%23-Pr%C3%A9sentation-des-Plugins-NextDom).
 
-L'équipe est actuellement composé de [membres suivants](https://github.com/orgs/NextDom/people) présentés [ici](https://github.com/NextDom/NextDom/wiki/%23-Présentation-des-Membres-NextDom)
+L'équipe est actuellement composé de [membres suivants](https://github.com/orgs/NextDom/people) présentés [ici](https://github.com/NextDom/NextDom/wiki/%23-Présentation-des-Membres-NextDom).
 
-[Retrouvez différent conseil ici](https://github.com/NextDom/NextDom/wiki)
+[Retrouvez différent conseil ici](https://github.com/NextDom/NextDom/wiki).
 
 Bonne lecture
