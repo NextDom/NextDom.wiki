@@ -9,7 +9,7 @@
 
 3. **Connectez-vous** ou **Inscrivez-vous** sur notre [forum](https://www.nextdom.org/forum).
 
-4. **Pensez à** vous [présenter](https://www.nextdom.org/forum/presentations-des-membres) et ajouter à votre signature le lien de votre présentation.
+4. **Pensez à** vous [présenter](https://www.nextdom.org/forum/presentations-des-membres) et ajouter le **lien** de votre présentation dans le _"A propose de moi"_ de votre **profil**.
 
 5. **Posez** des questions ou **Aidez** les autres membres sur le forum.
 
