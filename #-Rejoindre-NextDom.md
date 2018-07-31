@@ -7,17 +7,19 @@
 
 2. **Connectez-vous** sur [nos différents salons de discussion](https://gitter.im/NextDom).
 
-3. **Connectez-vous** ou **Inscrivez-vous** sur notre [forum](https://www.nextdom.org/forum) et pensez à vous présenter bien-sur : [ici](https://www.nextdom.org/forum/presentations-des-membres).
+3. **Connectez-vous** ou **Inscrivez-vous** sur notre [forum](https://www.nextdom.org/forum).
 
-4. **Appréhendez** les [bonnes pratiques de développement](https://github.com/NextDom/NextDom/wiki/Bonnes-pratiques-pour-les-plugins) et les [outils indispensables](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables).
+4. **Pensez à** vous [présenter](https://www.nextdom.org/forum/presentations-des-membres) et ajouter à votre signature le lien de votre présentation.
 
-5. **Lisez** et **Acceptez** la [Charte Morale NextDom](https://github.com/NextDom/NextDom/wiki/%23-Charte-Morale-NextDom), la [Charte Graphique NextDom](https://github.com/NextDom/NextDom/wiki/%23-Charte-Morale-NextDom) et l'[Engagement Développeur](https://github.com/NextDom/NextDom/wiki/IMPERATIFS-avant-publication-plugin-par-la-Team).
+5. **Appréhendez** les [bonnes pratiques de développement](https://github.com/NextDom/NextDom/wiki/Bonnes-pratiques-pour-les-plugins) et les [outils indispensables](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables).
 
-6. **Explorez** le [Wiki](https://github.com/NextDom/NextDom/wiki) et le [Portail Développeurs](https://NextDom.github.io/).
+6. **Lisez** et **Acceptez** la [Charte Morale NextDom](https://github.com/NextDom/NextDom/wiki/%23-Charte-Morale-NextDom), la [Charte Graphique NextDom](https://github.com/NextDom/NextDom/wiki/%23-Charte-Morale-NextDom) et l'[Engagement Développeur](https://github.com/NextDom/NextDom/wiki/IMPERATIFS-avant-publication-plugin-par-la-Team).
 
-7. **Migrer** votre(vos) plugin(s) existants via cette [procédure](https://github.com/NextDom/NextDom/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9).
+7. **Explorez** le [Wiki](https://github.com/NextDom/NextDom/wiki) et le [Portail Développeurs](https://NextDom.github.io/).
 
-8. **Renseignez** la fiche de votre(vos) plugin(s) (_en suivant le modèle_) sur la [page dédiée du wiki](https://github.com/NextDom/NextDom/wiki/%23-Pr%C3%A9sentation-des-Plugins-NextDom).
+8. **Migrer** votre(vos) plugin(s) existants via cette [procédure](https://github.com/NextDom/NextDom/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9).
+
+9. **Renseignez** la fiche de votre(vos) plugin(s) (_en suivant le modèle_) sur la [page dédiée du wiki](https://github.com/NextDom/NextDom/wiki/%23-Pr%C3%A9sentation-des-Plugins-NextDom).
 <br/>
 <br/>
 
