@@ -5,21 +5,23 @@
 
 1. Envoyer un **email** avec vos _pseudo_, _identifiant Github_ et une _brève présentation_ à [admin@nextdom.org](mailto:admin@nextdom.org), afin qu'un admin vous octroie les **droits** et **autorisations** nécessaires.
 
-2. **Connectez-vous** sur [nos différents salons de discussion](https://gitter.im/NextDom).
+2. **Explorez** [nos différents salons de discussion](https://gitter.im/NextDom) et venez **dialoguer**.
 
 3. **Connectez-vous** ou **Inscrivez-vous** sur notre [forum](https://www.nextdom.org/forum).
 
 4. **Pensez à** vous [présenter](https://www.nextdom.org/forum/presentations-des-membres) et ajouter à votre signature le lien de votre présentation.
 
-5. **Appréhendez** les [bonnes pratiques de développement](https://github.com/NextDom/NextDom/wiki/Bonnes-pratiques-pour-les-plugins) et les [outils indispensables](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables).
+5. **Posez** des questions ou **Aidez** les autres membres sur le forum.
 
-6. **Lisez** et **Acceptez** la [Charte Morale NextDom](https://github.com/NextDom/NextDom/wiki/%23-Charte-Morale-NextDom), la [Charte Graphique NextDom](https://github.com/NextDom/NextDom/wiki/%23-Charte-Morale-NextDom) et l'[Engagement Développeur](https://github.com/NextDom/NextDom/wiki/IMPERATIFS-avant-publication-plugin-par-la-Team).
+6. **Appréhendez** les [bonnes pratiques de développement](https://github.com/NextDom/NextDom/wiki/Bonnes-pratiques-pour-les-plugins) et les [outils indispensables](https://github.com/NextDom/NextDom/wiki/%23-Logiciels,-Outils-et-Plugins-indispensables).
 
-7. **Explorez** le [Wiki](https://github.com/NextDom/NextDom/wiki) et le [Portail Développeurs](https://NextDom.github.io/).
+7. **Lisez** et **Acceptez** la [Charte Morale NextDom](https://github.com/NextDom/NextDom/wiki/%23-Charte-Morale-NextDom), la [Charte Graphique NextDom](https://github.com/NextDom/NextDom/wiki/%23-Charte-Morale-NextDom) et l'[Engagement Développeur](https://github.com/NextDom/NextDom/wiki/IMPERATIFS-avant-publication-plugin-par-la-Team).
 
-8. **Migrer** votre(vos) plugin(s) existants via cette [procédure](https://github.com/NextDom/NextDom/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9).
+8. **Explorez** le [Wiki](https://github.com/NextDom/NextDom/wiki) et le [Portail Développeurs](https://NextDom.github.io/).
 
-9. **Renseignez** la fiche de votre(vos) plugin(s) (_en suivant le modèle_) sur la [page dédiée du wiki](https://github.com/NextDom/NextDom/wiki/%23-Pr%C3%A9sentation-des-Plugins-NextDom).
+9. **Migrer** votre(vos) plugin(s) existants via cette [procédure](https://github.com/NextDom/NextDom/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9).
+
+10. **Renseignez** la fiche de votre(vos) plugin(s) (_en suivant le modèle_) sur la [page dédiée du wiki](https://github.com/NextDom/NextDom/wiki/%23-Pr%C3%A9sentation-des-Plugins-NextDom).
 <br/>
 <br/>
 
