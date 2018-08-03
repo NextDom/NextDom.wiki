@@ -53,7 +53,7 @@ _Ces objectifs se déclinent de manière opérationnelle selon les axes suivants
 <ul>
   <li>proposer une <b>entraide</b> entre les différents développeurs, qu'ils soient novices, confirmés, habitués ou occasionnels.</li>
   <li>essayer de définir un <b>modèle standard</b> de plugin avec des <b>normes</b>, best-practice, documentations de nouvelles générations et autres idées d'accompagnement (<i>PSR-2, tests unitaires, ...</i>).</li>
-  <li>pouvoir échanger sur un [Chat](https://gitter.im/NextDom/Lobby) vivant pour <b>discuter</b> autour de la domotique, <b>partager</b> et <b>s'entraider</b> sur le développement de plugins pour rendre l'expérience plus <b>interactive</b>.</li>
+  <li>pouvoir échanger sur un [Chat](https://gitter.im/NextDom/Bistro) vivant pour <b>discuter</b> autour de la domotique, <b>partager</b> et <b>s'entraider</b> sur le développement de plugins pour rendre l'expérience plus <b>interactive</b>.</li>
   <li><b>publier</b> de nouveaux plugins au nom du regroupement (<i>AndroidRemoteControl, Opening, Optimize, ...</i>).</li>
   <li>proposer une nouvelle <b>procédure</b> d'installation et de configuration <b>optimisée</b> pour des plateformes matérielles DIY (<i>par ex. Odroid C2 à mémoire Emmc, plus performant que le Raspberry</i>) et une image <b>Ansible</b> auto-installable et optimisée pour ces matériels.</li>
 </ul>
