@@ -96,7 +96,7 @@ L'icône crée sera placer aux emplacement suivant de votre plugin :
 * /plugin_info/xxx_icon.png
 * et [ici](https://github.com/NextDom/NextDomDesign/tree/master/Release/Plugins) dans un sous dossier au nom du plugin.
 
-Le projet de l'icône, afin de pouvoir la modifier sera à placer [ici](https://github.com/NextDom/NextDomDesign/tree/master/Sources/Plugins) dans un sous dossier au nom du plugin.
+Le projet de l'icône (.pdn), afin de pouvoir la modifier sera à placer [ici](https://github.com/NextDom/NextDomDesign/tree/master/Sources/Plugins) dans un sous dossier au nom du plugin.
 <br/>
 <br/>
 
