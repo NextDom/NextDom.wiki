@@ -53,7 +53,7 @@ ou
 
 `$p=$o->save();`
 
-## **Pour cacher et desactivé un scénario**
+## **Pour cacher et desactiver un scénario**
 `$o=scenario::byId(29);`
 
 `$o->setIsVisible(0);`
