@@ -1,0 +1,3 @@
+- installer nodejs [https://nodejs.org/en/download/](ici)
+- lancer la commande shell `npm install -g node-sass`
+- dans la config phpStorm renseigner dans program `C:\Users\vince\AppData\Roaming\npm\node_modules\node-sass\bin\node-sass` pour windows ou `/usr/local/bin/node-sass` pour linux
