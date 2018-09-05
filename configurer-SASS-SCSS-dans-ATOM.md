@@ -1,5 +1,5 @@
 ## Installation:
-- installer nodejs [https://nodejs.org/en/download/](ici)
+- installer [nodejs](https://nodejs.org/en/download/)
 - installer le packages ATOM [sass-autocompile](https://atom.io/packages/sass-autocompile)
 
 
