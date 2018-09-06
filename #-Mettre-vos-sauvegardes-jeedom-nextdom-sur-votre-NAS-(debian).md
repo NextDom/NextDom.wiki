@@ -19,8 +19,8 @@
 `sudo nano /root/.smbcredentials`
 
 ## écrivez les valeurs suivantes:
-`username = VOTRE_USER_NAS'
-'password =  PASS_DU_NASS`
+`username=VOTRE_USER_NAS`
+`password=  PASS_DU_NASS`
 
 ## remplacer les valeurs suivantes suivants vos configurations:
 - VOTRE_USER_NAS: login de connexion a votre NAS (je vous conseil d'en créer un unique pour cette utilisation, ex: nextdom)
