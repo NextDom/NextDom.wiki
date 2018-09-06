@@ -2,6 +2,7 @@
 
 ## Vous souhaitez nous rejoindre ? Comment faire ?
 <br/>
+![](https://www.nextdom.org/wp-content/uploads/2018/09/Recrute-241x300.jpg)
 
 1. Envoyer un **email** avec vos _pseudo_, _identifiant Github_ et une _brève présentation_ à [admin@nextdom.org](mailto:admin@nextdom.org), afin qu'un admin vous octroie les **droits** et **autorisations** nécessaires.
 
