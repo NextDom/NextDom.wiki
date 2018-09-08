@@ -21,7 +21,7 @@
 ## écrivez les valeurs suivantes:
 ```
 username=VOTRE_USER_NAS
-password=  PASS_DU_NASS
+password=PASS_DU_NASS
 ```
 
 ## remplacer les valeurs suivantes suivants vos configurations:
