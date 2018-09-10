@@ -21,12 +21,12 @@
 ## écrivez les valeurs suivantes:
 ```
 username=VOTRE_USER_NAS
-password=PASS_DU_NASS
+password=PASS_DU_NAS
 ```
 
 ## remplacer les valeurs suivantes suivants vos configurations:
 - VOTRE_USER_NAS: login de connexion a votre NAS (je vous conseil d'en créer un unique pour cette utilisation, ex: nextdom)
-- PASS_DU_NASS: password lié au login ci-dessus
+- PASS_DU_NAS: password lié au login ci-dessus
 
 ## Il ne vous reste plus qu'a monter le repertoire a lancant cette commande:
 `sudo mount -a`
