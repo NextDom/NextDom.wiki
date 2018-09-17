@@ -25,7 +25,10 @@ Les CSS sont disponibles dans le repertoire assets.
 exemple:
 ```css
 <div class="icon_theme_color cursor" id="bt_addObject2">
-    <i class="fas fa-plus-circle"></i><div class="text-center"><span>{{ 'Ajouter' }}</span></div>
+    <i class="fas fa-plus-circle"></i>
+    <div class="text-center">
+        <span>{{ 'Ajouter' }}</span>
+    </div>
 </div>
 ```
 ### > les classes
