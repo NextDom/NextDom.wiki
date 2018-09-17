@@ -1,4 +1,21 @@
 # Classes CSS utilisées par NextDom
+## Organisation des CSS
+Les CSS sont disponibles dans le repertoire assets.
+```
+|assets
+   |---js
+   |---icon
+   |---img
+   |---css
+        _core.css
+        |---mobile
+        |---Market
+        |---Desktop
+               |---_commun.css
+               |---_skin_nextdom.css
+```
+
+Les modifications de couleurs sont a réaliser dans le fichier _skin_nextdom.css
 
 ## A rapport avec les themes adminLTE
 ### > fonctionnement des themes
