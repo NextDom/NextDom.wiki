@@ -18,3 +18,10 @@ exemple:
   color: #33B8CC;
 }
 ```
+
+`icon_theme_color:` permet de changer la couleur d'un text
+```css
+.skin-nextdom .itext_color {
+  color: #33B8CC;
+}
+```
