@@ -46,6 +46,14 @@ exemple:
   color: #33B8CC;
 }
 ```
+
+`backgroundColor:` permet de changer la couleur d'un background
+```css
+.skin-nextdom .backgroundColor {
+  color: #33B8CC;
+}
+```
+
 ## CSS génériques
 ### les couleurs:
 
