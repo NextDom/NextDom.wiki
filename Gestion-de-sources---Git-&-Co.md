@@ -26,5 +26,7 @@ Outre ces deux branches primaires, il existe d'autres branches dans le workflow:
 * une autre correction -> 1.0.2
 * j'ajoute une fonctionnalité -> 1.1.0
 * je fait des changements qui rendent incompatible mon code avec les versions précédentes donc -> 2.0.0
+## l'astuce du pro !
+il ne faut pas utiliser le caratère "et commercial" ou esperluette -> "&" car il faut l'échapper en ligne de commande avec un antislah. Et c'est chiant... Ouaih je sait, je suis un faignant. 
 
 
