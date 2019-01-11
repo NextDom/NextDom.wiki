@@ -7,7 +7,7 @@ EqLogic représente la plupart du temps un équipement. Par exemple, un capteur 
 Les classes __\NextDom\Model\Entity\EqLogic__ pour NextDom ou __eqLogic__ pour Jeedom sont les classes parentes.
 Les plugins héritent cette classe dans une classe (souvent l'identifiant du plugin) pour créer ses équipements.
 
-Exemple :
+_Exemple :_
 Le plugin __blea__ possède un fichier __blea.class.php__ se trouvant dans le répertoire __core/class/__.
 Dans se fichier, la classe __blea__ est déclarée et hérite de la classe eqLogic.
 ```
@@ -24,7 +24,7 @@ Il est ainsi possible d'obtenir tous les équipements liés à un objet avec la 
 Identifiant spécifique au plugin. Il permet de retrouver un équipement par un identifiant plus proche de la logique du plugin.
 Pour un équipement réseau, ce pourra être une IP ou une adresse MAC. Ce peut être également le numéro de série de l'équipement.
 
-Exemple : 
+_Exemple : _
 Pour obtenir un équipement par se biais, il faut connaitre le plugin qui l'a créé : 
 NextDom : 
 ```
@@ -37,10 +37,11 @@ eqLogic::byLogicalId('12:34:56:78:90:AB', 'blea');
 ```
 
 ## eqType_name
+
 Indique à quel plugin est lié l'équipement (Nom de la classe des équipements du plugin). 
 Lorsqu'un eqLogic est chargé, il est neutre (classe eqLogic), pour rétablir l'ensemble de ses fonctionnalités (héritage), c'est ce champ qui est utilisé.
 
-Exemple avec un équipement du plugin __openzwave__ : 
+_Exemple avec un équipement du plugin __openzwave__ :_ 
 # Chargement depuis la base de données de l'équipement eqLogic dont l'identifiant est 10
 # Une entité de type __eqLogic__ est retourné
 # Il est transformé en entité de type __openzwave__ par la méthode __EqLogicManager::cast__ pour NextDom, __eqLogic::cast__ pour Jeedom.
@@ -64,7 +65,7 @@ Les commandes sont liées aux équipements (EqLogic). Elles représentes des act
 Les classes __\NextDom\Model\Entity\Cmd__ pour NextDom ou __cmd__ pour Jeedom sont les classes parentes.
 Les plugins héritent cette classe dans une classe (souvent l'identifiant du plugin + Cmd) pour créer ses commandes.
 
-Exemple :
+_Exemple :_
 Le plugin __blea__ possède un fichier __blea.class.php__ se trouvant dans le répertoire __core/class/__.
 Dans se fichier, la classe __bleaCmd__ est déclarée et hérite de la classe cmd.
 ```
