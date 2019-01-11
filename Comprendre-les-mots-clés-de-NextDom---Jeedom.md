@@ -24,7 +24,7 @@ Il est ainsi possible d'obtenir tous les équipements liés à un objet avec la 
 Identifiant spécifique au plugin. Il permet de retrouver un équipement par un identifiant plus proche de la logique du plugin.
 Pour un équipement réseau, ce pourra être une IP ou une adresse MAC. Ce peut être également le numéro de série de l'équipement.
 
-_Exemple : _
+_Exemple :_
 Pour obtenir un équipement par se biais, il faut connaitre le plugin qui l'a créé : 
 NextDom : 
 ```
@@ -73,22 +73,44 @@ class bleaCmd extends cmd {
 ```
 
 ## eqLogic_id
+
 Identifiant de l'équipement auquel la commande est liée.
 
 ## eqType
-Identifiant du plugin auquel l'équipement lié appartient
+
+Identifiant du plugin auquel l'équipement lié appartient.
 
 ## logicalId
+
+Identifiant de la commande dont les règles sont définies par le plugin.
 
 ## type
 
+Type de commande : Info ou Action
+
 ## subType
+
+Sous-type dépendant du type d'action.
+* Info
+** binary
+** numeric
+** string
+** other
+* Action
+** color
+** message
+** slider
+** other
 
 ## generic_type
 
+Permet d'attribuer à la commande certaines informations par défaut comme l'affichage dans les widgets.
+
 # EqReal
 
-## logicalId
+```
+Aucune utilisation trouvée.
+```
 
 # Object
 
