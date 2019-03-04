@@ -119,3 +119,8 @@ o--o-o---- V1
  \     \
   \-o---o-- V2
 ```
+
+Le rebase permet de simplifier la lecture
+```
+git checkout V2
+```
