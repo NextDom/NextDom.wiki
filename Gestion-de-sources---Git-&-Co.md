@@ -30,3 +30,92 @@ Outre ces deux branches primaires, il existe d'autres branches dans le workflow:
 il ne faut pas utiliser le caratère "et commercial" ou esperluette -> "&" car il faut l'échapper en ligne de commande avec un antislah. Et c'est chiant... Ouaih je sait, je suis un faignant. 
 
 
+# Modifier un commit local
+
+Vous vous êtes rendu compte que vous deviez faire une modification sur le commit que vous venez de valider à l'instant ?
+
+```
+git commit -m "Mon commit"
+# OUPS J'AI OUBLIÉ QUELQUE CHOSE
+echo "Une modification" >> README.md
+git add README.md
+git commit --amend --no-edit
+```
+
+Si vous voulez modifier le message, il faut enlever l'option `--no-edit`
+
+# Modifier un commit déjà en ligne
+
+Vous vous êtes rendu compte que vous deviez faire une modification sur le commit que vous venez de mettre en ligne ?
+
+```
+git commit -m "Mon commit"
+git push
+# OUPS J'AI OUBLIÉ QUELQUE CHOSE
+echo "Une modification" >> README.md
+git add README.md
+git commit --amend --no-edit
+git push -f
+```
+
+Si vous voulez modifier le message, il faut enlever l'option `--no-edit`
+
+Attention, ceci doit être exécuté avec prudence. Si des personnes ont déjà récupéré votre branche, ils devront faire un `git fetch ...` pour mettre à jour avec vos modifications.
+
+# Rebase ou Merge
+
+Le merge à le défaut de créer un commit dans l'historique. Ceci complexifie la lecture, il faut donc si possible effectuer un rebase.
+
+Supposons que deux branches sont créées : 
+```
+git checkout master
+git branch V1
+git branch V2
+```
+
+On fait des modifications sur la branche V1
+
+```
+git checkout V1
+touch fileA.txt
+touch fileB.txt
+git add fileA.txt
+git add fileB.txt
+git commit -m "Création des fichiers"
+echo "AA" >> fileA.txt
+echo "BB" >> fileB.txt
+git add fileA.txt
+git add fileB.txt
+git commit -m "Modification des fichiers A et B"
+git push --set-upstream origin V1
+```
+
+Et des modifications sur la branche V2
+
+```
+git checkout V2
+touch fileC.txt
+echo "CC" >> fileC.txt
+git add fileC.txt
+git commit -m "Création et modification du fichier C"
+git push --set-upstream origin V2
+```
+
+Nous avons donc à ce point
+```
+o--o-o---- V1
+ \-o------ V2
+```
+
+Si on veut avoir les modifications de la branche V1 dans la branche V2, il est possible de merger V1 dans V2 : 
+```
+git checkout V2
+git merge V1
+```
+
+Mais nous aurons un commit inutile
+```
+o--o-o---- V1
+ \     \
+  \-o---o-- V2
+```
