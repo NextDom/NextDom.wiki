@@ -189,6 +189,13 @@ Et pour regrouper le deuxième commit dans le premier, il faut remplacer pick pa
 pick 364c87f File D
 squash 8f95969 File E
 ```
-
 Puis quitter avec Ctrl-X
+
+Pour le faire avec des commits déjà push (par exemple avec les 3 derniers): 
+
+```
+git reset HEAD~3 --soft
+git commit -m "Blabla"
+git push -f
+```
 
