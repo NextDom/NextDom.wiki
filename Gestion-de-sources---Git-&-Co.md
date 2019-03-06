@@ -115,7 +115,7 @@ git merge V1
 
 Mais nous aurons un commit inutile
 ```
-o--o-o---- V1
+o--o--o---- V1
  \     \
   \-o---o-- V2
 ```
