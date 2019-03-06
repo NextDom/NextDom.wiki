@@ -123,4 +123,72 @@ o--o--o---- V1
 Le rebase permet de simplifier la lecture
 ```
 git checkout V2
+git rebase V1
+git branch -d V1
+git push -f
 ```
+
+ce qui donnera 
+
+```
+o-o-o V2
+```
+
+Le force push permet de réécrire l'historique.
+C'est pourquoi il est important de ne pas faire ce genre de manipulation sur la branche master, ce qui créerait des conflits avec les autres branches.
+
+# Regrouper les commits (squash)
+
+2 commits créant 2 fichiers
+
+```
+touch fileD.txt
+git add fileD.txt
+git commit -m "File D"
+touch fileE.txt
+git add fileE.txt
+git commit -m "File E"
+```
+
+A ce point il y a 2 commits en locale. Pour les regrouper, il faut faire un rebase interact sur les 2 derniers commits : 
+
+```
+git rebase -i HEAD~2 
+```
+
+Un éditeur de texte va s'ouvrir avec le contenu suivant
+
+```
+
+pick 364c87f File D
+pick 8f95969 File E
+
+# Rebase bf06ed9..8f95969 onto bf06ed9 (2 command(s))
+#
+# Commands:
+# p, pick = use commit
+# r, reword = use commit, but edit the commit message
+# e, edit = use commit, but stop for amending
+# s, squash = use commit, but meld into previous commit
+# f, fixup = like "squash", but discard this commit's log message
+# x, exec = run command (the rest of the line) using shell
+# d, drop = remove commit
+#
+# These lines can be re-ordered; they are executed from top to bottom.
+#
+# If you remove a line here THAT COMMIT WILL BE LOST.
+#
+# However, if you remove everything, the rebase will be aborted.
+#
+# Note that empty commits are commented out
+```
+
+Et pour regrouper le deuxième commit dans le premier, il faut remplacer pick par squash : 
+
+```
+pick 364c87f File D
+squash 8f95969 File E
+```
+
+Puis quitter avec Ctrl-X
+
