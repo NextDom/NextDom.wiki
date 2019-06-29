@@ -93,7 +93,7 @@ L'initiative NextDom est **complémentaire** au modèle économique que souhaite
 
 _**Notre approche est de conserver Jeedom dans un modèle libre et gratuit, suivant les fondamentaux de l'open-source et d'offrir une solution totalement maintenue par la communauté.**_
 
-L'association _**NextDom**_ est **ouverte**, venez **discuter** avec nous sur notre [Chat](https://gitter.im/NextDom/Lobby) ou notre [Forum](https://www.nextdom.org/forum).
+L'association _**NextDom**_ est **ouverte**, venez **discuter** avec nous sur notre [Chat](https://discord.gg/4mZVJgx) ou notre [Forum](https://www.nextdom.org/forum).
 
 Vous pouvez aussi poster vos idées d'amélioration ou rapport de bug dans les [issues](https://github.com/NextDom/NextDom/issues). (_Attention à affecter à un projet_).
 <br/>

@@ -23,9 +23,7 @@ La gestion des dépôts vous permet **d'installer** n'importe quel plugins d'aut
 Les plugins en _draft_ de NextDom peuvent aussi être essayer via ce gestionnaire.
 
 ## Je suis nouveau, que puis-je faire ?
-#### S'inscrire au Chat dédié à la team : https://gitter.im/NextDom
-* Se connecter au [chat](https://gitter.im/NextDom/Lobby)
-Ou utilisez des applications selon votre [plateforme](https://gitter.im/apps)
+#### Rejoindre le Chat dédié à la team : https://discord.gg/4mZVJgx
 #### Basculer/Créer vos dépôts sur [NextDom](https://www.nextdom.org)
 * Migrer ses dépôts personnels : [Rejoindre la communauté](https://github.com/NextDom/NextDom/wiki/Ajouter-un-plugin-existant-%C3%A0-la-communaut%C3%A9)
 #### Compléter la liste de impératifs pour que la team puisse publier le plugin 
