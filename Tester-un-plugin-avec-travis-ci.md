@@ -265,6 +265,11 @@ tests/veolia_sudest_data/
 ## 4.2 - Tester les autres fichiers
 - TBD
 
+## 5 - Activer Coverall
+
+Ajouter le suivi de couverture des tests unitaires dans coveralls.
+[Page d'activation](https://coveralls.io/repos/new)
+
 ## Note: ne pas oublier de fixer la timezone dans `php.ini`
 
 Pour la France:
