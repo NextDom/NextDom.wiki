@@ -276,14 +276,14 @@ Leurs plugins sont [ici](https://github.com/NextDom/NextDom/wiki/03-Liste-Plugin
 
 * Prénom : **Sylvain** - Age : **25 ans** - Situation : **Pas disponible !**
 * Localisation : **Ouest, sud "Bretagne" ?**
-* Job : **Developpeur Objet, ancien AE en Webdev'**
-* Matos : **Jeedom Prod RPi 3, Jeedom Dev sur Docker, Xiaomi Aquara (8 capteurs), S.A.R.A.H., Kinect SDK (complète !)**
+* Job : **Analyste-Programmeur**
+* Matos : **Proxmox / Docker, 5 Raspberry Pi, Xiaomi Aquara (15 capteurs), S.A.R.A.H., Kinect SDK (complète !)**
 ***
-* En 2 mots : **Passionné par toute la domotique et la nouveaté en général (IA, blockchain, nouvelle technologie, ...)**
+* En 2 mots : **Passionné par toute la domotique et la nouveauté en général (IA, blockchain, nouvelle technologie, ...)**
 * Citation favorite : **Si tu n'y arrive pas seul, demande à tes voisins !**
 ***
-* Plugins developpés : **Sigri Linky, plugins alpha encore non-dévoilés !**
-* Participations/Contributions : **Developpement plugins, corrections, améliorations, aides**
+* Plugins developpés : **Sigri_Linky, Sigri_Atome, Bitcoin, GeoRide**
+* Participations/Contributions : **Développement plugins, corrections, améliorations, aides**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=13072) - [Github](https://github.com/Sigri44)
 * [Dons et/ou RPi ! :D](paypal.me/Sigri44)
